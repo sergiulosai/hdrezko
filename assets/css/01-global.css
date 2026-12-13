@@ -1,0 +1,488 @@
+
+
+    /* css */
+
+    /* Body background */
+    /* Need it to fix background for not authenticated users */
+    body.active-brand #wrapper {
+        background-color: #efefef !important;
+    }
+    .b-seriesupdate__block_list_item {
+        background-color: transparent !important;
+    }
+
+    /* Padding for content */
+    .glory,
+    .b-wrapper {
+        padding-left: 30px !important;
+        padding-right: 30px !important;
+        box-sizing: border-box;
+    }
+    .glory {
+        width: 960px !important;
+        display: none;
+    }
+    .b-footer {
+        width: auto !important;
+    }
+    .b-search__form.focused,
+    .search-results {
+        width: calc(100% - 60px);
+        left: 30px;
+    }
+    html body .b-content__inline_items,
+    html body.b-premium_user__body .b-content__inline_items {
+        width: auto !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    /* Cards are fixed 174px: spread the columns over the full content width matching player and comment blocks
+       (browsers without grid, e.g. old TVs, keep the inline-block layout) */
+    @supports (display: grid) {
+        html body .b-content__inline_items,
+        html body.b-premium_user__body .b-content__inline_items {
+            --r4-card-gap: 6px;
+            display: grid !important;
+            float: none !important; /* the site floats the list: a floated grid shrinks to one column */
+            grid-template-columns: repeat(auto-fill, 174px) !important;
+            column-gap: var(--r4-card-gap) !important;
+            justify-content: space-between !important;
+            width: auto !important;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+        }
+        html body .b-content__inline_inner_main .b-content__inline_items,
+        html body.b-premium_user__body .b-content__inline_inner_main .b-content__inline_items {
+            --r4-card-gap: 16px;
+        }
+        html body .b-content__inline_items .b-content__inline_item,
+        html body .b-content__inline_inner_mainprobar .b-content__inline_items .b-content__inline_item,
+        html body .b-content__inline_inner_mainprobar_premium .b-content__inline_items .b-content__inline_item,
+        html body.b-premium_user__body .b-content__inline_inner_mainprobar .b-content__inline_items .b-content__inline_item,
+        html body.b-premium_user__body .b-content__inline_inner_mainprobar_premium .b-content__inline_items .b-content__inline_item {
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+        }
+        html body .b-content__inline_items > .b-navigation,
+        html body.b-premium_user__body .b-content__inline_items > .b-navigation {
+            grid-column: 1 / -1;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+        }
+        html body .b-lp_segment .b-content__inline_inner .b-content__inline_items {
+            display: flex !important;
+            flex-wrap: wrap !important;
+            justify-content: center !important;
+            gap: 12px !important;
+            float: none !important;
+            grid-template-columns: none !important;
+        }
+    }
+
+    /* Remove extra right padding for content page */
+    html body .b-content__columns,
+    html body.b-premium_user__body .b-content__columns {
+        padding-right: 0 !important;
+    }
+
+    /* Remove extra right padding and negative horizontal offsets on all catalog listings (including premium body) */
+    html body .b-content__inline_inner,
+    html body .b-content__inline_inner_main,
+    html body .b-content__inline_inner_mainprobar,
+    html body .b-content__inline_inner_mainprobar_premium,
+    html body.b-premium_user__body .b-content__inline_inner,
+    html body.b-premium_user__body .b-content__inline_inner_main,
+    html body.b-premium_user__body .b-content__inline_inner_mainprobar,
+    html body.b-premium_user__body .b-content__inline_inner_mainprobar_premium {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    /* Style status (HDrezka tracker block) */
+    .b-post__status_wrapper {
+        width: auto !important;
+        margin: 0px 10px 0px 13px !important;
+    }
+
+    /* Style and resize rating block */
+    .b-post__rating_table {
+        width: 100% !important;
+    }
+    .b-post__rating_table td > * {
+        float: right !important;
+    }
+    .b-post__rating_table .label {
+        display: none !important;
+    }
+
+    /* Hide last episode info */
+    .b-post__lastepisodeout {
+        display: none !important;
+    }
+
+    /* Hide support block */
+    .b-post__support_holder {
+        display: none !important;
+    }
+    .b-post__support_holder_report .append {
+        display: none !important;
+    }
+    .b-post__wait_status {
+        display: none !important;
+    }
+
+    /* Hide share label */
+    .b-post__social_holder_wrapper .share-label {
+        display: none !important;
+    }
+
+    /* Hide mixedtext */
+    .b-post__mixedtext {
+        text-indent: -9999px !important;
+        padding: 0 !important;
+        height: 0;
+    }
+
+    /* Settings button at the end of the right header panel, menu opens to the left */
+    .b-tophead-right {
+        overflow: visible !important;
+    }
+
+    .r4-settings.pull-right.r4-settings-float {
+        float: right !important;
+        margin-top: 0;
+    }
+
+    .b-tophead-right .b-theme__switcher,
+    .r4-settings.pull-right:not(.r4-settings-float),
+    .b-tophead-right .r4-settings.pull-right {
+        float: none !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        height: 24px !important;
+        min-height: 24px !important;
+        max-height: 24px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        top: 0 !important;
+        bottom: auto !important;
+        line-height: 0 !important;
+        transform: none !important;
+        vertical-align: middle !important;
+    }
+    .b-tophead-right .b-theme__switcher {
+        line-height: 1 !important;
+    }
+
+    .r4-settings.pull-right {
+        position: relative;
+        width: auto !important;
+        overflow: visible !important;
+    }
+
+    .r4-settings > ul {
+        left: auto !important;
+        right: 0 !important;
+        box-shadow: none !important;
+    }
+
+    .r4-settings > ul:before {
+        left: auto !important;
+        right: 20px;
+    }
+
+    .r4-settings > ul:after {
+        left: auto !important;
+        right: 21px;
+    }
+
+    /* Keep custom setting blocks inside the menu */
+    .r4-settings > ul .r4-setting-subtitles-extra,
+    .r4-settings > ul .r4-setting-services-connections,
+    .r4-settings > ul .r4-setting-opensubtitles-key,
+    .r4-settings > ul .r4-setting-flag-grid {
+        white-space: normal;
+        box-sizing: border-box;
+        max-width: 100%;
+    }
+
+    .r4-setting-subtitles-extra select,
+    .r4-setting-subtitles-extra input.r4-opensubtitles-input,
+    .r4-setting-subtitles-extra input.r4-opensubtitles-button,
+    .r4-setting-services-connections select,
+    .r4-setting-services-connections input.r4-opensubtitles-input,
+    .r4-setting-services-connections input.r4-opensubtitles-button {
+        display: block;
+        width: 100% !important;
+        max-width: 100%;
+        box-sizing: border-box;
+        margin: 3px 0 !important;
+        min-width: 0;
+    }
+
+    .r4-setting-subtitles-extra form,
+    .r4-setting-services-connections form {
+        display: block !important;
+    }
+
+    /* Flag grids */
+    .r4-setting-flag-grid {
+        display: block !important;
+    }
+
+    .r4-flag-grid {
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 4px;
+        margin: 6px 0;
+    }
+
+    .r4-flag-cell {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 3px;
+        min-width: 0;
+        padding: 5px 2px;
+        background: rgba(255, 255, 255, .04);
+        border: 1px solid transparent;
+        color: inherit;
+        font: inherit;
+        line-height: 1.1;
+        cursor: pointer;
+        transition: opacity .15s linear, filter .15s linear, border-color .15s linear, background-color .15s linear;
+    }
+
+    .r4-flag-cell:hover {
+        border-color: #2e859e;
+    }
+
+    .r4-flag {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 30px;
+        height: 20px;
+        object-fit: cover;
+        font-weight: bold;
+        color: #fff;
+    }
+
+    .r4-flag-name {
+        max-width: 100%;
+        overflow: hidden;
+        white-space: normal;
+        overflow-wrap: normal;
+        hyphens: auto;
+        text-align: center;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        min-height: 2.2em;
+        color: #bbb;
+    }
+
+    .r4-setting-subtitles-extra label,
+    .r4-setting-subtitles-extra .r4-subtitles-setting-label {
+        white-space: normal !important;
+        overflow-wrap: anywhere;
+    }
+
+    .r4-setting-subtitles-extra label:not(.r4-translate-target-item):not(.r4-subtitles-tools-item):not(.r4-subtitles-deactivate-item):not(.r4-custom-checkbox-item):not(.r4-custom-radio-item) {
+        display: flex;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    .r4-settings > ul .r4-tooltip .tooltiptext {
+        left: auto !important;
+        right: 0 !important;
+        margin-left: 0 !important;
+        width: 300px;
+        max-width: 300px;
+        white-space: normal;
+    }
+
+    .r4-settings > ul .r4-tooltip .tooltiptext small {
+        font-size: inherit;
+    }
+
+    .r4-settings > ul .r4-tooltip .tooltiptext::after {
+        display: none !important;
+    }
+
+    .r4-settings > ul .r4-tooltip .tooltiptext a {
+        color: #5cc8f0 !important;
+    }
+
+    .r4-settings > ul .r4-tooltip:not(:hover) .tooltiptext {
+        display: none;
+    }
+
+    .r4-flag-dim {
+        opacity: .45;
+        filter: grayscale(.6);
+    }
+
+    .r4-flag-hide {
+        opacity: .15;
+        filter: grayscale(1);
+    }
+
+    .r4-flag-keep {
+        outline: 2px solid #2e859e;
+        outline-offset: -2px;
+    }
+
+    .r4-country-actions {
+        display: flex;
+        gap: 6px;
+    }
+
+    .r4-country-actions > button {
+        flex: 1;
+    }
+
+    .r4-country-invert.active {
+        background: #2e859e !important;
+        color: #ddd !important;
+    }
+
+    .r4-flag-grid-hint {
+        display: block;
+        opacity: .8;
+    }
+
+    /* Modified copy: hide Greasy Fork update link so the original does not overwrite it */
+    .r4-tumbler-settings-update {
+        display: none !important;
+    }
+
+    /* Global unified checkbox and radio styling matching extension panel */
+    input[type="checkbox"] {
+        -webkit-appearance: none !important;
+        appearance: none !important;
+        margin: 0;
+        padding: 0;
+        width: 14px;
+        height: 14px;
+        min-width: 14px;
+        min-height: 14px;
+        line-height: normal !important;
+        box-sizing: border-box !important;
+        background-color: #1a262d !important;
+        border: 1px solid #444 !important;
+        border-radius: 3px !important;
+        -webkit-border-radius: 3px !important;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        vertical-align: middle;
+        cursor: pointer;
+        flex: none;
+        outline: none !important;
+        position: relative;
+        transition: background-color .15s ease, border-color .15s ease;
+    }
+    input[type="checkbox"]:checked,
+    input[type="checkbox"]:indeterminate {
+        background-color: #2e859e !important;
+        border: 1px solid #444 !important;
+    }
+    input[type="checkbox"]:checked::after {
+        content: "";
+        width: 3.5px;
+        height: 6.5px;
+        border: solid #ffffff;
+        border-width: 0 1.6px 1.6px 0;
+        transform: rotate(45deg);
+        margin-bottom: 1.5px;
+        display: block;
+    }
+    input[type="checkbox"]:indeterminate::after {
+        content: "";
+        width: 7px;
+        height: 1.6px;
+        background-color: #ffffff;
+        display: block;
+    }
+    input[type="radio"] {
+        -webkit-appearance: none !important;
+        appearance: none !important;
+        margin: 0;
+        padding: 0;
+        width: 14px;
+        height: 14px;
+        min-width: 14px;
+        min-height: 14px;
+        box-sizing: border-box !important;
+        border-radius: 50% !important;
+        -webkit-border-radius: 50% !important;
+        background-color: #1a262d !important;
+        border: 1px solid #444 !important;
+        outline: none !important;
+        cursor: pointer;
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        vertical-align: middle;
+        flex: none;
+        transition: background-color .15s ease, border-color .15s ease;
+    }
+    input[type="radio"]:checked {
+        background-color: #2e859e !important;
+        border: 1px solid #444 !important;
+    }
+    input[type="radio"]:checked::after {
+        content: "";
+        width: 5px;
+        height: 5px;
+        border-radius: 50%;
+        background-color: #ffffff;
+        display: block;
+    }
+    input[type="checkbox"]:disabled,
+    input[type="radio"]:disabled {
+        opacity: .45;
+        cursor: default !important;
+    }
+
+    /* Global ban on not-allowed cursor anywhere in the userscript */
+    *:disabled,
+    [disabled],
+    [aria-disabled="true"],
+    .is-disabled,
+    .disabled,
+    [style*="not-allowed"],
+    .r4-setting-subtitles-extra *:disabled,
+    .r4-setting-subtitles-extra [aria-disabled="true"],
+    .r4-setting-subtitles-extra .is-disabled,
+    .r4-setting-subtitles-extra .is-disabled *,
+    .r4-subtitles-list-wrapper *:disabled,
+    .r4-subtitles-list-wrapper [aria-disabled="true"],
+    .r4-subtitles-list-wrapper .is-disabled,
+    .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item.r4-ineligible-translate-source:not(.r4-tile-translating),
+    .r4-subs-head-button.is-disabled,
+    .r4-dev-modal-overlay *:disabled,
+    .r4-dev-modal-overlay [disabled],
+    .r4-settings *:disabled,
+    .r4-settings [disabled],
+    .r4-setting-submenu > ul.r4-category-content-disabled,
+    .r4-setting-submenu > ul.r4-category-content-disabled {
+        cursor: default !important;
+    }
+
+    /* !css */
+
+    

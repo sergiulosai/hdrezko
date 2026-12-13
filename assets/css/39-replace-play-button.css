@@ -1,0 +1,128 @@
+
+        /* css */
+        @keyframes r4-center-play-spin {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+        body.r4-player-replace-play-enabled .r4-center-play-layer,
+        body.r4-player-replace-play-enabled .r4-center-play-layer:hover,
+        body.r4-player-replace-play-enabled .r4-center-play-layer:focus,
+        body.r4-player-replace-play-enabled .r4-center-play-layer:focus-within,
+        body.r4-player-replace-play-enabled .r4-center-play-layer:focus-visible,
+        body.r4-player-replace-play-enabled .r4-center-play-layer:active,
+        body.r4-player-replace-play-enabled .r4-center-play-layer::before,
+        body.r4-player-replace-play-enabled .r4-center-play-layer::after,
+        body.r4-player-replace-play-enabled .r4-center-play-suppressed,
+        body.r4-player-replace-play-enabled .r4-center-play-suppressed:hover,
+        body.r4-player-replace-play-enabled .r4-center-play-suppressed:focus,
+        body.r4-player-replace-play-enabled .r4-center-play-suppressed:focus-within,
+        body.r4-player-replace-play-enabled .r4-center-play-suppressed:focus-visible,
+        body.r4-player-replace-play-enabled .r4-center-play-suppressed:active,
+        body.r4-player-replace-play-enabled .r4-center-play-suppressed::before,
+        body.r4-player-replace-play-enabled .r4-center-play-suppressed::after,
+        body.r4-player-replace-play-enabled .r4-center-play-suppressed > *,
+        body.r4-player-replace-play-hidden .r4-center-play-layer,
+        body.r4-player-replace-play-hidden .r4-center-play-layer:hover,
+        body.r4-player-replace-play-hidden .r4-center-play-layer:focus,
+        body.r4-player-replace-play-hidden .r4-center-play-layer:focus-within,
+        body.r4-player-replace-play-hidden .r4-center-play-layer:focus-visible,
+        body.r4-player-replace-play-hidden .r4-center-play-layer:active,
+        body.r4-player-replace-play-hidden .r4-center-play-layer::before,
+        body.r4-player-replace-play-hidden .r4-center-play-layer::after,
+        body.r4-player-replace-play-hidden .r4-center-play-suppressed,
+        body.r4-player-replace-play-hidden .r4-center-play-suppressed:hover,
+        body.r4-player-replace-play-hidden .r4-center-play-suppressed:focus,
+        body.r4-player-replace-play-hidden .r4-center-play-suppressed:focus-within,
+        body.r4-player-replace-play-hidden .r4-center-play-suppressed:focus-visible,
+        body.r4-player-replace-play-hidden .r4-center-play-suppressed:active,
+        body.r4-player-replace-play-hidden .r4-center-play-suppressed::before,
+        body.r4-player-replace-play-hidden .r4-center-play-suppressed::after,
+        body.r4-player-replace-play-hidden .r4-center-play-suppressed > * {
+            background: transparent !important;
+            background-color: transparent !important;
+            background-image: none !important;
+            border: 0 !important;
+            border-width: 0 !important;
+            border-style: none !important;
+            border-color: transparent !important;
+            outline: 0 !important;
+            outline-width: 0 !important;
+            outline-style: none !important;
+            box-shadow: none !important;
+        }
+        body.r4-player-replace-play-enabled .r4-center-play-layer,
+        body.r4-player-replace-play-enabled .r4-center-play-suppressed,
+        body.r4-player-replace-play-hidden .r4-center-play-layer,
+        body.r4-player-replace-play-hidden .r4-center-play-suppressed {
+            overflow: visible !important;
+        }
+        body.r4-player-replace-play-enabled .r4-center-play-suppressed,
+        body.r4-player-replace-play-enabled .r4-center-play-suppressed *,
+        body.r4-player-replace-play-hidden .r4-center-play-suppressed,
+        body.r4-player-replace-play-hidden .r4-center-play-suppressed * {
+            opacity: 0 !important;
+        }
+        body.r4-player-replace-play-enabled.r4-center-play-visible #cdnplayer-preloader,
+        body.r4-player-replace-play-enabled.r4-center-play-visible #cdnplayer-preloader *,
+        body.r4-player-replace-play-enabled.r4-center-play-loading #cdnplayer-preloader,
+        body.r4-player-replace-play-enabled.r4-center-play-loading #cdnplayer-preloader * {
+            opacity: 0 !important;
+        }
+        body.r4-player-replace-play-enabled .r4-center-play-host-rel {
+            position: relative !important;
+        }
+        .r4-center-play-icon {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            width: 72px;
+            height: 72px;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            pointer-events: none;
+            z-index: 2;
+            color: #3c9ab5;
+            transition: color .15s ease;
+        }
+        body.r4-player-replace-play-enabled.r4-center-play-visible .r4-center-play-icon,
+        body.r4-player-replace-play-enabled.r4-center-play-loading .r4-center-play-icon {
+            display: flex;
+        }
+        body.r4-player-replace-play-enabled:not(.r4-center-play-loading) .r4-center-play-icon.r4-center-play-hovered {
+            color: #ffffff;
+        }
+        body.r4-player-replace-play-enabled.r4-center-play-loading #oframecdnplayer:not(.r4-player-idle) .r4-center-play-layer,
+        body.r4-player-replace-play-enabled.r4-center-play-loading #oframecdnplayer:not(.r4-player-idle) .r4-center-play-layer *,
+        body.r4-player-replace-play-enabled.r4-center-play-loading #oframecdnplayer:not(.r4-player-idle) .r4-center-play-suppressed,
+        body.r4-player-replace-play-enabled.r4-center-play-loading #oframecdnplayer:not(.r4-player-idle) .r4-center-play-suppressed *,
+        body.r4-player-replace-play-enabled.r4-center-play-loading #cdnplayer .r4-center-play-layer,
+        body.r4-player-replace-play-enabled.r4-center-play-loading #cdnplayer .r4-center-play-layer *,
+        body.r4-player-replace-play-enabled.r4-center-play-loading #cdnplayer .r4-center-play-suppressed,
+        body.r4-player-replace-play-enabled.r4-center-play-loading #cdnplayer .r4-center-play-suppressed * {
+            cursor: default !important;
+        }
+        body.r4-player-replace-play-enabled.r4-center-play-loading #oframecdnplayer.r4-player-idle .r4-center-play-layer,
+        body.r4-player-replace-play-enabled.r4-center-play-loading #oframecdnplayer.r4-player-idle .r4-center-play-layer *,
+        body.r4-player-replace-play-enabled.r4-center-play-loading #oframecdnplayer.r4-player-idle .r4-center-play-suppressed,
+        body.r4-player-replace-play-enabled.r4-center-play-loading #oframecdnplayer.r4-player-idle .r4-center-play-suppressed * {
+            cursor: none !important;
+        }
+        .r4-center-play-svg {
+            display: block;
+            width: 72px;
+            height: 72px;
+            max-width: none;
+            max-height: none;
+            transform-origin: 50% 50%;
+        }
+        body.r4-player-replace-play-enabled.r4-center-play-loading .r4-center-play-svg {
+            animation: r4-center-play-spin 1s linear infinite;
+        }
+        /* !css */
+        

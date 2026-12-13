@@ -1,0 +1,46 @@
+
+
+        /* css */
+
+        /* Rating */
+
+        .b-content__inline_item-link > .rating {
+            display: none;
+        }
+
+        body.r4-imdb:not(.r4-hide-card-ratings) .b-content__inline_item-link > .rating {
+            display: block;
+        }
+
+        .b-content__inline_item-link > .rating {
+            position: relative;
+            line-height: 15px;
+            font-size: 11px;
+            font-weight: normal;
+            margin-top: 3px;
+        }
+        .b-content__inline_item-link > .rating .rating-votes {
+            font-size: 9px;
+        }
+        .b-content__inline_item-link > .rating .rating-value {
+            padding-left: 29px;
+            background-size: auto 24px;
+            background-position: left -6px;
+            background-repeat: no-repeat;
+            background-image: url({{r4.images.imdb}});
+            color: black;
+            filter: invert(69%) sepia(0%) saturate(576%) hue-rotate(139deg) brightness(88%) contrast(98%);  /* https://codepen.io/sosuke/pen/Pjoqqp */
+        }
+        .b-content__inline_item-link > .rating .rating-value.low {
+            filter: invert(30%) sepia(53%) saturate(2254%) hue-rotate(337deg) brightness(97%) contrast(95%);
+        }
+        .b-content__inline_item-link > .rating .rating-value.medium {
+            filter: invert(66%) sepia(77%) saturate(1448%) hue-rotate(347deg) brightness(99%) contrast(91%);
+        }
+        .b-content__inline_item-link > .rating .rating-value.high {
+            filter: invert(68%) sepia(79%) saturate(5115%) hue-rotate(105deg) brightness(99%) contrast(99%);
+        }
+
+        /* !css */
+
+        

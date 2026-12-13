@@ -1,0 +1,56 @@
+
+
+        /* css */
+
+        body.r4-comments-hide #hd-comments-list,
+        body.r4-comments-hide #hd-comments-navigation {
+            display: none;
+        }
+
+        .r4-comments-title {
+            margin-bottom: 13px;
+            overflow: hidden;
+        }
+
+        .r4-comments-title .title {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            float: left;
+        }
+
+        .r4-act {
+            color: #878586;
+            cursor: pointer;
+            float: right;
+            font-size: 12px;
+            font-weight: normal;
+        }
+
+        .r4-act:hover {
+            text-decoration: underline;
+        }
+
+        .r4-act-show {
+            display: none;
+        }
+
+        .r4-act-hide {
+            display: block;
+        }
+
+        body.r4-comments-hide .r4-act-show {
+            display: block;
+        }
+
+        body.r4-comments-hide .r4-act-hide {
+            display: none;
+        }
+
+        body.r4-comments-hide .b-content__crumbs {
+            margin-top: 30px;
+        }
+
+        /* !css */
+
+        

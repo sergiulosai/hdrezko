@@ -1,0 +1,119 @@
+
+        /* css */
+        html body.r4-cards-tiny .b-content__inline_items,
+        html body.b-premium_user__body.r4-cards-tiny .b-content__inline_items {
+            grid-template-columns: repeat(auto-fill, 50px) !important;
+            column-gap: var(--r4-card-gap, 6px) !important;
+        }
+
+        html body.r4-cards-small .b-content__inline_items,
+        html body.b-premium_user__body.r4-cards-small .b-content__inline_items {
+            grid-template-columns: repeat(auto-fill, 100px) !important;
+            column-gap: var(--r4-card-gap, 6px) !important;
+        }
+
+        html body.r4-cards-large .b-content__inline_items,
+        html body.b-premium_user__body.r4-cards-large .b-content__inline_items {
+            grid-template-columns: repeat(auto-fill, 240px) !important;
+            column-gap: var(--r4-card-gap, 6px) !important;
+        }
+
+        html body.r4-cards-tiny .b-content__inline_items .b-content__inline_item,
+        html body.r4-cards-tiny .b-content__inline_inner_mainprobar .b-content__inline_items .b-content__inline_item,
+        html body.r4-cards-tiny .b-content__inline_inner_mainprobar_premium .b-content__inline_items .b-content__inline_item,
+        html body.b-premium_user__body.r4-cards-tiny .b-content__inline_inner_mainprobar .b-content__inline_items .b-content__inline_item,
+        html body.b-premium_user__body.r4-cards-tiny .b-content__inline_inner_mainprobar_premium .b-content__inline_items .b-content__inline_item {
+            width: 50px !important;
+            margin: 0 0 10px 0 !important;
+            font-size: 9px;
+            line-height: 11px;
+        }
+
+        html body.r4-cards-tiny .b-content__inline_items .b-content__inline_item-link,
+        html body.b-premium_user__body.r4-cards-tiny .b-content__inline_items .b-content__inline_item-link {
+            overflow-wrap: anywhere;
+        }
+
+        html body.r4-cards-tiny .b-content__inline_items .b-content__inline_item-link > a,
+        html body.r4-cards-tiny .b-content__inline_items .b-content__inline_item-link > a:visited,
+        html body.b-premium_user__body.r4-cards-tiny .b-content__inline_items .b-content__inline_item-link > a,
+        html body.b-premium_user__body.r4-cards-tiny .b-content__inline_items .b-content__inline_item-link > a:visited {
+            font-size: 10px !important;
+            font-weight: normal !important;
+            line-height: 12px !important;
+        }
+
+        html body.r4-cards-tiny .b-content__inline_items .b-content__inline_item-link > .rating {
+            font-size: 9px;
+            line-height: 12px;
+        }
+        html body.r4-cards-tiny .b-content__inline_items .b-content__inline_item-link > .rating .rating-value {
+            padding-left: 16px;
+            background-size: auto 14px;
+            background-position: left -2px;
+        }
+
+        html body.r4-cards-small .b-content__inline_items .b-content__inline_item,
+        html body.r4-cards-small .b-content__inline_inner_mainprobar .b-content__inline_items .b-content__inline_item,
+        html body.r4-cards-small .b-content__inline_inner_mainprobar_premium .b-content__inline_items .b-content__inline_item,
+        html body.b-premium_user__body.r4-cards-small .b-content__inline_inner_mainprobar .b-content__inline_items .b-content__inline_item,
+        html body.b-premium_user__body.r4-cards-small .b-content__inline_inner_mainprobar_premium .b-content__inline_items .b-content__inline_item {
+            width: 100px !important;
+            margin: 0 0 16px 0 !important;
+            font-size: 10px;
+            line-height: 12px;
+        }
+
+        html body.r4-cards-small .b-content__inline_items .b-content__inline_item-link > a,
+        html body.r4-cards-small .b-content__inline_items .b-content__inline_item-link > a:visited,
+        html body.b-premium_user__body.r4-cards-small .b-content__inline_items .b-content__inline_item-link > a,
+        html body.b-premium_user__body.r4-cards-small .b-content__inline_items .b-content__inline_item-link > a:visited {
+            font-size: 12px !important;
+            font-weight: normal !important;
+            line-height: 15px !important;
+        }
+
+        html body.r4-cards-large .b-content__inline_items .b-content__inline_item,
+        html body.r4-cards-large .b-content__inline_inner_mainprobar .b-content__inline_items .b-content__inline_item,
+        html body.r4-cards-large .b-content__inline_inner_mainprobar_premium .b-content__inline_items .b-content__inline_item,
+        html body.b-premium_user__body.r4-cards-large .b-content__inline_inner_mainprobar .b-content__inline_items .b-content__inline_item,
+        html body.b-premium_user__body.r4-cards-large .b-content__inline_inner_mainprobar_premium .b-content__inline_items .b-content__inline_item {
+            width: 240px !important;
+            margin: 0 0 24px 0 !important;
+            font-size: 12px;
+        }
+
+        body.r4-cards-tiny .b-content__inline_items .b-content__inline_item-cover,
+        body.r4-cards-small .b-content__inline_items .b-content__inline_item-cover,
+        body.r4-cards-large .b-content__inline_items .b-content__inline_item-cover {
+            width: auto !important;
+            height: auto !important;
+        }
+
+        body.r4-cards-tiny .b-content__inline_items .b-content__inline_item-cover img,
+        body.r4-cards-small .b-content__inline_items .b-content__inline_item-cover img,
+        body.r4-cards-large .b-content__inline_items .b-content__inline_item-cover img,
+        body.r4-cards-huge .b-content__inline_items .b-content__inline_item-cover img {
+            width: 100% !important;
+            height: auto !important;
+        }
+        html body.r4-cards-huge .b-content__inline_items,
+        html body.b-premium_user__body.r4-cards-huge .b-content__inline_items {
+            grid-template-columns: repeat(auto-fill, 340px) !important;
+            column-gap: var(--r4-card-gap, 6px) !important;
+        }
+        html body.r4-cards-huge .b-content__inline_items .b-content__inline_item,
+        html body.r4-cards-huge .b-content__inline_inner_mainprobar .b-content__inline_items .b-content__inline_item,
+        html body.r4-cards-huge .b-content__inline_inner_mainprobar_premium .b-content__inline_items .b-content__inline_item,
+        html body.b-premium_user__body.r4-cards-huge .b-content__inline_inner_mainprobar .b-content__inline_items .b-content__inline_item,
+        html body.b-premium_user__body.r4-cards-huge .b-content__inline_inner_mainprobar_premium .b-content__inline_items .b-content__inline_item {
+            width: 340px !important;
+            margin: 0 0 28px 0 !important;
+            font-size: 13px;
+        }
+        body.r4-cards-huge .b-content__inline_items .b-content__inline_item-cover {
+            width: auto !important;
+            height: auto !important;
+        }
+        /* !css */
+        

@@ -1,0 +1,39 @@
+
+
+        /* css */
+
+        /* Hide some ads containers */
+
+        body.r4-hide-ads .b-content__main > .b-post__mixedtext + div[style][id],
+        body.r4-hide-ads .b-content__main > .b-post__rating_table + div[style][id],
+        body.r4-hide-ads .b-content__main > div > .b-player > .b-player__network_issues_holder + div[style]:not([class]),
+        body.r4-hide-ads .b-content__main > div > .b-player > a[target='_blank'],
+        body.r4-hide-ads .b-content__main + div[id],
+        body.r4-hide-ads .b-content__inline > .b-content__inline_inner > .b-content__inline_items + div[id],
+        body.r4-hide-ads .b-wrapper .nopadd,
+        body.r4-hide-ads .b-seriesupdate__block_list > .b-seriesupdate__block_list_item[data-url=''],
+        body.r4-hide-ads > div[style*='position: fixed;'],
+        body.r4-hide-ads > ins,
+        body.r4-hide-ads .b-post__rating_table + ins,
+        body.r4-hide-ads .ad-branding {
+            display: none !important;
+        }
+
+        /* Active brand fixes */
+        body.r4-hide-ads.active-brand,
+        body.r4-hide-ads.active-brand.pp {
+            padding-top: 0 !important;
+        }
+        @media screen {
+            body.r4-hide-ads.active-brand,
+            body.r4-hide-ads.active-brand.pp {
+                padding-top: 0 !important;
+            }
+        }
+        body.r4-hide-ads.active-brand #wrapper {
+            width: auto !important;
+        }
+
+        /* !css */
+
+        

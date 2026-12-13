@@ -1,0 +1,964 @@
+
+        /* Unified tophead-right geometry and typography in BOTH sticky & non-sticky modes */
+        html body #top-head .b-tophead-right,
+        html body .b-tophead_wrapper .b-tophead-right,
+        html body .b-tophead .b-tophead-right {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: flex-end !important;
+            flex: 0 1 auto !important;
+            min-width: 0 !important;
+            width: auto !important;
+            max-width: 100% !important;
+            flex-wrap: nowrap !important;
+            gap: 14px !important;
+            float: none !important;
+            position: relative !important;
+            left: auto !important;
+            right: auto !important;
+            top: 0 !important;
+            bottom: auto !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            margin-left: auto !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            min-height: 44px !important;
+            height: 44px !important;
+            line-height: 1 !important;
+            box-sizing: border-box !important;
+        }
+
+        html body #top-head .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]),
+        html body .b-tophead_wrapper .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]),
+        html body .b-tophead .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]) {
+            display: inline-flex !important;
+            flex-direction: row !important;
+            flex-wrap: nowrap !important;
+            flex: 0 0 auto !important;
+            align-items: center !important;
+            justify-content: center !important;
+            float: none !important;
+            position: relative !important;
+            top: 0 !important;
+            bottom: auto !important;
+            transform: none !important;
+            width: auto !important;
+            max-width: none !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            line-height: 1 !important;
+            vertical-align: middle !important;
+            white-space: nowrap !important;
+            box-sizing: border-box !important;
+        }
+
+        html body #top-head .b-tophead-right .r4-tophead-btn-target,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-target,
+        html body #top-head .b-tophead-right .r4-tophead-profile-target,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-profile-target,
+        html body #top-head .b-tophead-right .r4-tophead-action-label,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-action-label,
+        html body #top-head .b-tophead-right .r4-tophead-profile-label,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-profile-label,
+        html body #top-head .b-tophead-right .show-login,
+        html body #top-head .b-tophead-right .b-tophead__login,
+        html body #top-head .b-tophead-right .b-tophead__register,
+        html body #top-head .b-tophead-right .b-tophead-history,
+        html body #top-head .b-tophead-right .b-tophead-favorites,
+        html body #top-head .b-tophead-right .r4-tophead-support,
+        html body #top-head .b-tophead-right .r4-tophead-abuse,
+        html body #top-head .b-tophead-right .r4-tophead-search,
+        html body #top-head .b-tophead-right .r4-tophead-theme,
+        html body #top-head .b-tophead-right .b-tophead__profile,
+        html body #top-head .b-tophead-right .b-tophead__profile > a,
+        html body #top-head .b-tophead-right .b-tophead__profile > a > span:not(.b-tophead__ava),
+        html body #top-head .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon) {
+            font-family: var(--r4-site-font, Arial, Helvetica, sans-serif) !important;
+            font-size: 13px !important;
+            font-weight: 500 !important;
+            font-style: normal !important;
+            letter-spacing: normal !important;
+            line-height: 1 !important;
+            text-transform: none !important;
+            text-decoration: none !important;
+            vertical-align: middle !important;
+        }
+
+        html body #top-head .b-tophead-right .b-tophead__profile,
+        html body .b-tophead_wrapper .b-tophead-right .b-tophead__profile {
+            flex: 0 0 auto !important;
+            width: auto !important;
+            min-width: 0 !important;
+            max-width: none !important;
+            overflow: visible !important;
+        }
+
+        html body #top-head .b-tophead-right .r4-tophead-btn-target,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-target,
+        html body #top-head .b-tophead-right .r4-tophead-circle-target,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target,
+        html body #top-head .b-tophead-right .r4-tophead-profile-target,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-profile-target,
+        html body #top-head .b-tophead-right .b-tophead__profile > a,
+        html body .b-tophead_wrapper .b-tophead-right .b-tophead__profile > a {
+            display: inline-flex !important;
+            flex-direction: row !important;
+            flex-wrap: nowrap !important;
+            flex: 0 0 auto !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: auto !important;
+            min-width: 0 !important;
+            max-width: none !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            margin: 0 !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            top: 0 !important;
+            bottom: auto !important;
+            transform: none !important;
+            overflow: visible !important;
+            text-indent: 0 !important;
+            white-space: nowrap !important;
+            box-sizing: border-box !important;
+        }
+
+        html body #top-head .b-tophead-right .r4-tophead-profile-target,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-profile-target,
+        html body #top-head .b-tophead-right .b-tophead__profile > a,
+        html body .b-tophead_wrapper .b-tophead-right .b-tophead__profile > a {
+            gap: 6px !important;
+        }
+
+        /* Header buttons mode: "Иконки" (default), "Тумблеры", "Названия", "Единые" */
+        html body.r4-header-buttons-icons #top-head .b-tophead-right .r4-tophead-btn-target.r4-tophead-btn-has-icon .r4-tophead-action-label,
+        html body.r4-header-buttons-tumblers #top-head .b-tophead-right .r4-tophead-btn-target.r4-tophead-btn-has-icon .r4-tophead-action-label,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .r4-tophead-btn-target.r4-tophead-btn-has-icon .r4-tophead-action-label,
+        html body.r4-header-buttons-icons .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-target.r4-tophead-btn-has-icon .r4-tophead-action-label,
+        html body.r4-header-buttons-tumblers .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-target.r4-tophead-btn-has-icon .r4-tophead-action-label,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-target.r4-tophead-btn-has-icon .r4-tophead-action-label,
+        html body.r4-header-buttons-icons #top-head .b-tophead-right .r4-tophead-btn-wrap.r4-tophead-btn-has-icon > .r4-tophead-action-label,
+        html body.r4-header-buttons-tumblers #top-head .b-tophead-right .r4-tophead-btn-wrap.r4-tophead-btn-has-icon > .r4-tophead-action-label,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .r4-tophead-btn-wrap.r4-tophead-btn-has-icon > .r4-tophead-action-label,
+        html body.r4-header-buttons-icons .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-wrap.r4-tophead-btn-has-icon > .r4-tophead-action-label,
+        html body.r4-header-buttons-tumblers .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-wrap.r4-tophead-btn-has-icon > .r4-tophead-action-label,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-wrap.r4-tophead-btn-has-icon > .r4-tophead-action-label,
+        html body.r4-header-buttons-icons #top-head .b-tophead-right .r4-tophead-profile-target.r4-tophead-btn-has-icon .r4-tophead-profile-label,
+        html body.r4-header-buttons-tumblers #top-head .b-tophead-right .r4-tophead-profile-target.r4-tophead-btn-has-icon .r4-tophead-profile-label,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .r4-tophead-profile-target.r4-tophead-btn-has-icon .r4-tophead-profile-label,
+        html body.r4-header-buttons-icons .b-tophead_wrapper .b-tophead-right .r4-tophead-profile-target.r4-tophead-btn-has-icon .r4-tophead-profile-label,
+        html body.r4-header-buttons-tumblers .b-tophead_wrapper .b-tophead-right .r4-tophead-profile-target.r4-tophead-btn-has-icon .r4-tophead-profile-label,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) .b-tophead_wrapper .b-tophead-right .r4-tophead-profile-target.r4-tophead-btn-has-icon .r4-tophead-profile-label,
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+        html body.r4-sticky-header.r4-header-buttons-tumblers #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+        html body.r4-sticky-header.r4-header-buttons-icons .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+        html body.r4-sticky-header.r4-header-buttons-tumblers .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header.r4-header-buttons-tumblers #top-head .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon) {
+            display: none !important;
+        }
+
+        html body.r4-header-buttons-icons #top-head .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body.r4-header-buttons-tumblers #top-head .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body.r4-header-buttons-icons .b-tophead_wrapper .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body.r4-header-buttons-tumblers .b-tophead_wrapper .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) .b-tophead_wrapper .r4-tophead-circle-target .r4-tophead-circle-icon {
+            margin: 0 !important;
+        }
+
+        html body.r4-header-buttons-icons #top-head .r4-tophead-circle-target,
+        html body.r4-header-buttons-tumblers #top-head .r4-tophead-circle-target,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .r4-tophead-circle-target,
+        html body.r4-header-buttons-icons #top-head .b-tophead__profile.r4-tophead-profile-target,
+        html body.r4-header-buttons-tumblers #top-head .b-tophead__profile.r4-tophead-profile-target,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead__profile.r4-tophead-profile-target,
+        html body.r4-header-buttons-icons .b-tophead_wrapper .b-tophead__profile.r4-tophead-profile-target,
+        html body.r4-header-buttons-tumblers .b-tophead_wrapper .b-tophead__profile.r4-tophead-profile-target,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) .b-tophead_wrapper .b-tophead__profile.r4-tophead-profile-target {
+            gap: 0 !important;
+        }
+
+        html body.r4-header-buttons-icons #top-head .b-tophead-right,
+        html body.r4-header-buttons-tumblers #top-head .b-tophead-right,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right,
+        html body.r4-header-buttons-icons .b-tophead_wrapper .b-tophead-right,
+        html body.r4-header-buttons-tumblers .b-tophead_wrapper .b-tophead-right,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) .b-tophead_wrapper .b-tophead-right {
+            gap: 10px !important;
+        }
+
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]),
+        html body.r4-sticky-header.r4-header-buttons-tumblers #top-head .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]),
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]),
+        html body.r4-sticky-header.r4-header-buttons-icons .b-tophead_wrapper .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]),
+        html body.r4-sticky-header.r4-header-buttons-tumblers .b-tophead_wrapper .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]),
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) .b-tophead_wrapper .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]),
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body.r4-sticky-header.r4-header-buttons-tumblers #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings {
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+        }
+
+        html body.r4-header-buttons-icons #top-head .b-tophead-right .r4-settings.pull-right,
+        html body.r4-header-buttons-tumblers #top-head .b-tophead-right .r4-settings.pull-right,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .r4-settings.pull-right,
+        html body.r4-header-buttons-icons .b-tophead_wrapper .b-tophead-right .r4-settings.pull-right,
+        html body.r4-header-buttons-tumblers .b-tophead_wrapper .b-tophead-right .r4-settings.pull-right,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) .b-tophead_wrapper .b-tophead-right .r4-settings.pull-right,
+        html body.r4-header-buttons-icons #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body.r4-header-buttons-tumblers #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body.r4-header-buttons-icons #top-head .b-tophead-right .r4-hdrezko-logo,
+        html body.r4-header-buttons-tumblers #top-head .b-tophead-right .r4-hdrezko-logo,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .r4-hdrezko-logo {
+            width: 24px !important;
+            min-width: 24px !important;
+            max-width: 24px !important;
+            gap: 0 !important;
+        }
+
+        html body.r4-header-buttons-icons #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage,
+        html body.r4-header-buttons-tumblers #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage,
+        html body.r4-header-buttons-icons .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo .r4-logo-stage,
+        html body.r4-header-buttons-tumblers .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo .r4-logo-stage,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo .r4-logo-stage {
+            display: inline-flex !important;
+            margin: 0 !important;
+        }
+
+        html body.r4-header-buttons-icons #top-head .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-header-buttons-tumblers #top-head .b-tophead-right .r4-hdrezko-logo-label,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-header-buttons-icons .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-header-buttons-tumblers .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo-label,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo-label {
+            display: none !important;
+        }
+
+        /* Reusable pill tumbler for header buttons supporting 2-step or 3+ step states */
+        html body #top-head .b-tophead-right .r4-hdr-tumbler,
+        html body .b-tophead_wrapper .b-tophead-right .r4-hdr-tumbler {
+            position: relative !important;
+            display: none !important;
+            align-items: center !important;
+            justify-content: flex-start !important;
+            flex: 0 0 auto !important;
+            width: calc(24px + (var(--r4-tumbler-steps, 2) - 1) * 24px) !important;
+            min-width: calc(24px + (var(--r4-tumbler-steps, 2) - 1) * 24px) !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            border-radius: 999px !important;
+            background: rgba(34, 49, 56, 0.92) !important;
+            box-shadow: inset 0 0 0 1px rgba(130, 165, 180, 0.30) !important;
+            box-sizing: border-box !important;
+            overflow: hidden !important;
+            user-select: none !important;
+            vertical-align: middle !important;
+            cursor: pointer !important;
+        }
+        html body #top-head .b-tophead-right .r4-hdr-tumbler-thumb,
+        html body .b-tophead_wrapper .b-tophead-right .r4-hdr-tumbler-thumb {
+            position: absolute !important;
+            top: 50% !important;
+            left: 0 !important;
+            width: 24px !important;
+            height: 24px !important;
+            border-radius: 50% !important;
+            background: #3c9ab5 !important;
+            transform: translate(calc(var(--r4-tumbler-index, 0) * 24px), -50%) !important;
+            transition: transform .18s cubic-bezier(.4, 0, .2, 1), background-color .15s ease !important;
+            z-index: 0 !important;
+            pointer-events: none !important;
+        }
+        html body #top-head .b-tophead-right .r4-hdr-tumbler-steps,
+        html body .b-tophead_wrapper .b-tophead-right .r4-hdr-tumbler-steps {
+            position: relative !important;
+            z-index: 1 !important;
+            display: flex !important;
+            align-items: center !important;
+            width: 100% !important;
+            height: 100% !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        html body #top-head .b-tophead-right .r4-tophead-circle-target .r4-hdr-tumbler .r4-hdr-tumbler-step,
+        html body #top-head .b-tophead-right .r4-tophead-circle-target:hover .r4-hdr-tumbler .r4-hdr-tumbler-step,
+        html body #top-head .b-tophead-right .r4-tophead-circle-target:active .r4-hdr-tumbler .r4-hdr-tumbler-step,
+        html body #top-head .b-tophead-right .r4-tophead-circle-target.active .r4-hdr-tumbler .r4-hdr-tumbler-step,
+        html body #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-active .r4-hdr-tumbler .r4-hdr-tumbler-step,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target .r4-hdr-tumbler .r4-hdr-tumbler-step,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target:hover .r4-hdr-tumbler .r4-hdr-tumbler-step,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target.active .r4-hdr-tumbler .r4-hdr-tumbler-step,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target.r4-tophead-active .r4-hdr-tumbler .r4-hdr-tumbler-step {
+            flex: 0 0 24px !important;
+            width: 24px !important;
+            height: 24px !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            margin: 0 !important;
+            color: #8b969c !important;
+            transition: none !important;
+            pointer-events: auto !important;
+            cursor: pointer !important;
+        }
+        html body #top-head .b-tophead-right .r4-tophead-circle-target .r4-hdr-tumbler .r4-hdr-tumbler-step.is-active,
+        html body #top-head .b-tophead-right .r4-tophead-circle-target:hover .r4-hdr-tumbler .r4-hdr-tumbler-step.is-active,
+        html body #top-head .b-tophead-right .r4-tophead-circle-target:active .r4-hdr-tumbler .r4-hdr-tumbler-step.is-active,
+        html body #top-head .b-tophead-right .r4-tophead-circle-target.active .r4-hdr-tumbler .r4-hdr-tumbler-step.is-active,
+        html body #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-active .r4-hdr-tumbler .r4-hdr-tumbler-step.is-active,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target .r4-hdr-tumbler .r4-hdr-tumbler-step.is-active,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target:hover .r4-hdr-tumbler .r4-hdr-tumbler-step.is-active,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target.active .r4-hdr-tumbler .r4-hdr-tumbler-step.is-active,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target.r4-tophead-active .r4-hdr-tumbler .r4-hdr-tumbler-step.is-active {
+            color: #060f13 !important;
+        }
+        html body #top-head .b-tophead-right .r4-hdr-tumbler-svg,
+        html body #top-head .b-tophead-right .r4-hdr-tumbler-svg *,
+        html body .b-tophead_wrapper .b-tophead-right .r4-hdr-tumbler-svg,
+        html body .b-tophead_wrapper .b-tophead-right .r4-hdr-tumbler-svg * {
+            display: block !important;
+            color: inherit !important;
+            fill: currentColor !important;
+            pointer-events: none !important;
+        }
+        html body #top-head .b-tophead-right .r4-hdr-tumbler:hover .r4-hdr-tumbler-thumb,
+        html body .b-tophead_wrapper .b-tophead-right .r4-hdr-tumbler:hover .r4-hdr-tumbler-thumb {
+            background: #ddd !important;
+        }
+
+        /* "Тумблеры" and "Единые": show tumblers for controls that support them (desktop > 590px & not 580px mode) */
+        @media screen and (min-width: 591px) {
+            html body.r4-header-buttons-tumblers:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-has-tumbler,
+            html body.r4-header-buttons-tumblers:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-tophead-has-tumbler {
+                width: auto !important;
+                min-width: max-content !important;
+                max-width: none !important;
+            }
+            html body.r4-header-buttons-tumblers:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-has-tumbler .r4-tophead-circle-icon,
+            html body.r4-header-buttons-tumblers:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-tophead-has-tumbler .r4-tophead-circle-icon,
+            html body.r4-header-buttons-both:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-has-tumbler .r4-tophead-circle-icon,
+            html body.r4-header-buttons-both:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-tophead-has-tumbler .r4-tophead-circle-icon {
+                display: none !important;
+            }
+            html body.r4-header-buttons-tumblers:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-has-tumbler .r4-hdr-tumbler,
+            html body.r4-header-buttons-tumblers:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-tophead-has-tumbler .r4-hdr-tumbler {
+                display: inline-flex !important;
+                margin: 0 !important;
+            }
+            html body.r4-header-buttons-both:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-has-tumbler .r4-hdr-tumbler,
+            html body.r4-header-buttons-both:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-tophead-has-tumbler .r4-hdr-tumbler {
+                display: inline-flex !important;
+                margin: 0 6px 0 0 !important;
+            }
+        }
+
+        /* "Названия": only text labels without icons/tumblers (desktop > 590px & not 580px mode) */
+        @media screen and (min-width: 591px) {
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-circle-icon,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-icon,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-hdr-tumbler,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-hdr-tumbler,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-logo-stage,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-logo-stage,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-btn-target i,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-btn-target svg,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-btn-target img,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-btn-target [class*="icon"],
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-btn-target [class*="sprt"],
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-target i,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-target svg,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-target img,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .b-tophead__ava,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .b-tophead__ava,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-profile-target > i,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-profile-target > svg,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-profile-target > img {
+                display: none !important;
+                width: 0 !important;
+                height: 0 !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                overflow: hidden !important;
+            }
+
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-settings.pull-right,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-settings.pull-right,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-hdrezko-logo,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo {
+                width: auto !important;
+                min-width: 0 !important;
+                max-width: none !important;
+                height: 24px !important;
+                min-height: 24px !important;
+                max-height: 24px !important;
+                line-height: 1 !important;
+            }
+
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-btn-target,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-target {
+                background-image: none !important;
+                padding-left: 0 !important;
+                gap: 0 !important;
+            }
+
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-btn-target::before,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-btn-target::after,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-target::before,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-target::after {
+                content: none !important;
+                display: none !important;
+                background: none !important;
+                width: 0 !important;
+                height: 0 !important;
+            }
+
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-profile-target,
+            html body.r4-header-buttons-labels:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-tophead-profile-target {
+                gap: 0 !important;
+            }
+        }
+
+        html body.r4-header-buttons-both #top-head .b-tophead-right .r4-settings.pull-right,
+        html body.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-settings.pull-right,
+        html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo,
+        html body.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo {
+            width: auto !important;
+            min-width: 0 !important;
+            max-width: none !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            line-height: 1 !important;
+        }
+
+        html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-action-label,
+        html body.r4-header-buttons-labels .b-tophead_wrapper .b-tophead-right .r4-tophead-action-label,
+        html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-header-buttons-labels .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-profile-label,
+        html body.r4-header-buttons-labels .b-tophead_wrapper .b-tophead-right .r4-tophead-profile-label,
+        html body.r4-header-buttons-labels #top-head .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-header-buttons-labels .b-tophead_wrapper .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon) {
+            display: inline-flex !important;
+            align-items: center !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            line-height: 1 !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            top: 0 !important;
+            vertical-align: middle !important;
+            text-transform: none !important;
+            white-space: nowrap !important;
+        }
+
+        /* "Единые": both icon/tumbler and label */
+        html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-circle-icon,
+        html body.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-icon,
+        html body.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage,
+        html body.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo .r4-logo-stage {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: 24px !important;
+            height: 24px !important;
+            min-width: 24px !important;
+            min-height: 24px !important;
+            flex: 0 0 auto !important;
+            margin: 0 6px 0 0 !important;
+            padding: 0 !important;
+        }
+        html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-circle-svg,
+        html body.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-svg {
+            display: block !important;
+            width: 100% !important;
+            height: 100% !important;
+        }
+
+        html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-action-label,
+        html body.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-tophead-action-label,
+        html body.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-profile-label,
+        html body.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-tophead-profile-label,
+        html body.r4-header-buttons-both #top-head .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon) {
+            display: inline-flex !important;
+            align-items: center !important;
+            flex: 0 0 auto !important;
+            position: static !important;
+            float: none !important;
+            width: auto !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            line-height: 1 !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            top: 0 !important;
+            left: auto !important;
+            right: auto !important;
+            vertical-align: middle !important;
+            text-transform: none !important;
+            white-space: nowrap !important;
+        }
+
+        html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-circle-target,
+        html body.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target,
+        html body.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo,
+        html body.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo {
+            gap: 0 !important;
+        }
+
+        html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-profile-target,
+        html body.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-tophead-profile-target {
+            gap: 6px !important;
+        }
+
+        /* Responsive <= 590px (including 580px) AND r4-content-size-mobile ("580 px"): keep 580px centered header & 24px icons */
+        html body.r4-content-size-mobile #top-head,
+        html body.r4-content-size-mobile .b-tophead_wrapper {
+            min-width: 0 !important;
+            max-width: 100% !important;
+            box-sizing: border-box !important;
+        }
+        html body.r4-content-size-mobile #top-head .b-tophead,
+        html body.r4-content-size-mobile #top-head .b-tophead.b-wrapper,
+        html body.r4-content-size-mobile .b-tophead_wrapper .b-tophead {
+            width: 100% !important;
+            min-width: 0 !important;
+            max-width: 580px !important;
+            margin-left: auto !important;
+            margin-right: auto !important;
+            box-sizing: border-box !important;
+        }
+        html body.r4-content-size-mobile #top-head .b-tophead-right,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right,
+        html body.r4-content-size-mobile .b-tophead_wrapper .b-tophead-right {
+            gap: 8px !important;
+        }
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-tophead-btn-target.r4-tophead-btn-has-icon .r4-tophead-action-label,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-btn-target.r4-tophead-btn-has-icon .r4-tophead-action-label,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-btn-target.r4-tophead-btn-has-icon .r4-tophead-action-label,
+        html body.r4-content-size-mobile .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-target.r4-tophead-btn-has-icon .r4-tophead-action-label,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-tophead-btn-wrap.r4-tophead-btn-has-icon > .r4-tophead-action-label,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-btn-wrap.r4-tophead-btn-has-icon > .r4-tophead-action-label,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-btn-wrap.r4-tophead-btn-has-icon > .r4-tophead-action-label,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-tophead-profile-target .r4-tophead-profile-label,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-profile-target .r4-tophead-profile-label,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-profile-target .r4-tophead-profile-label,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .b-tophead__profile .r4-tophead-profile-label,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__profile .r4-tophead-profile-label,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__profile .r4-tophead-profile-label,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .b-tophead__profile .r4-tophead-action-label,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__profile .r4-tophead-action-label,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__profile .r4-tophead-action-label,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .b-tophead__profile .b-tophead__username,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__profile .b-tophead__username,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__profile .b-tophead__username,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-content-size-mobile .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon) {
+            display: none !important;
+        }
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-tophead-circle-target,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-circle-target,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-circle-target,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .b-tophead__profile,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__profile,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__profile,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .b-tophead__profile .r4-tophead-profile-target,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__profile .r4-tophead-profile-target,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__profile .r4-tophead-profile-target,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .b-tophead__profile > a,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__profile > a,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__profile > a,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-tophead-theme,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-theme,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-theme,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-settings.pull-right,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-settings.pull-right,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-settings.pull-right,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-hdrezko-logo,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-hdrezko-logo,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-logo-stage,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-logo-stage,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-logo-stage {
+            display: inline-flex !important;
+            gap: 0 !important;
+            width: 24px !important;
+            min-width: 24px !important;
+            max-width: 24px !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            justify-content: center !important;
+        }
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-hdr-tumbler,
+        html body.r4-content-size-mobile .b-tophead_wrapper .b-tophead-right .r4-hdr-tumbler {
+            display: none !important;
+        }
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-tophead-circle-icon,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-tophead-btn-target .r4-tophead-circle-icon,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-circle-icon,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-btn-target .r4-tophead-circle-icon,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-circle-icon,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-btn-target .r4-tophead-circle-icon,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body.r4-content-size-mobile .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-icon,
+        html body.r4-content-size-mobile.r4-header-buttons-labels .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-target .r4-tophead-circle-icon,
+        html body.r4-content-size-mobile.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-target .r4-tophead-circle-icon {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: 24px !important;
+            min-width: 24px !important;
+            max-width: 24px !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            overflow: visible !important;
+        }
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-tophead-btn-target .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-btn-target .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-btn-target .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+        html body.r4-content-size-mobile .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage svg.r4-hdrezko-logo-svg,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage svg.r4-hdrezko-logo-svg,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage svg.r4-hdrezko-logo-svg,
+        html body.r4-content-size-mobile .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo .r4-logo-stage svg.r4-hdrezko-logo-svg,
+        html body.r4-content-size-mobile.r4-header-buttons-labels .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo .r4-logo-stage svg.r4-hdrezko-logo-svg,
+        html body.r4-content-size-mobile.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo .r4-logo-stage svg.r4-hdrezko-logo-svg {
+            display: block !important;
+            width: 100% !important;
+            height: 100% !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            overflow: visible !important;
+        }
+        html body.r4-content-size-mobile #top-head .b-tophead-right .b-tophead__ava,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__ava,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__ava,
+        html body.r4-content-size-mobile .b-tophead_wrapper .b-tophead-right .b-tophead__ava {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: 20px !important;
+            min-width: 20px !important;
+            max-width: 20px !important;
+            height: 20px !important;
+            min-height: 20px !important;
+            max-height: 20px !important;
+            flex: 0 0 20px !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        html body.r4-content-size-mobile #top-head .b-tophead-right .b-tophead__ava svg.r4-tophead-ava-svg,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__ava svg.r4-tophead-ava-svg,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__ava svg.r4-tophead-ava-svg {
+            display: block !important;
+            width: 11px !important;
+            height: 11px !important;
+        }
+        html body.r4-content-size-mobile #top-head .b-tophead-right .b-tophead__ava img,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__ava img,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__ava img {
+            display: block !important;
+            width: 100% !important;
+            height: 100% !important;
+        }
+
+        @media screen and (max-width: 590px) {
+            html body #top-head,
+            html body .b-tophead_wrapper {
+                min-width: 0 !important;
+                max-width: 100% !important;
+                box-sizing: border-box !important;
+            }
+            html body #top-head .b-tophead,
+            html body .b-tophead_wrapper .b-tophead {
+                width: 100% !important;
+                min-width: 0 !important;
+                max-width: 580px !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+                box-sizing: border-box !important;
+            }
+            html body:not(.r4-content-size-mobile) #top-head .b-tophead,
+            html body:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead {
+                max-width: 100% !important;
+            }
+            html body #top-head .b-tophead-right,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right,
+            html body.r4-header-buttons-both #top-head .b-tophead-right,
+            html body .b-tophead_wrapper .b-tophead-right {
+                gap: 8px !important;
+            }
+            html body #top-head .b-tophead-right .r4-tophead-btn-target.r4-tophead-btn-has-icon .r4-tophead-action-label,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-btn-target.r4-tophead-btn-has-icon .r4-tophead-action-label,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-btn-target.r4-tophead-btn-has-icon .r4-tophead-action-label,
+            html body .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-target.r4-tophead-btn-has-icon .r4-tophead-action-label,
+            html body #top-head .b-tophead-right .r4-tophead-btn-wrap.r4-tophead-btn-has-icon > .r4-tophead-action-label,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-btn-wrap.r4-tophead-btn-has-icon > .r4-tophead-action-label,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-btn-wrap.r4-tophead-btn-has-icon > .r4-tophead-action-label,
+            html body #top-head .b-tophead-right .r4-tophead-profile-target .r4-tophead-profile-label,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-profile-target .r4-tophead-profile-label,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-profile-target .r4-tophead-profile-label,
+            html body #top-head .b-tophead-right .b-tophead__profile .r4-tophead-profile-label,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__profile .r4-tophead-profile-label,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__profile .r4-tophead-profile-label,
+            html body #top-head .b-tophead-right .b-tophead__profile .r4-tophead-action-label,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__profile .r4-tophead-action-label,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__profile .r4-tophead-action-label,
+            html body #top-head .b-tophead-right .b-tophead__profile .b-tophead__username,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__profile .b-tophead__username,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__profile .b-tophead__username,
+            html body #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+            html body #top-head .b-tophead-right .r4-hdrezko-logo-label,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-hdrezko-logo-label,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo-label,
+            html body .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo-label,
+            html body #top-head .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+            html body.r4-header-buttons-both #top-head .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon) {
+                display: none !important;
+            }
+
+            html body #top-head .b-tophead-right .r4-tophead-circle-target,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-circle-target,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-circle-target,
+            html body #top-head .b-tophead-right .b-tophead__profile,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__profile,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__profile,
+            html body #top-head .b-tophead-right .b-tophead__profile .r4-tophead-profile-target,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__profile .r4-tophead-profile-target,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__profile .r4-tophead-profile-target,
+            html body #top-head .b-tophead-right .b-tophead__profile > a,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__profile > a,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__profile > a,
+            html body #top-head .b-tophead-right .r4-tophead-theme,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-theme,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-theme,
+            html body #top-head .b-tophead-right .r4-settings.pull-right,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-settings.pull-right,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-settings.pull-right,
+            html body #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+            html body #top-head .b-tophead-right .r4-hdrezko-logo,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-hdrezko-logo,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo,
+            html body #top-head .b-tophead-right .r4-logo-stage,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-logo-stage,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-logo-stage {
+                display: inline-flex !important;
+                gap: 0 !important;
+                width: 24px !important;
+                min-width: 24px !important;
+                max-width: 24px !important;
+                height: 24px !important;
+                min-height: 24px !important;
+                max-height: 24px !important;
+                padding: 0 !important;
+                margin: 0 !important;
+                justify-content: center !important;
+            }
+
+            html body #top-head .b-tophead-right .r4-hdr-tumbler,
+            html body .b-tophead_wrapper .b-tophead-right .r4-hdr-tumbler {
+                display: none !important;
+            }
+
+            html body #top-head .b-tophead-right .r4-tophead-circle-icon,
+            html body #top-head .b-tophead-right .r4-tophead-btn-target .r4-tophead-circle-icon,
+            html body #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-circle-icon,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-circle-icon,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-btn-target .r4-tophead-circle-icon,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-circle-icon,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-circle-icon,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-btn-target .r4-tophead-circle-icon,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-circle-icon,
+            html body .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-icon,
+            html body.r4-header-buttons-labels .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-target .r4-tophead-circle-icon,
+            html body.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-tophead-btn-target .r4-tophead-circle-icon {
+                display: inline-flex !important;
+                align-items: center !important;
+                justify-content: center !important;
+                width: 24px !important;
+                min-width: 24px !important;
+                max-width: 24px !important;
+                height: 24px !important;
+                min-height: 24px !important;
+                max-height: 24px !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                overflow: visible !important;
+            }
+
+            html body #top-head .b-tophead-right .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+            html body #top-head .b-tophead-right .r4-tophead-btn-target .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-btn-target .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-btn-target .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+            html body .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+            html body #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage svg.r4-hdrezko-logo-svg,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage svg.r4-hdrezko-logo-svg,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage svg.r4-hdrezko-logo-svg,
+            html body .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo .r4-logo-stage svg.r4-hdrezko-logo-svg,
+            html body.r4-header-buttons-labels .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo .r4-logo-stage svg.r4-hdrezko-logo-svg,
+            html body.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo .r4-logo-stage svg.r4-hdrezko-logo-svg {
+                display: block !important;
+                width: 100% !important;
+                height: 100% !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                overflow: visible !important;
+            }
+
+            html body #top-head .b-tophead-right .b-tophead__ava,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__ava,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__ava,
+            html body .b-tophead_wrapper .b-tophead-right .b-tophead__ava {
+                display: inline-flex !important;
+                align-items: center !important;
+                justify-content: center !important;
+                width: 20px !important;
+                min-width: 20px !important;
+                max-width: 20px !important;
+                height: 20px !important;
+                min-height: 20px !important;
+                max-height: 20px !important;
+                flex: 0 0 20px !important;
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+
+            html body #top-head .b-tophead-right .b-tophead__ava svg.r4-tophead-ava-svg,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__ava svg.r4-tophead-ava-svg,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__ava svg.r4-tophead-ava-svg {
+                display: block !important;
+                width: 11px !important;
+                height: 11px !important;
+            }
+
+            html body #top-head .b-tophead-right .b-tophead__ava img,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__ava img,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__ava img {
+                display: block !important;
+                width: 100% !important;
+                height: 100% !important;
+            }
+        }
+        /* Visibility toggles for individual header buttons ("Кнопки шапки") */
+        html body.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login #top-head .b-tophead-right [data-r4-hdr-btn="login"],
+        html body.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login .b-tophead_wrapper .b-tophead-right [data-r4-hdr-btn="login"],
+        html body.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login .b-tophead .b-tophead-right [data-r4-hdr-btn="login"],
+        html body.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login #top-head .b-tophead-right .show-login,
+        html body.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login #top-head .b-tophead-right .b-tophead__login,
+        html body.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login .b-tophead_wrapper .b-tophead-right .show-login,
+        html body.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login.r4-hide-hdr-btn-login .b-tophead_wrapper .b-tophead-right .b-tophead__login,
+        html body.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register #top-head .b-tophead-right [data-r4-hdr-btn="register"],
+        html body.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register .b-tophead_wrapper .b-tophead-right [data-r4-hdr-btn="register"],
+        html body.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register .b-tophead .b-tophead-right [data-r4-hdr-btn="register"],
+        html body.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register #top-head .b-tophead-right .show-register,
+        html body.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register #top-head .b-tophead-right .b-tophead__register,
+        html body.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register .b-tophead_wrapper .b-tophead-right .show-register,
+        html body.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register.r4-hide-hdr-btn-register .b-tophead_wrapper .b-tophead-right .b-tophead__register,
+        html body.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile #top-head .b-tophead-right [data-r4-hdr-btn="profile"],
+        html body.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile .b-tophead_wrapper .b-tophead-right [data-r4-hdr-btn="profile"],
+        html body.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile .b-tophead .b-tophead-right [data-r4-hdr-btn="profile"],
+        html body.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile #top-head .b-tophead-right .b-tophead__profile,
+        html body.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile .b-tophead_wrapper .b-tophead-right .b-tophead__profile,
+        html body.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile #top-head .b-tophead-right .b-tophead__ava,
+        html body.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile .b-tophead_wrapper .b-tophead-right .b-tophead__ava,
+        html body.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile #top-head .b-tophead-right .r4-tophead-profile-wrap,
+        html body.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile.r4-hide-hdr-btn-profile #top-head .b-tophead-right .r4-tophead-profile-target,
+        html body.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search #top-head .b-tophead-right [data-r4-hdr-btn="search"],
+        html body.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search .b-tophead_wrapper .b-tophead-right [data-r4-hdr-btn="search"],
+        html body.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search .b-tophead .b-tophead-right [data-r4-hdr-btn="search"],
+        html body.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search #top-head .b-tophead-right .r4-tophead-search,
+        html body.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search .b-tophead_wrapper .b-tophead-right .r4-tophead-search,
+        html body.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search.r4-hide-hdr-btn-search .b-tophead .b-tophead-right .r4-tophead-search,
+        html body.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue #top-head .b-tophead-right [data-r4-hdr-btn="continue"],
+        html body.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue .b-tophead_wrapper .b-tophead-right [data-r4-hdr-btn="continue"],
+        html body.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue .b-tophead .b-tophead-right [data-r4-hdr-btn="continue"],
+        html body.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue #top-head .b-tophead-right .b-tophead-history,
+        html body.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue #top-head .b-tophead-right .r4-tophead-injected-history,
+        html body.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue.r4-hide-hdr-btn-continue .b-tophead_wrapper .b-tophead-right .b-tophead-history,
+        html body.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks #top-head .b-tophead-right [data-r4-hdr-btn="bookmarks"],
+        html body.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks .b-tophead_wrapper .b-tophead-right [data-r4-hdr-btn="bookmarks"],
+        html body.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks .b-tophead .b-tophead-right [data-r4-hdr-btn="bookmarks"],
+        html body.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks #top-head .b-tophead-right .b-tophead-favorites,
+        html body.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks #top-head .b-tophead-right .r4-tophead-injected-bookmarks,
+        html body.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks.r4-hide-hdr-btn-bookmarks .b-tophead_wrapper .b-tophead-right .b-tophead-favorites,
+        html body.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support #top-head .b-tophead-right [data-r4-hdr-btn="support"],
+        html body.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support .b-tophead_wrapper .b-tophead-right [data-r4-hdr-btn="support"],
+        html body.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support .b-tophead .b-tophead-right [data-r4-hdr-btn="support"],
+        html body.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support #top-head .b-tophead-right .r4-tophead-support,
+        html body.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support.r4-hide-hdr-btn-support .b-tophead_wrapper .b-tophead-right .r4-tophead-support,
+        html body.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse #top-head .b-tophead-right [data-r4-hdr-btn="abuse"],
+        html body.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse .b-tophead_wrapper .b-tophead-right [data-r4-hdr-btn="abuse"],
+        html body.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse .b-tophead .b-tophead-right [data-r4-hdr-btn="abuse"],
+        html body.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse #top-head .b-tophead-right .r4-tophead-abuse,
+        html body.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse.r4-hide-hdr-btn-abuse .b-tophead_wrapper .b-tophead-right .r4-tophead-abuse,
+        html body.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme #top-head .b-tophead-right .b-theme__switcher,
+        html body.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme .b-tophead_wrapper .b-tophead-right .b-theme__switcher,
+        html body.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme .b-tophead .b-tophead-right .b-theme__switcher,
+        html body.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme #top-head .b-tophead-right .r4-tophead-theme,
+        html body.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme .b-tophead_wrapper .b-tophead-right .r4-tophead-theme,
+        html body.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme.r4-hide-hdr-btn-theme .b-tophead .b-tophead-right .r4-tophead-theme {
+            display: none !important;
+        }
+        /* !css */
+        

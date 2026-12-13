@@ -1,0 +1,238 @@
+
+        /* css */
+        .r4-card-top,
+        .r4-card-bottom {
+            display: none;
+        }
+
+        .r4-card-top {
+            border-radius: 7px 7px 0px 0px;
+        }
+        .r4-card-bottom {
+            border-radius: 0px 0px 7px 7px;
+        }
+
+        body.r4-style-cards .r4-card-top,
+        body.r4-style-cards .r4-card-bottom {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            height: 26px;
+            padding: 0 8px;
+            box-sizing: border-box;
+            background: #060f13;
+            color: #8a979d;
+            font-size: 12px;
+            line-height: 26px;
+            white-space: nowrap;
+            overflow: hidden;
+        }
+
+        body.r4-style-cards.b-theme__template__night .r4-card-top,
+        body.r4-style-cards.b-theme__template__night .r4-card-bottom {
+            background: #060f13;
+            color: #8a979d;
+        }
+
+        body.r4-style-cards .r4-card-cat-icon {
+            flex: none;
+            width: 21px;
+            height: 16px;
+            background-color: var(--r4-cat-color);
+            -webkit-mask: var(--r4-cat-icon) center / contain no-repeat;
+            mask: var(--r4-cat-icon) center / contain no-repeat;
+        }
+
+        body.r4-style-cards .r4-card-cat-text {
+            flex: 1;
+            min-width: 0;
+            text-align: center;
+            font-weight: bold;
+            color: var(--r4-cat-color);
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        body.r4-style-cards .r4-card-meta {
+            flex: 1;
+            min-width: 0;
+            display: flex;
+            justify-content: center;
+            gap: 6px;
+            overflow: hidden;
+        }
+
+        body.r4-style-cards .r4-card-year {
+            flex: none;
+        }
+
+        body.r4-style-cards .r4-card-genre {
+            min-width: 0;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        body.r4-style-cards .r4-card-decorated .b-content__inline_item-cover,
+        body.r4-style-cards .r4-card-decorated .b-content__inline_item-cover a,
+        body.r4-style-cards .r4-card-decorated .b-content__inline_item-cover img {
+            border-radius: 0 !important;
+        }
+
+        body.r4-style-cards .r4-card-flag {
+            flex: none;
+            width: 21px;
+            height: 14px;
+            object-fit: cover;
+        }
+        body.r4-style-cards .r4-card-flag[data-flag="np"] {
+            object-fit: contain;
+        }
+
+        body.r4-style-cards .r4-card-btn {
+            flex: none;
+            width: 16px;
+            height: 16px;
+            box-sizing: border-box;
+            border: 1px solid currentColor;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            font-style: normal;
+            line-height: 1;
+            cursor: pointer;
+            opacity: .7;
+            transition: opacity .15s linear;
+            user-select: none;
+        }
+
+        body.r4-style-cards .r4-card-btn:hover {
+            opacity: 1;
+        }
+
+        body.r4-style-cards .r4-card-trailer:before {
+            content: "";
+            margin-left: 2px;
+            border-style: solid;
+            border-width: 3.5px 0 3.5px 6px;
+            border-color: transparent transparent transparent currentColor;
+        }
+
+        body.r4-style-cards .r4-card-decorated .cat,
+        body.r4-style-cards .r4-card-decorated .info,
+        body.r4-style-cards .r4-card-decorated .trailer,
+        body.r4-style-cards .r4-card-decorated .play,
+        body.r4-style-cards .b-content__inline_item .play,
+        body.r4-style-cards .r4-card-decorated .b-content__inline_item-link > div {
+            display: none !important;
+        }
+
+        body.r4-style-cards .r4-card-decorated .b-content__inline_item-link {
+            margin-top: 4px !important;
+            padding-top: 0 !important;
+            text-align: center !important;
+        }
+
+        body.r4-style-cards:not(.r4-hide-card-titles) .r4-card-decorated .b-content__inline_item-link > a {
+            display: -webkit-box !important;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        body.r4-style-cards .r4-card-decorated .b-content__inline_item-link a,
+        body.r4-style-cards .r4-card-decorated .b-content__inline_item-link a:visited,
+        body.r4-style-cards.b-theme__template__night .r4-card-decorated .b-content__inline_item-link a,
+        body.r4-style-cards.b-theme__template__night .r4-card-decorated .b-content__inline_item-link a:visited {
+            color: var(--r4-cat-color, inherit) !important;
+        }
+
+        body.r4-style-cards .r4-card-meta {
+            font-weight: normal;
+        }
+
+        body.r4-style-cards.r4-cards-small .r4-card-top,
+        body.r4-style-cards.r4-cards-small .r4-card-bottom {
+            padding: 0 4px;
+            gap: 3px;
+            font-size: 10px;
+        }
+
+        body.r4-style-cards.r4-cards-tiny .r4-card-top,
+        body.r4-style-cards.r4-cards-tiny .r4-card-bottom {
+            height: 18px;
+            padding: 0 3px;
+            gap: 2px;
+            font-size: 9px;
+            line-height: 18px;
+        }
+        body.r4-style-cards.r4-cards-tiny .r4-card-cat-icon {
+            width: 12px;
+            height: 10px;
+        }
+        body.r4-style-cards.r4-cards-tiny .r4-card-flag {
+            width: 13px;
+            height: 9px;
+        }
+        body.r4-style-cards.r4-cards-tiny .r4-card-btn {
+            width: 11px;
+            height: 11px;
+            font-size: 8px;
+        }
+        body.r4-style-cards.r4-cards-tiny .r4-card-trailer:before {
+            margin-left: 1px;
+            border-width: 2.5px 0 2.5px 4px;
+        }
+
+        body.r4-style-cards.r4-cards-small .r4-card-genre,
+        body.r4-style-cards.r4-cards-tiny .r4-card-genre {
+            display: none;
+        }
+        .b-content__bubble.r4-bubble-off,
+        .b-content__bubble.r4-bubble-stale {
+            display: none !important;
+        }
+
+        html body.r4-style-card-tooltips .b-content__bubble .b-content__catlabel,
+        html body.r4-style-card-tooltips .b-content__bubble_content .b-content__catlabel,
+        html body.r4-style-card-tooltips [id^="bubble-content-"] .b-content__catlabel,
+        html body.r4-style-card-tooltips .b-content__bubble .b-rating,
+        html body.r4-style-card-tooltips .b-content__bubble_content .b-rating,
+        html body.r4-style-card-tooltips .b-content__bubble_rating .b-rating,
+        html body.r4-style-card-tooltips [id^="bubble-content-"] .b-rating {
+            display: none !important;
+        }
+
+        html body.r4-style-card-tooltips-hidden .b-content__bubble,
+        html body.r4-style-card-tooltips-hidden [id^="bubble-content-"] {
+            display: none !important;
+            visibility: hidden !important;
+            pointer-events: none !important;
+        }
+        html body.r4-style-card-tooltips-hidden .r4-card-info {
+            visibility: hidden !important;
+            pointer-events: none !important;
+        }
+
+        body.r4-hide-card-titles .b-content__inline_item-link > a {
+            display: none !important;
+        }
+        body.r4-hide-card-titles.r4-hide-card-elements:is(.r4-hide-card-ratings, :not(.r4-imdb)) .b-content__inline_item-link,
+        body.r4-hide-card-titles.r4-style-cards:is(.r4-hide-card-ratings, :not(.r4-imdb)) .b-content__inline_item-link {
+            display: none !important;
+        }
+
+        body.r4-hide-card-elements .b-content__inline_item .r4-card-top,
+        body.r4-hide-card-elements .b-content__inline_item .r4-card-bottom,
+        body.r4-hide-card-elements .b-content__inline_item .cat,
+        body.r4-hide-card-elements .b-content__inline_item .info,
+        body.r4-hide-card-elements .b-content__inline_item .trailer,
+        body.r4-hide-card-elements .b-content__inline_item .play,
+        body.r4-hide-card-elements .b-content__inline_item .i-sprt.play,
+        body.r4-hide-card-elements .b-content__inline_item-link > div {
+            display: none !important;
+        }
+        /* !css */
+        

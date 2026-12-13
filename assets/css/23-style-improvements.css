@@ -1,0 +1,396 @@
+
+
+        /* css */
+
+        /* Top Nav */
+
+        body.r4-style-nav .b-topnav__sub_inner a,
+        body.r4-style-nav.b-theme__template__night .b-topnav__sub_inner a {
+            color: #fff !important;
+        }
+
+        /* Сontent item */
+
+        body.r4-style-cards-legacy .b-content__inline_item .b-content__inline_item-link {
+            font-weight: normal;
+        }
+
+        body.r4-style-cards-legacy .b-content__inline_item .b-content__inline_item-link a,
+        body.r4-style-cards-legacy .b-content__inline_item .b-content__inline_item-link a:visited {
+            color: #000;
+        }
+
+        body.r4-style-cards-legacy.b-theme__template__night .b-content__inline_item .b-content__inline_item-link a,
+        body.r4-style-cards-legacy.b-theme__template__night .b-content__inline_item .b-content__inline_item-link a:visited {
+            color: #fff;
+        }
+
+        body.r4-style-cards-legacy .b-content__inline_item .cat {
+            position: relative;
+            top: unset;
+            bottom: 0;
+            right: 0;
+            border-radius: 0;
+            width: 100%;
+        }
+
+        body.r4-style-cards-legacy.b-theme__template__night .b-content__inline_item .cat {
+            background-color: #060f13 !important;
+        }
+
+        body.r4-style-cards-legacy .b-content__inline_item .cat .entity {
+            display: inline-block !important;
+            margin-right: -8px;
+            position: absolute;
+            left: 0;
+            right: 0;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        body.r4-style-cards-legacy .b-content__inline_item:hover .cat .entity,
+        body.r4-style-cards-legacy .b-content__inline_item.active .cat .entity {
+            display: none !important;
+            margin-right: -10px;
+            position: absolute;
+            left: 0;
+            right: 0;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        body.r4-style-cards-legacy .b-content__inline_item .info {
+            background-color: #222d33;
+            color: #fff;
+            border-radius: 0 !important;
+            box-sizing: border-box;
+            width: 100%;
+            margin-bottom: 26px;
+            font-weight: normal;
+        }
+
+        body.r4-style-cards-legacy .b-content__inline_item .trailer {
+            display: none !important;
+            left: 0;
+        }
+
+        body.r4-style-cards-legacy .b-content__inline_item-cover {
+            padding: 0;
+            border: 0;
+        }
+
+        body.r4-style-cards-legacy .b-content__inline_item-cover img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* Content page */
+
+        body.r4-style-post .b-sidecover {
+            background: none;
+            border: none;
+            padding: 0;
+            overflow: hidden;
+            border-radius: 4px;
+        }
+
+        body.r4-style-post .b-post .b-sidetitle,
+        body.r4-style-post .b-post .b-post__mtitle {
+            font-size: 16px;
+            font-weight: bold;
+            line-height: 18px;
+            overflow: hidden;
+            padding: 10px 18px;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        body.r4-style-post .b-post .b-post__actions .btn,
+        body.r4-style-post .b-post .b-sidetitle,
+        body.r4-style-post .b-post .b-post__schedule_block_title,
+        body.r4-style-post .b-post .b-post__schedule_more,
+        body.r4-style-post .b-post .b-post__mtitle {
+            background: #ddd;
+        }
+        body.r4-style-post .b-post .b-post__actions .btn,
+        body.r4-style-post .b-post .b-sidetitle,
+        body.r4-style-post .b-post .b-post__schedule_block_title .title,
+        body.r4-style-post .b-post .b-post__schedule_more .title,
+        body.r4-style-post .b-post .b-post__mtitle {
+            color: #000;
+        }
+        body.r4-style-post.b-theme__template__night .b-post .b-post__actions .btn,
+        body.r4-style-post.b-theme__template__night .b-post .b-sidetitle,
+        body.r4-style-post.b-theme__template__night .b-post .b-post__schedule_block_title,
+        body.r4-style-post.b-theme__template__night .b-post .b-post__schedule_more,
+        body.r4-style-post.b-theme__template__night .b-post .b-post__mtitle {
+            background: #192125;
+        }
+        body.r4-style-post.b-theme__template__night .b-post .b-post__actions .btn,
+        body.r4-style-post.b-theme__template__night .b-post .b-sidetitle,
+        body.r4-style-post.b-theme__template__night .b-post .b-post__schedule_block_title .title,
+        body.r4-style-post.b-theme__template__night .b-post .b-post__schedule_more .title,
+        body.r4-style-post.b-theme__template__night .b-post .b-post__mtitle {
+            color: #fff;
+        }
+        body.r4-style-post .b-post .b-post__schedule .b-sidetitle {
+            display: none;
+        }
+        body.r4-style-post .b-post .b-post__partcontent {
+            margin-top: 0;
+        }
+        body.r4-style-post .b-post .b-post__actions .btn {
+            border: 0;
+            border-radius: 0;
+        }
+        body.r4-style-post .b-post .b-post__social_holder {
+            background: #1f1f1f;
+        }
+
+        /* Breadcrumbs */
+
+        body.r4-style-crumbs .b-content__crumbs a {
+            color: #444;
+        }
+
+        body.r4-style-crumbs.b-theme__template__night .b-content__crumbs a {
+            color: #fff;
+        }
+
+        /* Comments */
+
+        body.r4-style-comments .comments-form {
+            background: none;
+        }
+
+        body.r4-style-comments .b-comment__like_it > i {
+            display: none;
+        }
+
+        body.r4-style-comments .b-comment__likes_count {
+            margin: 0 !important;
+        }
+
+        body.r4-style-comments .b-comment__quoteuser,
+        body.r4-style-comments .b-comment__like_it,
+        body.r4-style-comments.b-theme__template__night .b-comment__quoteuser,
+        body.r4-style-comments.b-theme__template__night .b-comment__like_it {
+            color: #888;
+            border-color: #888;
+        }
+
+        body.r4-style-comments .b-comment .message > .text {
+            color: #000;
+        }
+
+        body.r4-style-comments.b-theme__template__night .b-comment .message > .text {
+            color: #fff;
+        }
+
+        /* Content bubble */
+
+        body.r4-style-cards .b-content__bubble_content a {
+            color: #000;
+        }
+
+        body.r4-style-cards.b-theme__template__night .b-content__bubble_content a {
+            color: #fff;
+        }
+
+        /* Player translation, season, episode styles */
+
+        body.r4-style-translators .b-translators__block {
+            background: #000;
+            padding: 10px !important;
+            box-sizing: border-box;
+            text-align: left !important;
+        }
+
+        body.r4-style-translators .b-translators__title {
+            display: flex !important;
+            align-items: center !important;
+            justify-content: flex-start !important;
+            gap: 5px;
+            padding: 0 !important;
+            margin: 0 0 10px 0 !important;
+            min-height: 26px;
+            line-height: 26px;
+            color: #fff;
+            clear: both !important;
+            float: none !important;
+            width: 100% !important;
+            text-align: left !important;
+        }
+
+        body.r4-style-translators .b-translators__title > :is(h1, h2, h3, h4, h5, h6, p) {
+            margin: 0 !important;
+            width: auto !important;
+            flex: 0 1 auto;
+        }
+
+        body.r4-style-translators .b-translators__title > .b-rgstats__help,
+        body.r4-style-translators .b-translators__block .b-rgstats__help {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: 14px !important;
+            min-width: 14px !important;
+            max-width: 14px !important;
+            height: 14px !important;
+            min-height: 14px !important;
+            flex: none !important;
+            float: none !important;
+            position: static !important;
+            top: auto !important;
+            right: auto !important;
+            bottom: auto !important;
+            left: auto !important;
+            margin: 0 0 0 auto !important;
+            padding: 0 !important;
+            border: 0 !important;
+            background: transparent !important;
+            font-size: 0 !important;
+            line-height: 0 !important;
+            text-decoration: none !important;
+            color: #3c9ab5 !important;
+            cursor: pointer !important;
+            overflow: visible !important;
+            transition: color 0.1s linear 0s;
+        }
+
+        body.r4-style-translators .b-translators__title > .b-rgstats__help:hover,
+        body.r4-style-translators .b-translators__block .b-rgstats__help:hover {
+            color: #ffffff !important;
+        }
+
+        .r4-rgstats-help-icon {
+            display: none;
+            width: 13px;
+            height: 13px;
+            align-items: center;
+            justify-content: center;
+            flex: none;
+            pointer-events: none;
+        }
+
+        .r4-rgstats-help-icon svg {
+            width: 13px;
+            height: 13px;
+            display: block;
+        }
+
+        body.r4-style-translators .b-rgstats__help .r4-rgstats-help-icon {
+            display: inline-flex !important;
+        }
+
+        body.r4-style-translators .b-rgstats__help > *:not(.r4-rgstats-help-icon) {
+            display: none !important;
+        }
+
+        body.r4-style-translators {
+            --r4-tile-w: 233px;
+        }
+
+        body.r4-style-translators:not(.r4-tiles-layout) #translators-list.b-translators__list,
+        body.r4-style-translators:not(.r4-tiles-layout) .b-translators__list,
+        body.r4-style-translators:is(.r4-content-size-mobile, .r4-content-size-default) #translators-list.b-translators__list,
+        body.r4-style-translators:is(.r4-content-size-mobile, .r4-content-size-default) .b-translators__list {
+            display: flex !important;
+            flex-direction: row !important;
+            flex-wrap: wrap !important;
+            justify-content: flex-start !important;
+            align-items: flex-start !important;
+            align-content: flex-start !important;
+            text-align: left !important;
+            clear: both !important;
+            float: none !important;
+            width: 100% !important;
+            gap: 5px !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            list-style: none !important;
+        }
+
+        body.r4-style-translators:not(.r4-tiles-layout) :is(#translators-list.b-translators__list, .b-translators__list)::before,
+        body.r4-style-translators:not(.r4-tiles-layout) :is(#translators-list.b-translators__list, .b-translators__list)::after,
+        body.r4-style-translators:is(.r4-content-size-mobile, .r4-content-size-default) :is(#translators-list.b-translators__list, .b-translators__list)::before,
+        body.r4-style-translators:is(.r4-content-size-mobile, .r4-content-size-default) :is(#translators-list.b-translators__list, .b-translators__list)::after {
+            content: none !important;
+            display: none !important;
+        }
+
+        body.r4-style-translators:not(.r4-tiles-layout) :is(#translators-list.b-translators__list, .b-translators__list) > br,
+        body.r4-style-translators:is(.r4-content-size-mobile, .r4-content-size-default) :is(#translators-list.b-translators__list, .b-translators__list) > br {
+            display: none !important;
+        }
+
+        body.r4-style-translators:not(.r4-tiles-layout) .b-translator__item,
+        body.r4-style-translators:is(.r4-content-size-mobile, .r4-content-size-default) .b-translator__item {
+            float: none !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: flex-start !important;
+            gap: 5px !important;
+            flex: 0 0 auto !important;
+            width: var(--r4-tile-w, 233px) !important;
+            max-width: var(--r4-tile-w, 233px) !important;
+            height: var(--r4-tile-h, 30px) !important;
+            padding: 5px 10px !important;
+            margin: 0 !important;
+            font-size: 14px !important;
+            line-height: 20px !important;
+            color: #fff;
+            text-align: left !important;
+            box-sizing: border-box !important;
+            white-space: nowrap !important;
+            overflow: hidden !important;
+            text-overflow: ellipsis !important;
+            cursor: pointer;
+        }
+
+        body.r4-style-translators .b-simple_seasons__list {
+            margin: -10px 0 0 0;
+            padding: 5px 0 10px 0;
+        }
+
+        body.r4-style-translators .b-simple_episodes__list {
+            margin: 0;
+            padding: 5px 0 10px 0;
+        }
+
+        body.r4-style-translators .b-translator__item,
+        body.r4-style-translators .b-simple_episode__item,
+        body.r4-style-translators .b-simple_season__item {
+            border-radius: 2.3px;
+            background: rgba(23, 35, 34, .7);
+            transition: opacity 0.1s linear 0s, background 0.1s linear 0s, transform 0.1s linear 0s;
+            margin: 5px 5px 0 0;
+        }
+
+        body.r4-style-translators .b-translator__item:hover,
+        body.r4-style-translators .b-simple_episode__item:hover,
+        body.r4-style-translators .b-simple_season__item:hover {
+            background: #2e859e;
+            color: #fff;
+        }
+
+        body.r4-style-translators .b-translator__item.active,
+        body.r4-style-translators .b-simple_episode__item.active,
+        body.r4-style-translators .b-simple_season__item.active {
+            background: rgba(89, 105, 102, .7) !important;
+            color: #fff;
+        }
+
+        body.r4-style-translators .r4-toggle-translators-button {
+            margin-top: 0;
+        }
+
+        /* Newest slider */
+
+        html body.r4-style-slider-hidden .b-newest_slider_wrapper,
+        html body.r4-style-slider-hidden .b-newest_slider {
+            display: none !important;
+        }
+
+        /* !css */
+
+        

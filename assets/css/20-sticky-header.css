@@ -1,0 +1,2528 @@
+
+        /* css */
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header #top-head,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header #wrapper #top-head,
+        body.r4-sticky-header .b-tophead_wrapper {
+            position: fixed !important;
+            top: 0 !important;
+            left: 0 !important;
+            width: 100% !important;
+            height: 44px !important;
+            min-height: 44px !important;
+            max-height: 44px !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            box-sizing: border-box !important;
+            z-index: 1000 !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead,
+        html body.r4-sticky-header #top-head .b-tophead.b-wrapper,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead {
+            height: 44px !important;
+            min-height: 44px !important;
+            max-height: 44px !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            box-sizing: border-box !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead__logo,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__logo {
+            width: auto !important;
+            min-width: 0 !important;
+            max-width: none !important;
+            height: 44px !important;
+            min-height: 44px !important;
+            overflow: visible !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+            box-sizing: border-box !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header #top-nav,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header #wrapper #top-nav,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header.active-brand #top-nav,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header.active-brand #wrapper #top-nav,
+        body.r4-sticky-header .b-topnav_wrapper,
+        body.r4-sticky-header.active-brand .b-topnav_wrapper {
+            position: fixed !important;
+            top: var(--r4-head-height, 44px) !important;
+            left: 0 !important;
+            width: 100% !important;
+            height: 44px !important;
+            min-height: 44px !important;
+            max-height: 44px !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            box-sizing: border-box !important;
+            z-index: 999 !important;
+            isolation: isolate !important;
+        }
+
+        body.r4-sticky-header,
+        html body.r4-sticky-header,
+        html body.r4-sticky-header.r4-sticky-header.active-brand,
+        html body.r4-sticky-header.r4-sticky-header.active-brand.pp,
+        body.r4-sticky-header.r4-hide-ads.active-brand,
+        html body.r4-sticky-header.r4-sticky-header.r4-hide-ads.active-brand,
+        body.r4-sticky-header.r4-hide-ads.active-brand.pp,
+        html body.r4-sticky-header.r4-sticky-header.r4-hide-ads.active-brand.pp,
+        html body.r4-sticky-header.r4-sticky-header.b-premium_user__body.active-brand,
+        html body.r4-sticky-header.r4-sticky-header.b-premium_user__body.active-brand.pp {
+            padding-top: var(--r4-sticky-padding, 0px) !important;
+        }
+        @media screen {
+            html body.r4-sticky-header,
+            html body.r4-sticky-header.r4-sticky-header.active-brand,
+            html body.r4-sticky-header.r4-sticky-header.active-brand.pp,
+            html body.r4-sticky-header.r4-sticky-header.r4-hide-ads.active-brand,
+            html body.r4-sticky-header.r4-sticky-header.r4-hide-ads.active-brand.pp,
+            html body.r4-sticky-header.r4-sticky-header.b-premium_user__body.active-brand,
+            html body.r4-sticky-header.r4-sticky-header.b-premium_user__body.active-brand.pp {
+                padding-top: var(--r4-sticky-padding, 0px) !important;
+            }
+        }
+        html body.r4-sticky-header .b-newest_slider_wrapper,
+        html body.r4-sticky-header.active-brand .b-newest_slider_wrapper {
+            margin-top: 0 !important;
+            top: 0 !important;
+        }
+
+        html body.r4-sticky-header.r4-hide-ads.active-brand:not(.b-theme__template__night),
+        html body.r4-sticky-header.r4-hide-ads.active-brand.pp:not(.b-theme__template__night) {
+            background-color: #efefef !important;
+            background-image: none !important;
+        }
+
+        html body.r4-sticky-header.r4-hide-ads.active-brand.b-theme__template__night,
+        html body.r4-sticky-header.r4-hide-ads.active-brand.pp.b-theme__template__night {
+            background-color: #141414 !important;
+            background-image: none !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header #top-nav .b-topnav,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header #wrapper #top-nav .b-topnav,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header #top-nav > .b-wrapper,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header.active-brand #top-nav .b-topnav,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header.active-brand #wrapper #top-nav .b-topnav,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header.active-brand #top-nav > .b-wrapper,
+        body.r4-sticky-header .b-topnav_wrapper .b-topnav,
+        body.r4-sticky-header .b-topnav_wrapper > .b-wrapper,
+        body.r4-sticky-header.active-brand .b-topnav_wrapper .b-topnav,
+        body.r4-sticky-header.active-brand .b-topnav_wrapper > .b-wrapper,
+        body.r4-sticky-header .b-topnav.b-wrapper,
+        body.r4-sticky-header.active-brand .b-topnav.b-wrapper {
+            display: flex !important;
+            align-items: center !important;
+            height: 44px !important;
+            min-height: 44px !important;
+            max-height: 44px !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            box-sizing: border-box !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header #top-nav,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header #wrapper #top-nav,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header.active-brand #top-nav,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header.active-brand #wrapper #top-nav,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header #top-nav .b-topnav,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header #wrapper #top-nav .b-topnav,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header #top-nav > .b-wrapper,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header.active-brand #top-nav .b-topnav,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header.active-brand #wrapper #top-nav .b-topnav,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header.active-brand #top-nav > .b-wrapper,
+        body.r4-sticky-header .b-topnav_wrapper,
+        body.r4-sticky-header.active-brand .b-topnav_wrapper,
+        body.r4-sticky-header .b-topnav_wrapper .b-topnav,
+        body.r4-sticky-header .b-topnav_wrapper > .b-wrapper,
+        body.r4-sticky-header.active-brand .b-topnav_wrapper .b-topnav,
+        body.r4-sticky-header.active-brand .b-topnav_wrapper > .b-wrapper,
+        body.r4-sticky-header .b-topnav.b-wrapper,
+        body.r4-sticky-header.active-brand .b-topnav.b-wrapper,
+        body.r4-sticky-header #top-nav .b-topnav__inner,
+        body.r4-sticky-header #top-nav .b-topnav_inner,
+        body.r4-sticky-header.active-brand #top-nav .b-topnav__inner,
+        body.r4-sticky-header.active-brand #top-nav .b-topnav_inner {
+            background: transparent !important;
+            background-color: transparent !important;
+            background-image: none !important;
+            border: 0 !important;
+            box-shadow: none !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #top-nav::after,
+        html body.r4-sticky-header.r4-sticky-header #wrapper #top-nav::after,
+        body.r4-sticky-header .b-topnav_wrapper::after,
+        body.r4-sticky-header .b-topnav::before,
+        body.r4-sticky-header .b-topnav::after,
+        body.r4-sticky-header #top-nav ul#topnav-menu::before,
+        body.r4-sticky-header #top-nav ul#topnav-menu::after {
+            content: none !important;
+            display: none !important;
+            background: transparent !important;
+            background-color: transparent !important;
+            background-image: none !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #top-nav::before,
+        html body.r4-sticky-header.r4-sticky-header #wrapper #top-nav::before,
+        html body.r4-sticky-header.r4-sticky-header.active-brand #top-nav::before,
+        html body.r4-sticky-header.r4-sticky-header.active-brand #wrapper #top-nav::before,
+        body.r4-sticky-header .b-topnav_wrapper::before,
+        body.r4-sticky-header.active-brand .b-topnav_wrapper::before {
+            content: "" !important;
+            display: block !important;
+            position: absolute !important;
+            inset: 0 !important;
+            z-index: -1 !important;
+            pointer-events: none !important;
+            opacity: 1 !important;
+            visibility: visible !important;
+            transform: translateZ(0) !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #top-nav::before,
+        html body.r4-sticky-header.r4-sticky-header #wrapper #top-nav::before,
+        html body.r4-sticky-header.r4-sticky-header.active-brand #top-nav::before,
+        html body.r4-sticky-header.r4-sticky-header.active-brand #wrapper #top-nav::before,
+        body.r4-sticky-header .b-topnav_wrapper::before,
+        body.r4-sticky-header.active-brand .b-topnav_wrapper::before,
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-topnav__sub_inner,
+        html body.r4-sticky-header.r4-sticky-header #wrapper #top-nav .b-topnav__sub_inner,
+        html body.r4-sticky-header.r4-sticky-header.active-brand #top-nav .b-topnav__sub_inner,
+        html body.r4-sticky-header.r4-sticky-header.active-brand #wrapper #top-nav .b-topnav__sub_inner,
+        html body.r4-sticky-header .b-topnav_wrapper .b-topnav__sub_inner,
+        body.r4-sticky-header .b-topnav__sub_inner {
+            background: rgba(34, 45, 51, .72) !important;
+            background-color: rgba(34, 45, 51, .72) !important;
+            background-image: none !important;
+            -webkit-backdrop-filter: blur(14px) saturate(140%) !important;
+            backdrop-filter: blur(14px) saturate(140%) !important;
+        }
+
+        html body.r4-sticky-header.r4-playing #top-nav::before,
+        html body.r4-sticky-header.r4-playing #wrapper #top-nav::before,
+        body.r4-sticky-header.r4-playing .b-topnav_wrapper::before,
+        html body.r4-sticky-header.r4-playing #top-nav .b-topnav__sub_inner,
+        html body.r4-sticky-header.r4-playing #wrapper #top-nav .b-topnav__sub_inner,
+        html body.r4-sticky-header.r4-playing .b-topnav_wrapper .b-topnav__sub_inner,
+        body.r4-sticky-header.r4-playing .b-topnav__sub_inner {
+            background: rgba(24, 33, 38, .96) !important;
+            background-color: rgba(24, 33, 38, .96) !important;
+            background-image: none !important;
+            -webkit-backdrop-filter: none !important;
+            backdrop-filter: none !important;
+        }
+
+        /* Hide ONLY the small right-side arrow badge (white arrow on blue circle) without hiding the user icon (::before) before "Вход" */
+        html body.r4-sticky-header #top-head .b-tophead__login > i.i-sprt,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__login > i.i-sprt,
+        html body.r4-sticky-header .b-tophead .b-tophead__login > i.i-sprt,
+        html body.r4-sticky-header .b-tophead-right .b-tophead__login > i.i-sprt,
+        html body.r4-sticky-header #top-head .show-login > i.i-sprt,
+        html body.r4-sticky-header .b-tophead_wrapper .show-login > i.i-sprt,
+        html body.r4-sticky-header .b-tophead .show-login > i.i-sprt,
+        html body.r4-sticky-header #top-head .b-tophead-login > i.i-sprt,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-login > i.i-sprt,
+        html body.r4-sticky-header .b-tophead .b-tophead-login > i.i-sprt,
+        html body.r4-sticky-header #top-head .r4-login-icon-hidden,
+        html body.r4-sticky-header .b-tophead_wrapper .r4-login-icon-hidden,
+        html body.r4-sticky-header .b-tophead .r4-login-icon-hidden,
+        html body.r4-sticky-header .b-tophead-right .r4-login-icon-hidden {
+            display: none !important;
+            width: 0 !important;
+            height: 0 !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            overflow: hidden !important;
+        }
+
+        html body.r4-sticky-header #top-head .r4-login-after-hidden::after,
+        html body.r4-sticky-header .b-tophead_wrapper .r4-login-after-hidden::after,
+        html body.r4-sticky-header .b-tophead .r4-login-after-hidden::after,
+        html body.r4-sticky-header .b-tophead-right .r4-login-after-hidden::after {
+            display: none !important;
+            content: none !important;
+            background: none !important;
+            background-image: none !important;
+            width: 0 !important;
+            height: 0 !important;
+        }
+
+        html body.r4-sticky-header.r4-header-buttons-labels #top-head .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header.r4-header-buttons-labels .b-tophead_wrapper .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header.r4-header-buttons-labels .b-tophead .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead__login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header.r4-header-buttons-labels .b-tophead_wrapper .b-tophead__login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header.r4-header-buttons-labels .b-tophead .b-tophead__login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header.r4-header-buttons-both #top-head .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header.r4-header-buttons-both .b-tophead_wrapper .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header.r4-header-buttons-both .b-tophead .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead__login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header.r4-header-buttons-both .b-tophead_wrapper .b-tophead__login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header.r4-header-buttons-both .b-tophead .b-tophead__login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon) {
+            display: inline-flex !important;
+            align-items: center !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            line-height: 1 !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            top: 0 !important;
+            vertical-align: middle !important;
+            font-family: var(--r4-site-font, Arial, Helvetica, sans-serif) !important;
+            font-size: 13px !important;
+            font-weight: 500 !important;
+            font-style: normal !important;
+            letter-spacing: normal !important;
+        }
+
+        html body.r4-sticky-header:not(.r4-inline-auth-open) #top-nav .b-topnav__sub,
+        html body.r4-sticky-header:not(.r4-inline-auth-open) #wrapper #top-nav .b-topnav__sub,
+        html body.r4-sticky-header:not(.r4-inline-auth-open) .b-topnav_wrapper .b-topnav__sub {
+            position: absolute !important;
+            top: 100% !important;
+            left: var(--r4-search-left, 30px) !important;
+            right: var(--r4-search-right, 30px) !important;
+            width: auto !important;
+            min-width: 0 !important;
+            max-width: none !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            background: transparent !important;
+            background-color: transparent !important;
+            background-image: none !important;
+            border: 0 !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
+            overflow: visible !important;
+            white-space: normal !important;
+            box-sizing: border-box !important;
+            z-index: 1010 !important;
+        }
+
+        html body.r4-sticky-header #top-nav .b-topnav__sub::before,
+        html body.r4-sticky-header #top-nav .b-topnav__sub::after,
+        html body.r4-sticky-header #top-nav .b-topnav__sub_inner::before,
+        html body.r4-sticky-header .b-topnav_wrapper .b-topnav__sub::before,
+        html body.r4-sticky-header .b-topnav_wrapper .b-topnav__sub::after,
+        html body.r4-sticky-header .b-topnav_wrapper .b-topnav__sub_inner::before {
+            content: none !important;
+            display: none !important;
+        }
+
+        html body.r4-sticky-header #top-nav .b-topnav__sub_inner,
+        html body.r4-sticky-header #wrapper #top-nav .b-topnav__sub_inner,
+        html body.r4-sticky-header .b-topnav_wrapper .b-topnav__sub_inner,
+        body.r4-sticky-header .b-topnav__sub_inner {
+            width: 100% !important;
+            max-width: 100% !important;
+            margin: 0 !important;
+            border: 0 !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
+            white-space: normal !important;
+            box-sizing: border-box !important;
+        }
+
+        #top-nav .b-search__form,
+        .b-topnav_wrapper .b-search__form {
+            height: 30px !important;
+            max-height: 30px !important;
+            top: 7px !important;
+        }
+
+        html body.r4-sticky-header:not(.r4-inline-auth-open) #top-nav .b-search__form,
+        html body.r4-sticky-header:not(.r4-inline-auth-open) .b-topnav_wrapper .b-search__form,
+        html body.r4-sticky-header:not(.r4-inline-auth-open) #search.b-search__form {
+            display: flex !important;
+            align-items: center !important;
+            flex-wrap: nowrap !important;
+            gap: 0 !important;
+            width: 210px !important;
+            height: 30px !important;
+            max-height: 30px !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            background: transparent !important;
+            background-color: transparent !important;
+            background-image: none !important;
+            border: 0 !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
+            overflow: visible !important;
+        }
+
+        html body.r4-sticky-header.r4-inline-auth-open #top-nav .b-search__form,
+        html body.r4-sticky-header.r4-inline-auth-open .b-topnav_wrapper .b-search__form,
+        html body.r4-sticky-header.r4-inline-auth-open #search.b-search__form,
+        html body.r4-sticky-header.r4-inline-auth-open #top-nav #search-results,
+        html body.r4-sticky-header.r4-inline-auth-open #top-nav .search-results {
+            display: none !important;
+            visibility: hidden !important;
+            opacity: 0 !important;
+            pointer-events: none !important;
+        }
+
+        html body.r4-sticky-header.r4-content-size-mobile:not(.r4-header-search-open) #top-nav .b-search__form:not(.focused):not(:focus-within),
+        html body.r4-sticky-header.r4-content-size-mobile:not(.r4-header-search-open) .b-topnav_wrapper .b-search__form:not(.focused):not(:focus-within),
+        html body.r4-sticky-header.r4-content-size-mobile:not(.r4-header-search-open) #search.b-search__form:not(.focused):not(:focus-within) {
+            display: none !important;
+            visibility: hidden !important;
+            opacity: 0 !important;
+            pointer-events: none !important;
+            width: 0 !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        html body.r4-sticky-header.r4-header-search-open #top-nav .b-search__form,
+        html body.r4-sticky-header.r4-header-search-open .b-topnav_wrapper .b-search__form,
+        html body.r4-sticky-header.r4-header-search-open #search.b-search__form {
+            display: flex !important;
+            align-items: center !important;
+            flex-wrap: nowrap !important;
+            gap: 6px !important;
+            left: var(--r4-search-left, 30px) !important;
+            right: var(--r4-search-right, 30px) !important;
+            width: auto !important;
+            min-width: 0 !important;
+            max-width: none !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+            pointer-events: auto !important;
+            z-index: 1020 !important;
+        }
+
+        html body.r4-sticky-header.r4-header-search-open #top-nav .b-search__form .r4-header-search-submit,
+        html body.r4-sticky-header.r4-header-search-open .b-topnav_wrapper .b-search__form .r4-header-search-submit,
+        html body.r4-sticky-header.r4-header-search-open #search.b-search__form .r4-header-search-submit {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            height: 30px !important;
+            line-height: 1 !important;
+            padding: 0 12px !important;
+            margin: 0 !important;
+            border: 0 !important;
+            border-radius: 3px !important;
+            background: #2e859e !important;
+            color: #ffffff !important;
+            font-family: var(--r4-site-font, Arial, Helvetica, sans-serif) !important;
+            font-size: 12px !important;
+            font-weight: 600 !important;
+            cursor: pointer !important;
+            white-space: nowrap !important;
+            flex: 0 0 auto !important;
+            transition: background-color .15s ease !important;
+        }
+
+        html body.r4-sticky-header.r4-header-search-open #top-nav .b-search__form .r4-header-search-submit:hover,
+        html body.r4-sticky-header.r4-header-search-open .b-topnav_wrapper .b-search__form .r4-header-search-submit:hover,
+        html body.r4-sticky-header.r4-header-search-open #search.b-search__form .r4-header-search-submit:hover {
+            background: #3697b3 !important;
+        }
+
+        html body:not(.r4-header-search-open) .r4-header-search-submit {
+            display: none !important;
+        }
+
+        html body #top-nav .b-search__form,
+        html body .b-topnav_wrapper .b-search__form,
+        html body #search.b-search__form,
+        html body #top-nav .b-search__form.focused,
+        html body .b-topnav_wrapper .b-search__form.focused,
+        html body #search.b-search__form.focused,
+        html body #top-nav .b-search__form:focus-within,
+        html body .b-topnav_wrapper .b-search__form:focus-within,
+        html body #search.b-search__form:focus-within {
+            background: transparent !important;
+            background-color: transparent !important;
+            background-image: none !important;
+            border: 0 !important;
+            box-shadow: none !important;
+        }
+
+        html body #top-nav .b-search__field,
+        html body .b-topnav_wrapper .b-search__field,
+        html body #search.b-search__form .b-search__field {
+            height: 30px !important;
+            line-height: 28px !important;
+            padding: 0 32px 0 9px !important;
+            margin: 0 !important;
+            font-size: 12px !important;
+            color: #e6ecef !important;
+            -webkit-text-fill-color: #e6ecef !important;
+            background: rgba(255, 255, 255, 0.08) !important;
+            background-color: rgba(255, 255, 255, 0.08) !important;
+            background-image: none !important;
+            border: 1px solid rgba(255, 255, 255, 0.16) !important;
+            border-radius: 3px !important;
+            outline: none !important;
+            box-shadow: none !important;
+            box-sizing: border-box !important;
+            transition: border-color .15s ease, background-color .15s ease !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-search__field,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-search__field,
+        html body.r4-sticky-header.r4-sticky-header #search.b-search__form .b-search__field {
+            flex: 1 1 auto !important;
+            min-width: 0 !important;
+            width: 100% !important;
+            position: static !important;
+            float: none !important;
+            padding: 0 9px !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-search__form.focused,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-search__form.focused,
+        html body.r4-sticky-header.r4-sticky-header #search.b-search__form.focused,
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-search__form:focus-within,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-search__form:focus-within,
+        html body.r4-sticky-header.r4-sticky-header #search.b-search__form:focus-within {
+            z-index: 1020 !important;
+            background: transparent !important;
+            background-color: transparent !important;
+            border-radius: 3px !important;
+        }
+
+        html body.r4-search-focused #top-nav ul#topnav-menu,
+        html body.r4-search-focused #top-nav ul.b-topnav__list,
+        html body.r4-search-focused #top-nav [class*="topnav__list"],
+        html body.r4-search-focused #top-nav .b-topnav__item,
+        html body.r4-search-focused #top-nav .b-topnav > *:not(.b-search__form):not(#search):not(:has(.b-search__form)):not(:has(#search)),
+        html body.r4-search-focused #top-nav .b-topnav__inner > *:not(.b-search__form):not(#search):not(:has(.b-search__form)):not(:has(#search)),
+        html body.r4-search-focused #top-nav .b-topnav_inner > *:not(.b-search__form):not(#search):not(:has(.b-search__form)):not(:has(#search)),
+        html body.r4-search-focused .b-topnav_wrapper ul#topnav-menu,
+        html body.r4-search-focused .b-topnav_wrapper ul.b-topnav__list,
+        html body.r4-search-focused .b-topnav_wrapper [class*="topnav__list"],
+        html body.r4-search-focused .b-topnav_wrapper .b-topnav__item,
+        html body.r4-search-focused .b-topnav_wrapper .b-topnav > *:not(.b-search__form):not(#search):not(:has(.b-search__form)):not(:has(#search)),
+        html body.r4-header-search-open #top-nav ul#topnav-menu,
+        html body.r4-header-search-open #top-nav ul.b-topnav__list,
+        html body.r4-header-search-open #top-nav [class*="topnav__list"],
+        html body.r4-header-search-open #top-nav .b-topnav__item,
+        html body.r4-header-search-open #top-nav .b-topnav > *:not(.b-search__form):not(#search):not(:has(.b-search__form)):not(:has(#search)),
+        html body.r4-header-search-open #top-nav .b-topnav__inner > *:not(.b-search__form):not(#search):not(:has(.b-search__form)):not(:has(#search)),
+        html body.r4-header-search-open #top-nav .b-topnav_inner > *:not(.b-search__form):not(#search):not(:has(.b-search__form)):not(:has(#search)),
+        html body.r4-header-search-open .b-topnav_wrapper ul#topnav-menu,
+        html body.r4-header-search-open .b-topnav_wrapper ul.b-topnav__list,
+        html body.r4-header-search-open .b-topnav_wrapper [class*="topnav__list"],
+        html body.r4-header-search-open .b-topnav_wrapper .b-topnav__item,
+        html body.r4-header-search-open .b-topnav_wrapper .b-topnav > *:not(.b-search__form):not(#search):not(:has(.b-search__form)):not(:has(#search)),
+        html body #top-nav:has(.b-search__form.focused, #search.focused, .b-search__form:focus-within, #search:focus-within) ul#topnav-menu,
+        html body #top-nav:has(.b-search__form.focused, #search.focused, .b-search__form:focus-within, #search:focus-within) ul.b-topnav__list,
+        html body #top-nav:has(.b-search__form.focused, #search.focused, .b-search__form:focus-within, #search:focus-within) [class*="topnav__list"],
+        html body #top-nav:has(.b-search__form.focused, #search.focused, .b-search__form:focus-within, #search:focus-within) .b-topnav__item,
+        html body #top-nav:has(.b-search__form.focused, #search.focused, .b-search__form:focus-within, #search:focus-within) .b-topnav > *:not(.b-search__form):not(#search):not(:has(.b-search__form)):not(:has(#search)),
+        html body #top-nav:has(.b-search__form.focused, #search.focused, .b-search__form:focus-within, #search:focus-within) .b-topnav__inner > *:not(.b-search__form):not(#search):not(:has(.b-search__form)):not(:has(#search)),
+        html body #top-nav:has(.b-search__form.focused, #search.focused, .b-search__form:focus-within, #search:focus-within) .b-topnav_inner > *:not(.b-search__form):not(#search):not(:has(.b-search__form)):not(:has(#search)),
+        html body .b-topnav_wrapper:has(.b-search__form.focused, #search.focused, .b-search__form:focus-within, #search:focus-within) ul#topnav-menu,
+        html body .b-topnav_wrapper:has(.b-search__form.focused, #search.focused, .b-search__form:focus-within, #search:focus-within) ul.b-topnav__list,
+        html body .b-topnav_wrapper:has(.b-search__form.focused, #search.focused, .b-search__form:focus-within, #search:focus-within) [class*="topnav__list"],
+        html body .b-topnav_wrapper:has(.b-search__form.focused, #search.focused, .b-search__form:focus-within, #search:focus-within) .b-topnav__item,
+        html body .b-topnav_wrapper:has(.b-search__form.focused, #search.focused, .b-search__form:focus-within, #search:focus-within) .b-topnav > *:not(.b-search__form):not(#search):not(:has(.b-search__form)):not(:has(#search)) {
+            opacity: 0 !important;
+            visibility: hidden !important;
+            pointer-events: none !important;
+        }
+
+        html body #top-nav .b-search__field.r4-search-is-placeholder,
+        html body .b-topnav_wrapper .b-search__field.r4-search-is-placeholder,
+        html body #search.b-search__form .b-search__field.r4-search-is-placeholder,
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-search__field.r4-search-is-placeholder,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-search__field.r4-search-is-placeholder,
+        html body.r4-sticky-header.r4-sticky-header #search.b-search__form .b-search__field.r4-search-is-placeholder,
+        html body #top-nav .b-search__field::placeholder,
+        html body .b-topnav_wrapper .b-search__field::placeholder,
+        html body #search.b-search__form .b-search__field::placeholder,
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-search__field::placeholder,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-search__field::placeholder,
+        html body.r4-sticky-header.r4-sticky-header #search.b-search__form .b-search__field::placeholder {
+            color: rgba(230, 236, 239, 0.55) !important;
+            -webkit-text-fill-color: rgba(230, 236, 239, 0.55) !important;
+        }
+
+        html body #top-nav .b-search__field:focus,
+        html body .b-topnav_wrapper .b-search__field:focus,
+        html body #search.b-search__form .b-search__field:focus,
+        html body #top-nav .b-search__form:focus-within .b-search__field,
+        html body .b-topnav_wrapper .b-search__form:focus-within .b-search__field,
+        html body #search.b-search__form:focus-within .b-search__field,
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-search__field:focus,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-search__field:focus,
+        html body.r4-sticky-header.r4-sticky-header #search.b-search__form .b-search__field:focus,
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-search__form:focus-within .b-search__field,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-search__form:focus-within .b-search__field,
+        html body.r4-sticky-header.r4-sticky-header #search.b-search__form:focus-within .b-search__field {
+            border-color: #3c9ab5 !important;
+            background: rgba(255, 255, 255, 0.13) !important;
+            background-color: rgba(255, 255, 255, 0.13) !important;
+        }
+
+        html body #top-nav .b-search__field:-webkit-autofill,
+        html body #top-nav .b-search__field:-webkit-autofill:hover,
+        html body #top-nav .b-search__field:-webkit-autofill:focus,
+        html body #top-nav .b-search__field:autofill,
+        html body .b-topnav_wrapper .b-search__field:-webkit-autofill,
+        html body .b-topnav_wrapper .b-search__field:autofill,
+        html body #search.b-search__form .b-search__field:-webkit-autofill,
+        html body #search.b-search__form .b-search__field:autofill {
+            -webkit-box-shadow: 0 0 0 1000px #243036 inset !important;
+            box-shadow: 0 0 0 1000px #243036 inset !important;
+            -webkit-text-fill-color: #e6ecef !important;
+            caret-color: #e6ecef !important;
+            border-color: rgba(255, 255, 255, 0.22) !important;
+            transition: background-color 9999s ease-in-out 0s !important;
+        }
+
+        #top-nav .b-search__submit,
+        .b-topnav_wrapper .b-search__submit {
+            height: 30px !important;
+            box-sizing: border-box !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-search__submit,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-search__submit,
+        html body.r4-sticky-header.r4-sticky-header #search.b-search__form .b-search__submit {
+            display: none !important;
+            width: 0 !important;
+            height: 0 !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            overflow: hidden !important;
+        }
+
+        body:not(.r4-sticky-header) .r4-nav-show-item {
+            display: none !important;
+        }
+
+        html body.r4-sticky-header #top-nav .b-topnav__item.r4-nav-show-item,
+        html body.r4-sticky-header .b-topnav_wrapper .b-topnav__item.r4-nav-show-item,
+        html body.r4-sticky-header .b-topnav .b-topnav__item.r4-nav-show-item {
+            display: inline-flex !important;
+            align-items: center !important;
+            float: none !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+            width: auto !important;
+            max-width: none !important;
+            height: 44px !important;
+            min-height: 44px !important;
+            max-height: 44px !important;
+            overflow: visible !important;
+            position: static !important;
+        }
+
+        html body.r4-sticky-header #top-nav .b-topnav__item.r4-nav-show-item > .b-topnav__item-link,
+        html body.r4-sticky-header .b-topnav_wrapper .b-topnav__item.r4-nav-show-item > .b-topnav__item-link,
+        html body.r4-sticky-header .b-topnav .b-topnav__item.r4-nav-show-item > .b-topnav__item-link {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+            color: #ffffff !important;
+            white-space: nowrap !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-topnav__item:not(.r4-nav-secondary-item) > .b-topnav__item-link:not([href*="/new"]):not([href*="/announce"]):not([href*="/collections"]),
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-topnav__item:not(.r4-nav-secondary-item) > .b-topnav__item-link:not([href*="/new"]):not([href*="/announce"]):not([href*="/collections"]):link,
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-topnav__item:not(.r4-nav-secondary-item) > .b-topnav__item-link:not([href*="/new"]):not([href*="/announce"]):not([href*="/collections"]):visited,
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-topnav__item:not(.r4-nav-secondary-item) > .b-topnav__item-link:not([href*="/new"]):not([href*="/announce"]):not([href*="/collections"]):hover,
+        html body.r4-sticky-header.r4-sticky-header #wrapper #top-nav .b-topnav__item:not(.r4-nav-secondary-item) > .b-topnav__item-link:not([href*="/new"]):not([href*="/announce"]):not([href*="/collections"]),
+        html body.r4-sticky-header.r4-sticky-header #wrapper #top-nav .b-topnav__item:not(.r4-nav-secondary-item) > .b-topnav__item-link:not([href*="/new"]):not([href*="/announce"]):not([href*="/collections"]):hover,
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-topnav__item:not(.r4-nav-secondary-item) > a:not([href*="/new"]):not([href*="/announce"]):not([href*="/collections"]),
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-topnav__item:not(.r4-nav-secondary-item) > .b-topnav__item-link:not([href*="/new"]):not([href*="/announce"]):not([href*="/collections"]),
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-topnav__item:not(.r4-nav-secondary-item) > .b-topnav__item-link:not([href*="/new"]):not([href*="/announce"]):not([href*="/collections"]):hover,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav .b-topnav__item:not(.r4-nav-secondary-item) > .b-topnav__item-link:not([href*="/new"]):not([href*="/announce"]):not([href*="/collections"]),
+        html body.r4-sticky-header.r4-sticky-header .b-topnav .b-topnav__item:not(.r4-nav-secondary-item) > .b-topnav__item-link:not([href*="/new"]):not([href*="/announce"]):not([href*="/collections"]):hover,
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-topnav__sub_inner a,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-topnav__sub_inner a {
+            color: #ffffff !important;
+            opacity: 1 !important;
+        }
+        html body.r4-sticky-header:not(.b-theme__template__night) #top-nav .b-topnav__item-link .i-sprt.dropdwn,
+        html body.r4-sticky-header:not(.b-theme__template__night) #top-nav .b-topnav__item-link .dropdwn,
+        html body.r4-sticky-header:not(.b-theme__template__night) .b-topnav_wrapper .b-topnav__item-link .i-sprt.dropdwn,
+        html body.r4-sticky-header:not(.b-theme__template__night) .b-topnav_wrapper .b-topnav__item-link .dropdwn {
+            color: inherit !important;
+            border-top-color: currentColor !important;
+            filter: brightness(0) invert(1) !important;
+            -webkit-filter: brightness(0) invert(1) !important;
+        }
+
+        html body.r4-sticky-header #top-nav .b-topnav__item.r4-nav-show-item > .b-topnav__item-link:hover,
+        html body.r4-sticky-header .b-topnav .b-topnav__item.r4-nav-show-item > .b-topnav__item-link:hover {
+            border-bottom-color: #909215 !important;
+            color: #ffffff !important;
+        }
+
+        html body.r4-sticky-header:not(.r4-inline-auth-open) #top-nav,
+        html body.r4-sticky-header:not(.r4-inline-auth-open) .b-topnav_wrapper,
+        html body.r4-sticky-header:not(.r4-inline-auth-open) #top-nav .b-topnav,
+        html body.r4-sticky-header:not(.r4-inline-auth-open) .b-topnav_wrapper .b-topnav {
+            overflow: visible !important;
+            overflow-x: visible !important;
+            overflow-y: visible !important;
+        }
+
+        html body.r4-sticky-header:not(.r4-inline-auth-open) #top-nav ul#topnav-menu,
+        html body.r4-sticky-header:not(.r4-inline-auth-open) .b-topnav_wrapper ul#topnav-menu,
+        html body.r4-sticky-header:not(.r4-inline-auth-open) #top-nav ul.b-topnav__list,
+        html body.r4-sticky-header:not(.r4-inline-auth-open) .b-topnav_wrapper ul.b-topnav__list {
+            display: flex !important;
+            align-items: center !important;
+            flex-wrap: nowrap !important;
+            gap: 0 !important;
+            position: static !important;
+            float: none !important;
+            width: auto !important;
+            height: 44px !important;
+            min-height: 44px !important;
+            max-height: 44px !important;
+            line-height: 1 !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            padding-left: 0 !important;
+            box-sizing: border-box !important;
+            max-width: calc(100% - var(--r4-search-reserve, 260px)) !important;
+            overflow: visible !important;
+            overflow-x: visible !important;
+            overflow-y: visible !important;
+            white-space: nowrap !important;
+        }
+
+        html body.r4-sticky-header:not(.r4-inline-auth-open) #top-nav ul#topnav-menu > .b-topnav__item,
+        html body.r4-sticky-header:not(.r4-inline-auth-open) .b-topnav_wrapper ul#topnav-menu > .b-topnav__item,
+        html body.r4-sticky-header:not(.r4-inline-auth-open) #top-nav ul.b-topnav__list > .b-topnav__item,
+        html body.r4-sticky-header:not(.r4-inline-auth-open) .b-topnav_wrapper ul.b-topnav__list > .b-topnav__item {
+            display: inline-flex !important;
+            align-items: center !important;
+            position: static !important;
+            float: none !important;
+            flex: 0 0 auto !important;
+            height: 44px !important;
+            min-height: 44px !important;
+            max-height: 44px !important;
+            line-height: 1 !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            overflow: visible !important;
+            box-sizing: border-box !important;
+            vertical-align: middle !important;
+        }
+
+        html body.r4-sticky-header #top-nav ul#topnav-menu > .b-topnav__item > .b-topnav__item-link,
+        html body.r4-sticky-header #top-nav ul#topnav-menu > .b-topnav__item > a,
+        html body.r4-sticky-header .b-topnav_wrapper ul#topnav-menu > .b-topnav__item > .b-topnav__item-link,
+        html body.r4-sticky-header .b-topnav_wrapper ul#topnav-menu > .b-topnav__item > a,
+        html body.r4-sticky-header #top-nav ul.b-topnav__list > .b-topnav__item > .b-topnav__item-link,
+        html body.r4-sticky-header #top-nav ul.b-topnav__list > .b-topnav__item > a,
+        html body.r4-sticky-header .b-topnav_wrapper ul.b-topnav__list > .b-topnav__item > .b-topnav__item-link,
+        html body.r4-sticky-header .b-topnav_wrapper ul.b-topnav__list > .b-topnav__item > a {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            height: 30px !important;
+            min-height: 30px !important;
+            max-height: 30px !important;
+            line-height: 1 !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            border-top: 2px solid transparent !important;
+            border-bottom: 2px solid transparent !important;
+            vertical-align: middle !important;
+            box-sizing: border-box !important;
+        }
+
+        html body.r4-sticky-header.r4-content-size-default #top-nav ul#topnav-menu > .b-topnav__item,
+        html body.r4-sticky-header:not([class*="r4-content-size-"]) #top-nav ul#topnav-menu > .b-topnav__item,
+        html body.r4-sticky-header.r4-content-size-default #top-nav ul.b-topnav__list > .b-topnav__item,
+        html body.r4-sticky-header:not([class*="r4-content-size-"]) #top-nav ul.b-topnav__list > .b-topnav__item {
+            margin-right: 12px !important;
+        }
+
+        html body.r4-sticky-header.r4-content-size-mobile #top-nav ul#topnav-menu > .b-topnav__item,
+        html body.r4-sticky-header.r4-content-size-mobile #top-nav ul.b-topnav__list > .b-topnav__item {
+            margin-right: 8px !important;
+        }
+        html body.r4-sticky-header.r4-content-size-mobile #top-nav .b-topnav__item-link {
+            font-size: 12px !important;
+        }
+
+        body.r4-sticky-header .b-topnav__item.r4-nav-secondary-item > a,
+        body.r4-sticky-header .b-topnav__item.r4-nav-secondary-item .b-topnav__item-link,
+        body.r4-sticky-header .b-topnav__item > a[href*="/new"],
+        body.r4-sticky-header .b-topnav__item > a[href*="/announce"],
+        body.r4-sticky-header .b-topnav__item > a[href*="/collections"] {
+            color: rgba(255, 255, 255, .5) !important;
+            transition: color .15s ease;
+        }
+
+        body.r4-sticky-header .b-topnav__item.r4-nav-secondary-item > a:hover,
+        body.r4-sticky-header .b-topnav__item.r4-nav-secondary-item .b-topnav__item-link:hover,
+        body.r4-sticky-header .b-topnav__item > a[href*="/new"]:hover,
+        body.r4-sticky-header .b-topnav__item > a[href*="/announce"]:hover,
+        body.r4-sticky-header .b-topnav__item > a[href*="/collections"]:hover {
+            color: rgba(255, 255, 255, .85) !important;
+        }
+
+        body.r4-sticky-header .b-topnav__item.r4-nav-secondary-first {
+            margin-left: 16px !important;
+        }
+
+        body.r4-sticky-header.r4-content-size-mobile .b-topnav__item.r4-nav-secondary-first {
+            margin-left: 12px !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-topnav,
+        html body.r4-sticky-header.r4-sticky-header #top-nav > .b-wrapper,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-topnav,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper > .b-wrapper {
+            position: relative !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-search__form,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-search__form,
+        html body.r4-sticky-header.r4-sticky-header #search.b-search__form {
+            position: absolute !important;
+            float: none !important;
+            left: auto !important;
+            right: var(--r4-search-right, 30px) !important;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            max-width: none !important;
+            transform: none !important;
+            box-sizing: border-box !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-search__form.focused,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-search__form.focused,
+        html body.r4-sticky-header.r4-sticky-header #search.b-search__form.focused,
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-search__form:focus-within,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-search__form:focus-within,
+        html body.r4-sticky-header.r4-sticky-header #search.b-search__form:focus-within,
+        html body.r4-sticky-header.r4-header-search-open #top-nav .b-search__form,
+        html body.r4-sticky-header.r4-header-search-open .b-topnav_wrapper .b-search__form,
+        html body.r4-sticky-header.r4-header-search-open #search.b-search__form,
+        html body.r4-sticky-header.r4-sticky-header #top-nav .search-results,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .search-results,
+        html body.r4-sticky-header.r4-sticky-header .search-results,
+        html body.r4-sticky-header.r4-sticky-header #search-results {
+            left: var(--r4-search-left, 30px) !important;
+            right: var(--r4-search-right, 30px) !important;
+            width: auto !important;
+            min-width: 0 !important;
+            max-width: none !important;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            transform: none !important;
+            box-sizing: border-box !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-search__form *,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-search__form *,
+        html body.r4-sticky-header.r4-sticky-header #search.b-search__form * {
+            box-sizing: border-box !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-search__form.focused .search-results,
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-search__form.focused #search-results,
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-search__form:focus-within .search-results,
+        html body.r4-sticky-header.r4-sticky-header #top-nav .b-search__form:focus-within #search-results,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-search__form.focused .search-results,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-search__form.focused #search-results,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-search__form:focus-within .search-results,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-search__form:focus-within #search-results,
+        html body.r4-sticky-header.r4-sticky-header .b-search__form.focused .search-results,
+        html body.r4-sticky-header.r4-sticky-header .b-search__form:focus-within .search-results,
+        html body.r4-sticky-header.r4-sticky-header #search.b-search__form.focused .search-results,
+        html body.r4-sticky-header.r4-sticky-header #search.b-search__form.focused #search-results,
+        html body.r4-sticky-header.r4-sticky-header #search.b-search__form:focus-within .search-results,
+        html body.r4-sticky-header.r4-sticky-header #search.b-search__form:focus-within #search-results,
+        html body.r4-sticky-header.r4-header-search-open #top-nav .b-search__form .search-results,
+        html body.r4-sticky-header.r4-header-search-open #top-nav .b-search__form #search-results,
+        html body.r4-sticky-header.r4-header-search-open .b-topnav_wrapper .b-search__form .search-results,
+        html body.r4-sticky-header.r4-header-search-open .b-topnav_wrapper .b-search__form #search-results,
+        html body.r4-sticky-header.r4-header-search-open #search.b-search__form .search-results,
+        html body.r4-sticky-header.r4-header-search-open #search.b-search__form #search-results {
+            top: calc(100% + 7px) !important;
+            left: 0 !important;
+            right: 0 !important;
+            width: auto !important;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            box-sizing: border-box !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #top-nav .search-results,
+        html body.r4-sticky-header.r4-sticky-header #top-nav #search-results,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .search-results,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper #search-results,
+        html body.r4-sticky-header.r4-sticky-header .search-results,
+        html body.r4-sticky-header.r4-sticky-header #search-results {
+            margin-top: 0 !important;
+            border: 0 !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
+            background: rgba(34, 45, 51, .72) !important;
+            background-color: rgba(34, 45, 51, .72) !important;
+            background-image: none !important;
+            -webkit-backdrop-filter: blur(14px) saturate(140%) !important;
+            backdrop-filter: blur(14px) saturate(140%) !important;
+            color: #ffffff !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #top-nav .search-results::before,
+        html body.r4-sticky-header.r4-sticky-header #top-nav #search-results::before,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .search-results::before,
+        html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper #search-results::before {
+            content: none !important;
+            display: none !important;
+        }
+
+        html body.r4-sticky-header.r4-playing #top-nav .search-results,
+        html body.r4-sticky-header.r4-playing #top-nav #search-results,
+        html body.r4-sticky-header.r4-playing .b-topnav_wrapper .search-results,
+        html body.r4-sticky-header.r4-playing .b-topnav_wrapper #search-results,
+        html body.r4-sticky-header.r4-playing .search-results,
+        html body.r4-sticky-header.r4-playing #search-results {
+            background: rgba(24, 33, 38, .96) !important;
+            background-color: rgba(24, 33, 38, .96) !important;
+            -webkit-backdrop-filter: none !important;
+            backdrop-filter: none !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #search-results .b-search__live,
+        html body.r4-sticky-header.r4-sticky-header .search-results .b-search__live,
+        html body.r4-sticky-header.r4-sticky-header #search-results .b-search__section_list,
+        html body.r4-sticky-header.r4-sticky-header .search-results .b-search__section_list,
+        html body.r4-sticky-header.r4-sticky-header #search-results ul,
+        html body.r4-sticky-header.r4-sticky-header .search-results ul {
+            background: transparent !important;
+            background-color: transparent !important;
+            border-color: rgba(255, 255, 255, 0.08) !important;
+            box-shadow: none !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #search-results li,
+        html body.r4-sticky-header.r4-sticky-header .search-results li {
+            background: transparent !important;
+            background-color: transparent !important;
+            border-color: rgba(255, 255, 255, 0.08) !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #search-results li:hover,
+        html body.r4-sticky-header.r4-sticky-header .search-results li:hover,
+        html body.r4-sticky-header.r4-sticky-header #search-results li > a:hover,
+        html body.r4-sticky-header.r4-sticky-header .search-results li > a:hover {
+            background: rgba(255, 255, 255, 0.08) !important;
+            background-color: rgba(255, 255, 255, 0.08) !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #search-results a:not(.r4-search-all-btn),
+        html body.r4-sticky-header.r4-sticky-header .search-results a:not(.r4-search-all-btn) {
+            color: #e6ecef !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #search-results .enty,
+        html body.r4-sticky-header.r4-sticky-header .search-results .enty {
+            color: #ffffff !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #top-nav .r4-search-all-btn,
+        html body.r4-sticky-header.r4-sticky-header #search-results .r4-search-all-btn,
+        html body.r4-sticky-header.r4-sticky-header .search-results .r4-search-all-btn,
+        html body.r4-sticky-header.r4-sticky-header .r4-search-all-btn,
+        html body.r4-sticky-header.r4-sticky-header #search-results .b-search__live_all,
+        html body.r4-sticky-header.r4-sticky-header #search-results .b-search__live_all > a,
+        html body.r4-sticky-header.r4-sticky-header .search-results .b-search__live_all,
+        html body.r4-sticky-header.r4-sticky-header .search-results .b-search__live_all > a,
+        html body.r4-sticky-header.r4-sticky-header .search-results .b-search__all,
+        html body.r4-sticky-header.r4-sticky-header .search-results .b-search__results_all,
+        html body.r4-sticky-header.r4-sticky-header .search-results .b-search__section_all,
+        html body.r4-sticky-header.r4-sticky-header .b-search__live_all,
+        html body.r4-sticky-header.r4-sticky-header .b-search__live_all > a,
+        html body.r4-sticky-header.r4-sticky-header .b-search__live .r4-search-all-btn {
+            background: #2e859e !important;
+            background-color: #2e859e !important;
+            background-image: none !important;
+            border-color: #2e859e !important;
+            color: #ffffff !important;
+            text-shadow: none !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header #top-nav .r4-search-all-btn:hover,
+        html body.r4-sticky-header.r4-sticky-header #search-results .r4-search-all-btn:hover,
+        html body.r4-sticky-header.r4-sticky-header .search-results .r4-search-all-btn:hover,
+        html body.r4-sticky-header.r4-sticky-header .r4-search-all-btn:hover,
+        html body.r4-sticky-header.r4-sticky-header #search-results .b-search__live_all:hover,
+        html body.r4-sticky-header.r4-sticky-header #search-results .b-search__live_all > a:hover,
+        html body.r4-sticky-header.r4-sticky-header .search-results .b-search__live_all:hover,
+        html body.r4-sticky-header.r4-sticky-header .search-results .b-search__live_all > a:hover,
+        html body.r4-sticky-header.r4-sticky-header .search-results .b-search__all:hover,
+        html body.r4-sticky-header.r4-sticky-header .search-results .b-search__results_all:hover,
+        html body.r4-sticky-header.r4-sticky-header .search-results .b-search__section_all:hover,
+        html body.r4-sticky-header.r4-sticky-header .b-search__live_all:hover,
+        html body.r4-sticky-header.r4-sticky-header .b-search__live_all > a:hover,
+        html body.r4-sticky-header.r4-sticky-header .b-search__live .r4-search-all-btn:hover {
+            background: #3697b3 !important;
+            background-color: #3697b3 !important;
+            background-image: none !important;
+        }
+
+        body.r4-sticky-header .b-player {
+            scroll-margin-top: calc(var(--r4-sticky-offset, 0px) + 18px) !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead,
+        html body.r4-sticky-header #top-head .b-tophead.b-wrapper,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead {
+            display: flex !important;
+            align-items: center !important;
+            justify-content: space-between !important;
+            gap: 10px !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead-left,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-left {
+            flex: 0 0 auto !important;
+            min-width: max-content !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead-right,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right,
+        html body.r4-sticky-header .b-tophead .b-tophead-right {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: flex-end !important;
+            flex: 0 1 auto !important;
+            min-width: 0 !important;
+            flex-wrap: nowrap !important;
+            gap: 14px !important;
+            float: none !important;
+            width: auto !important;
+            max-width: 100% !important;
+            height: 44px !important;
+            min-height: 44px !important;
+            max-height: 44px !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            margin-left: auto !important;
+            margin-right: var(--r4-tophead-right-margin, 0px) !important;
+            box-sizing: border-box !important;
+            position: relative !important;
+            left: auto !important;
+            right: auto !important;
+            line-height: 1 !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme),
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme),
+        html body.r4-sticky-header .b-tophead .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme) {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            float: none !important;
+            position: relative !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            line-height: 1 !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+            top: 0 !important;
+            bottom: auto !important;
+            transform: none !important;
+            vertical-align: middle !important;
+            box-sizing: border-box !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead__profile.r4-tophead-profile-with-ava,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile.r4-tophead-profile-with-ava,
+        html body.r4-sticky-header #top-head .r4-tophead-profile-with-ava,
+        html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-profile-with-ava,
+        html body.r4-sticky-header #top-head .b-tophead__profile,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile,
+        html body.r4-sticky-header #top-head .b-tophead__profile > a,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile > a {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            gap: 6px !important;
+            vertical-align: middle !important;
+            width: auto !important;
+            max-width: none !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            overflow: visible !important;
+            text-indent: 0 !important;
+            line-height: 1 !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            top: 0 !important;
+            border-bottom: 0 !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead__ava,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__ava,
+        html body.r4-sticky-header #top-head .b-tophead__ava.r4-tophead-ava-sized,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__ava.r4-tophead-ava-sized {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            vertical-align: middle !important;
+            width: 20px !important;
+            height: 20px !important;
+            min-width: 20px !important;
+            min-height: 20px !important;
+            max-width: 20px !important;
+            max-height: 20px !important;
+            flex: 0 0 20px !important;
+            border-radius: 50% !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            background: rgba(46, 133, 158, 0.25) !important;
+            background-image: none !important;
+            border: 1px solid rgba(255, 255, 255, 0.18) !important;
+            box-sizing: border-box !important;
+            overflow: hidden !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+            position: static !important;
+            float: none !important;
+            top: 0 !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead__ava.r4-tophead-ava-fallback,
+        html body.r4-sticky-header #top-head .b-tophead__ava:has(img.r4-tophead-ava-img),
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__ava.r4-tophead-ava-fallback,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__ava:has(img.r4-tophead-ava-img) {
+            background-image: none !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead__ava:not(.r4-tophead-ava-fallback):not(:has(img)),
+        html body.r4-sticky-header #top-head .b-tophead__ava.r4-tophead-ava-synthetic {
+            margin-right: 0 !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead__ava svg.r4-tophead-ava-svg,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__ava svg.r4-tophead-ava-svg {
+            display: block !important;
+            width: 11px !important;
+            height: 11px !important;
+            color: #3c9ab5 !important;
+            transition: color .15s ease !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead__ava img,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__ava img,
+        html body.r4-sticky-header #top-head .b-tophead__ava img.r4-tophead-ava-img {
+            display: block !important;
+            width: 100% !important;
+            height: 100% !important;
+            max-width: none !important;
+            object-fit: cover !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+            border-radius: inherit !important;
+        }
+
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead__ava::after,
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead__ava:after,
+        html body.r4-sticky-header.b-premium_user__body .b-tophead__ava::after,
+        html body.r4-sticky-header.b-premium_user__body .b-tophead__ava:after {
+            display: none !important;
+            background: none !important;
+            content: none !important;
+            opacity: 0 !important;
+            width: 0 !important;
+            height: 0 !important;
+        }
+
+        /* Remove underline and uppercase transform from links and text in the upper header panel */
+        html body.r4-sticky-header #top-head a,
+        html body.r4-sticky-header #top-head a:link,
+        html body.r4-sticky-header #top-head a:visited,
+        html body.r4-sticky-header #top-head a:hover,
+        html body.r4-sticky-header #top-head a:active,
+        html body.r4-sticky-header #top-head a:focus,
+        html body.r4-sticky-header #top-head a:focus-visible,
+        html body.r4-sticky-header #top-head .b-tophead-right a,
+        html body.r4-sticky-header #top-head .b-tophead-right a:hover,
+        html body.r4-sticky-header #top-head .b-tophead-right button,
+        html body.r4-sticky-header #top-head .b-tophead-right span,
+        html body.r4-sticky-header #top-head .b-tophead-right b,
+        html body.r4-sticky-header #top-head .b-tophead-right strong,
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target,
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target *,
+        html body.r4-sticky-header .b-tophead_wrapper a,
+        html body.r4-sticky-header .b-tophead_wrapper a:hover,
+        html body.r4-sticky-header .b-tophead_wrapper a:focus,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right a,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right span,
+        html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-circle-target,
+        html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-circle-target *,
+        html body.r4-sticky-header .b-tophead a,
+        html body.r4-sticky-header .b-tophead a:hover,
+        html body.r4-sticky-header .b-tophead .r4-tophead-circle-target,
+        html body.r4-sticky-header .b-tophead .r4-tophead-circle-target * {
+            text-decoration: none !important;
+            -webkit-text-decoration: none !important;
+            text-transform: none !important;
+        }
+
+        /* Top header items default to #3c9ab5 and turn #ffffff on hover or active states */
+        html body.r4-sticky-header #top-head .b-tophead-right > a,
+        html body.r4-sticky-header #top-head .b-tophead-right > button,
+        html body.r4-sticky-header #top-head .b-tophead-right > span:not(.b-theme__switcher):not(.r4-settings),
+        html body.r4-sticky-header #top-head .b-tophead-right > div:not(.b-theme__switcher):not(.r4-settings) > a,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon):not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step),
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target b,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target strong,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-history,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-history a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-history span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-history b,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-history strong,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-favorites,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-favorites a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-favorites span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .show-login,
+        html body.r4-sticky-header #top-head .b-tophead-right .show-login span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__login,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__login span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__register,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__register span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile > a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile > span:not(.b-tophead__ava),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-dropdown > a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-dropdown > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-dropdown > span:not(.b-tophead__ava),
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right > a,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon):not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step),
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .b-tophead__profile,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .b-tophead__profile > a,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .b-tophead__profile > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .b-tophead__profile > span:not(.b-tophead__ava),
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .b-tophead-dropdown > a {
+            color: #3c9ab5 !important;
+            text-decoration: none !important;
+            transition: color .15s ease !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead-right > a:hover,
+        html body.r4-sticky-header #top-head .b-tophead-right > a:active,
+        html body.r4-sticky-header #top-head .b-tophead-right > a:focus-visible,
+        html body.r4-sticky-header #top-head .b-tophead-right > a.active,
+        html body.r4-sticky-header #top-head .b-tophead-right > a.r4-tophead-active,
+        html body.r4-sticky-header #top-head .b-tophead-right > button:hover,
+        html body.r4-sticky-header #top-head .b-tophead-right > button:active,
+        html body.r4-sticky-header #top-head .b-tophead-right > button.active,
+        html body.r4-sticky-header #top-head .b-tophead-right > button.r4-tophead-active,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target:hover,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target:active,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target:focus-visible,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.active,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-active,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-inline-active,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.hovered,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.hover,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target:hover span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon):not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step),
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target:active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon):not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step),
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon):not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step),
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon):not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step),
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-inline-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon):not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step),
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target:hover b,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target:hover strong,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.active b,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.active strong,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-active b,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-active strong,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-inline-active b,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-inline-active strong,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-history:hover,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-history:hover a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-history:hover span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-history:hover b,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-history:hover strong,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-history.active,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-history.r4-tophead-active,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-history.active a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-history.r4-tophead-active a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-history.active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-history.r4-tophead-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-favorites:hover,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-favorites:hover a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-favorites.active,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-favorites.r4-tophead-active,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-favorites.active a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-favorites.r4-tophead-active a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-favorites.active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-favorites.r4-tophead-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .show-login:hover,
+        html body.r4-sticky-header #top-head .b-tophead-right .show-login.active,
+        html body.r4-sticky-header #top-head .b-tophead-right .show-login.r4-tophead-active,
+        html body.r4-sticky-header #top-head .b-tophead-right .show-login.r4-tophead-inline-active,
+        html body.r4-sticky-header #top-head .b-tophead-right .show-login:hover span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .show-login.active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .show-login.r4-tophead-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .show-login.r4-tophead-inline-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__login:hover,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__login.active,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__login.r4-tophead-active,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__login.r4-tophead-inline-active,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__login.active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__login.r4-tophead-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__login.r4-tophead-inline-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__register:hover,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__register.active,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__register.r4-tophead-active,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__register.r4-tophead-inline-active,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__register.active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__register.r4-tophead-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__register.r4-tophead-inline-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile:hover,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile.hovered,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile.hover,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile.active,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile.open,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile:focus-within,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile:hover > a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile.hovered > a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile.active > a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile.open > a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile:focus-within > a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile:hover > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile.hovered > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile.active > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile.open > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile:focus-within > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile:hover > span:not(.b-tophead__ava),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile.hovered > span:not(.b-tophead__ava),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile.active > span:not(.b-tophead__ava),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile.open > span:not(.b-tophead__ava),
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-dropdown:hover > a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-dropdown.hovered > a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-dropdown.active > a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-dropdown.open > a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-dropdown:focus-within > a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile:hover .b-tophead__ava svg.r4-tophead-ava-svg,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile.hovered .b-tophead__ava svg.r4-tophead-ava-svg,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile.active .b-tophead__ava svg.r4-tophead-ava-svg,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile.open .b-tophead__ava svg.r4-tophead-ava-svg,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile:focus-within .b-tophead__ava svg.r4-tophead-ava-svg,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-dropdown:hover .b-tophead__ava svg.r4-tophead-ava-svg,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-dropdown.hovered .b-tophead__ava svg.r4-tophead-ava-svg,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target:hover,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target.active,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target.r4-tophead-active,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target.r4-tophead-inline-active,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target:hover span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon):not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step),
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target.active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon):not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step),
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target.r4-tophead-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon):not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step),
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target.r4-tophead-inline-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon):not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step),
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .b-tophead__profile:hover,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .b-tophead__profile.hovered,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .b-tophead__profile.open,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .b-tophead__profile:hover > a,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .b-tophead__profile.hovered > a,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .b-tophead__profile.open > a,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .b-tophead__profile:hover > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .b-tophead__profile.open > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target.r4-tophead-active,
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target.r4-tophead-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon):not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step),
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target.r4-tophead-active b,
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target.r4-tophead-active strong,
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target.r4-tophead-active a,
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target.r4-tophead-inline-active,
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target.r4-tophead-inline-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon):not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step),
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target.r4-tophead-inline-active b,
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target.r4-tophead-inline-active strong,
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target.r4-tophead-inline-active a,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-active,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon):not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step),
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-active b,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-active strong,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-active a,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-inline-active,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-inline-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon):not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step),
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-inline-active b,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-inline-active strong,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-inline-active a,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target.r4-tophead-active,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target.r4-tophead-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon):not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step),
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target.r4-tophead-active b,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target.r4-tophead-active strong,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target.r4-tophead-inline-active,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target.r4-tophead-inline-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon):not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step),
+        html body.r4-sticky-header .b-tophead .r4-tophead-circle-target.r4-tophead-active,
+        html body.r4-sticky-header .b-tophead .r4-tophead-circle-target.r4-tophead-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon):not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step),
+        html body.r4-sticky-header .b-tophead .r4-tophead-circle-target.r4-tophead-active b,
+        html body.r4-sticky-header .b-tophead .r4-tophead-circle-target.r4-tophead-active strong,
+        html body.r4-sticky-header .b-tophead .r4-tophead-circle-target.r4-tophead-inline-active,
+        html body.r4-sticky-header .b-tophead .r4-tophead-circle-target.r4-tophead-inline-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon):not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step),
+        html body.r4-sticky-header #top-head .r4-tophead-active,
+        html body.r4-sticky-header #top-head .r4-tophead-active *:not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step):not(.r4-hdr-tumbler-svg):not(path),
+        html body.r4-sticky-header #top-head .r4-tophead-inline-active,
+        html body.r4-sticky-header #top-head .r4-tophead-inline-active *:not(.r4-hdr-tumbler):not(.r4-hdr-tumbler-thumb):not(.r4-hdr-tumbler-steps):not(.r4-hdr-tumbler-step):not(.r4-hdr-tumbler-svg):not(path),
+        html body.r4-sticky-header.r4-settings-active #top-head .b-tophead-right .r4-hdrezko-logo,
+        html body.r4-sticky-header.r4-settings-active #top-head .b-tophead-right .r4-hdrezko-logo .r4-hdrezko-logo-label,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tumbler-settings:hover .r4-hdrezko-logo,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tumbler-settings:hover .r4-hdrezko-logo .r4-hdrezko-logo-label,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-hdrezko-logo:hover,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-hdrezko-logo:hover .r4-hdrezko-logo-label {
+            color: #ddd !important;
+            text-decoration: none !important;
+        }
+
+        /* In premium, ONLY the word "Профиль" is initially #eebaff (and turns #ddd on hover/active) */
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile,
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile > a,
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-premium_user__body .b-tophead__profile,
+        html body.r4-sticky-header.b-premium_user__body .b-tophead__profile > a,
+        html body.r4-sticky-header.b-premium_user__body .b-tophead__profile > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile,
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile > a,
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-hd_prem .b-tophead__profile,
+        html body.r4-sticky-header.b-hd_prem .b-tophead__profile > a,
+        html body.r4-sticky-header.b-hd_prem .b-tophead__profile > a > span:not(.b-tophead__ava) {
+            color: #eebaff !important;
+        }
+
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile:hover,
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile.hovered,
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile.hover,
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile.active,
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile.open,
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile:focus-within,
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile:hover > a,
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile.hovered > a,
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile.active > a,
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile.open > a,
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile:focus-within > a,
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile:hover > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile.hovered > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile.active > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile.open > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile:focus-within > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile:hover > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile.hovered > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-right .b-tophead__profile.open > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-premium_user__body .b-tophead__profile:hover,
+        html body.r4-sticky-header.b-premium_user__body .b-tophead__profile:hover > a,
+        html body.r4-sticky-header.b-premium_user__body .b-tophead__profile:hover > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile:hover,
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile.hovered,
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile.hover,
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile.active,
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile.open,
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile:focus-within,
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile:hover > a,
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile.hovered > a,
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile.active > a,
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile.open > a,
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile:focus-within > a,
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile:hover > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile.hovered > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile.active > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile.open > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile:focus-within > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile:hover > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile.hovered > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-right .b-tophead__profile.open > span:not(.b-tophead__ava),
+        html body.r4-sticky-header.b-hd_prem .b-tophead__profile:hover,
+        html body.r4-sticky-header.b-hd_prem .b-tophead__profile:hover > a,
+        html body.r4-sticky-header.b-hd_prem .b-tophead__profile:hover > a > span:not(.b-tophead__ava) {
+            color: #ddd !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-settings.pull-right,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-settings.pull-right {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            float: none !important;
+            position: relative !important;
+            width: auto !important;
+            min-width: 24px !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            line-height: 1 !important;
+            top: 0 !important;
+            bottom: auto !important;
+            transform: none !important;
+            vertical-align: middle !important;
+            align-self: center !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-hdrezko-logo,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: auto !important;
+            min-width: 0 !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            line-height: 1 !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+            top: 0 !important;
+            bottom: auto !important;
+            transform: none !important;
+            vertical-align: middle !important;
+            white-space: nowrap !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-logo-stage,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-logo-stage {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            flex: 0 0 auto !important;
+            width: 24px !important;
+            min-width: 24px !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            line-height: 0 !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+            top: 0 !important;
+            bottom: auto !important;
+            transform: none !important;
+            vertical-align: middle !important;
+        }
+
+        html body:not(.r4-theme-switcher-rezko) #top-head .b-tophead-right .b-theme__switcher,
+        html body:not(.r4-theme-switcher-rezko) .b-tophead_wrapper .b-tophead-right .b-theme__switcher,
+        html body.r4-sticky-header:not(.r4-theme-switcher-rezko) #top-head .b-tophead-right .b-theme__switcher,
+        html body.r4-sticky-header:not(.r4-theme-switcher-rezko) .b-tophead_wrapper .b-tophead-right .b-theme__switcher {
+            display: inline-flex !important;
+            align-items: center !important;
+            float: none !important;
+            position: relative !important;
+            left: auto !important;
+            right: auto !important;
+            flex: 0 0 auto !important;
+            width: auto !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            top: 0 !important;
+            bottom: auto !important;
+            transform: none !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+        }
+        html body:not(.r4-theme-switcher-rezko) #top-head .b-tophead-right .b-theme__switcher > .tumbler__wrapper,
+        html body:not(.r4-theme-switcher-rezko) .b-tophead_wrapper .b-tophead-right .b-theme__switcher > .tumbler__wrapper {
+            float: none !important;
+            position: relative !important;
+            left: auto !important;
+            right: auto !important;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+        }
+
+        html body.r4-sticky-header.r4-theme-switcher-rezko #top-head .b-tophead-right .b-theme__switcher,
+        html body.r4-sticky-header.r4-theme-switcher-rezko .b-tophead_wrapper .b-tophead-right .b-theme__switcher,
+        html body.r4-sticky-header.r4-theme-switcher-rezko .b-theme__switcher {
+            display: none !important;
+            visibility: hidden !important;
+        }
+
+        /* Circle header action icons (Досмотреть, Закладки, Вход, Регистрация, Поддержка, Правонарушения, Тема) */
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target,
+        html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-circle-target,
+        html body.r4-sticky-header .b-tophead .r4-tophead-circle-target {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: auto !important;
+            max-width: none !important;
+            min-width: 0 !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            font-family: var(--r4-site-font, Arial, Helvetica, sans-serif) !important;
+            font-size: 13px !important;
+            font-weight: 500 !important;
+            font-style: normal !important;
+            letter-spacing: normal !important;
+            line-height: 1 !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+            top: 0 !important;
+            bottom: auto !important;
+            transform: none !important;
+            text-indent: 0 !important;
+            text-transform: none !important;
+            background-image: none !important;
+            vertical-align: middle !important;
+            white-space: nowrap !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-action-label,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-action-label,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-profile-label,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-profile-label,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile > a,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile > a > span:not(.b-tophead__ava),
+        html body.r4-sticky-header #top-head .b-tophead-right .show-login,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__login,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__register,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-history,
+        html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-favorites,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-support,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-abuse,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-search {
+            font-family: var(--r4-site-font, Arial, Helvetica, sans-serif) !important;
+            font-size: 13px !important;
+            font-weight: 500 !important;
+            font-style: normal !important;
+            letter-spacing: normal !important;
+            line-height: 1 !important;
+            text-transform: none !important;
+            vertical-align: middle !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-search,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-search,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-search:hover,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-search:focus,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-search:focus-visible,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-search:active {
+            border: 0 !important;
+            background: transparent !important;
+            background-color: transparent !important;
+            background-image: none !important;
+            box-shadow: none !important;
+            outline: none !important;
+            cursor: pointer !important;
+            appearance: none !important;
+            -webkit-appearance: none !important;
+        }
+
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target::before,
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target::after,
+        html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-circle-target::before,
+        html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-circle-target::after,
+        html body.r4-sticky-header .b-tophead .r4-tophead-circle-target::before,
+        html body.r4-sticky-header .b-tophead .r4-tophead-circle-target::after,
+        html body.r4-sticky-header #top-head .r4-tophead-native-before-hidden::before,
+        html body.r4-sticky-header #top-head .r4-tophead-native-before-hidden::after,
+        html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-native-before-hidden::before,
+        html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-native-before-hidden::after {
+            content: none !important;
+            display: none !important;
+            background: none !important;
+            background-image: none !important;
+            width: 0 !important;
+            height: 0 !important;
+        }
+
+        html body.r4-sticky-header #top-head .r4-tophead-native-before-hidden,
+        html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-native-before-hidden {
+            padding-left: 0 !important;
+            background-image: none !important;
+        }
+
+        html body.r4-sticky-header #top-head .r4-tophead-native-icon-hidden,
+        html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-native-icon-hidden,
+        html body.r4-sticky-header .b-tophead .r4-tophead-native-icon-hidden,
+        html body.r4-sticky-header .b-tophead-right .r4-tophead-native-icon-hidden {
+            display: none !important;
+            width: 0 !important;
+            height: 0 !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            overflow: hidden !important;
+        }
+
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body.r4-sticky-header .b-tophead .r4-tophead-circle-target .r4-tophead-circle-icon {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            flex: 0 0 auto !important;
+            width: 24px !important;
+            height: 24px !important;
+            min-width: 24px !important;
+            min-height: 24px !important;
+            line-height: 0 !important;
+            border-radius: 50% !important;
+            margin: 0 6px 0 0 !important;
+            padding: 0 !important;
+            vertical-align: middle !important;
+            position: relative !important;
+            top: 0 !important;
+            float: none !important;
+            background: transparent !important;
+            background-image: none !important;
+            border: 0 !important;
+            box-shadow: none !important;
+            color: #3c9ab5 !important;
+            box-sizing: border-box !important;
+            transition: color .15s ease !important;
+        }
+
+        /* Respect "Кнопки шапки" inside sticky header CSS (even after ensureStickyStyleLast) */
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .r4-tophead-circle-target .r4-tophead-action-label,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .r4-tophead-circle-target .r4-tophead-action-label,
+        html body.r4-sticky-header.r4-header-buttons-icons .b-tophead_wrapper .r4-tophead-circle-target .r4-tophead-action-label,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) .b-tophead_wrapper .r4-tophead-circle-target .r4-tophead-action-label,
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .r4-hdrezko-logo-label,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .r4-hdrezko-logo-label,
+        html body.r4-sticky-header.r4-header-buttons-icons .b-tophead_wrapper .r4-hdrezko-logo-label,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) .b-tophead_wrapper .r4-hdrezko-logo-label,
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .r4-tophead-btn-wrap > .r4-tophead-action-label,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .r4-tophead-btn-wrap > .r4-tophead-action-label,
+        html body.r4-sticky-header.r4-header-buttons-icons .b-tophead_wrapper .r4-tophead-btn-wrap > .r4-tophead-action-label,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) .b-tophead_wrapper .r4-tophead-btn-wrap > .r4-tophead-action-label,
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .r4-tophead-profile-target .r4-tophead-profile-label,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .r4-tophead-profile-target .r4-tophead-profile-label,
+        html body.r4-sticky-header.r4-header-buttons-icons .b-tophead_wrapper .r4-tophead-profile-target .r4-tophead-profile-label,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) .b-tophead_wrapper .r4-tophead-profile-target .r4-tophead-profile-label {
+            display: none !important;
+        }
+
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body.r4-sticky-header.r4-header-buttons-icons .b-tophead_wrapper .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) .b-tophead_wrapper .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .r4-hdrezko-logo .r4-logo-stage,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .r4-hdrezko-logo .r4-logo-stage {
+            margin: 0 !important;
+        }
+
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .r4-tophead-circle-target,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both):not(.r4-header-buttons-tumblers) #top-head .r4-tophead-circle-target,
+        html body.r4-sticky-header.r4-header-buttons-tumblers #top-head .r4-tophead-circle-target:not(.r4-tophead-has-tumbler),
+        html body.r4-sticky-header.r4-header-buttons-icons .b-tophead_wrapper .r4-tophead-circle-target,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both):not(.r4-header-buttons-tumblers) .b-tophead_wrapper .r4-tophead-circle-target,
+        html body.r4-sticky-header.r4-header-buttons-tumblers .b-tophead_wrapper .r4-tophead-circle-target:not(.r4-tophead-has-tumbler),
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .b-tophead-right .r4-settings.pull-right,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .r4-settings.pull-right,
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .b-tophead-right .r4-hdrezko-logo,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .r4-hdrezko-logo {
+            width: 24px !important;
+            min-width: 24px !important;
+            height: 24px !important;
+        }
+        @media screen and (min-width: 591px) {
+            html body.r4-sticky-header.r4-header-buttons-tumblers:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-has-tumbler,
+            html body.r4-sticky-header.r4-header-buttons-tumblers:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target.r4-tophead-has-tumbler {
+                width: auto !important;
+                min-width: max-content !important;
+                max-width: none !important;
+            }
+        }
+
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .b-tophead__profile,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead__profile,
+        html body.r4-sticky-header.r4-header-buttons-icons .b-tophead_wrapper .b-tophead__profile,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) .b-tophead_wrapper .b-tophead__profile {
+            gap: 0 !important;
+            width: 24px !important;
+            min-width: 24px !important;
+            justify-content: center !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+        }
+
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .b-tophead-right,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right,
+        html body.r4-sticky-header.r4-header-buttons-icons .b-tophead_wrapper .b-tophead-right,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) .b-tophead_wrapper .b-tophead-right {
+            gap: 10px !important;
+        }
+
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]),
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]),
+        html body.r4-sticky-header.r4-header-buttons-icons .b-tophead_wrapper .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]),
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) .b-tophead_wrapper .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]),
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .b-tophead-right .b-tophead-history,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .b-tophead-history,
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .b-tophead-right .b-tophead-favorites,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .b-tophead-favorites,
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .b-tophead-right .show-login,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .show-login,
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .b-tophead-right .b-tophead__login,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .b-tophead__login,
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .b-tophead-right .b-tophead__register,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .b-tophead__register,
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .b-tophead-right .r4-tophead-search,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead-right .r4-tophead-search {
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+        }
+
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .b-tophead__profile::before,
+        html body.r4-sticky-header.r4-header-buttons-icons #top-head .b-tophead__profile::after,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead__profile::before,
+        html body.r4-sticky-header:not(.r4-header-buttons-labels):not(.r4-header-buttons-both) #top-head .b-tophead__profile::after {
+            content: none !important;
+            display: none !important;
+            width: 0 !important;
+            height: 0 !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        html body.r4-sticky-header.r4-header-buttons-labels #top-head .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body.r4-sticky-header.r4-header-buttons-labels .b-tophead_wrapper .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body.r4-sticky-header.r4-header-buttons-labels .b-tophead .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage,
+        html body.r4-sticky-header.r4-header-buttons-labels .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo .r4-logo-stage,
+        html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__ava,
+        html body.r4-sticky-header.r4-header-buttons-labels .b-tophead_wrapper .b-tophead-right .b-tophead__ava {
+            display: none !important;
+            width: 0 !important;
+            height: 0 !important;
+            margin: 0 !important;
+            overflow: hidden !important;
+        }
+
+        html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-sticky-header.r4-header-buttons-labels .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-sticky-header.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo-label {
+            display: inline-flex !important;
+            align-items: center !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            font-family: var(--r4-site-font, Arial, Helvetica, sans-serif) !important;
+            font-size: 13px !important;
+            font-weight: 500 !important;
+            line-height: 1 !important;
+            white-space: nowrap !important;
+        }
+
+        html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage,
+        html body.r4-sticky-header.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo .r4-logo-stage {
+            display: inline-flex !important;
+            margin: 0 6px 0 0 !important;
+        }
+
+        html body.r4-sticky-header.r4-content-size-default.r4-header-buttons-both #top-head .b-tophead-right,
+        html body.r4-sticky-header:not([class*="r4-content-size-"]).r4-header-buttons-both #top-head .b-tophead-right {
+            gap: 6px !important;
+        }
+        html body.r4-sticky-header.r4-content-size-default.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-circle-icon,
+        html body.r4-sticky-header:not([class*="r4-content-size-"]).r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-circle-icon,
+        html body.r4-sticky-header.r4-content-size-default.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage,
+        html body.r4-sticky-header:not([class*="r4-content-size-"]).r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage {
+            margin: 0 4px 0 0 !important;
+        }
+        html body.r4-sticky-header.r4-content-size-default.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-action-label,
+        html body.r4-sticky-header:not([class*="r4-content-size-"]).r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-action-label,
+        html body.r4-sticky-header.r4-content-size-default.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-sticky-header:not([class*="r4-content-size-"]).r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-sticky-header.r4-content-size-default.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-profile-label,
+        html body.r4-sticky-header:not([class*="r4-content-size-"]).r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-profile-label {
+            font-size: 11.5px !important;
+        }
+
+        html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead__profile,
+        html body.r4-sticky-header.r4-header-buttons-labels .b-tophead_wrapper .b-tophead__profile {
+            gap: 0 !important;
+        }
+
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target:hover .r4-tophead-circle-icon,
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target:active .r4-tophead-circle-icon,
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target:focus-visible .r4-tophead-circle-icon,
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target.active .r4-tophead-circle-icon,
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target.r4-tophead-active .r4-tophead-circle-icon,
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target.r4-tophead-inline-active .r4-tophead-circle-icon,
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target.hovered .r4-tophead-circle-icon,
+        html body.r4-sticky-header #top-head .r4-tophead-circle-target.hover .r4-tophead-circle-icon,
+        html body.r4-sticky-header #top-head .r4-tophead-active .r4-tophead-circle-icon,
+        html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-circle-target:hover .r4-tophead-circle-icon,
+        html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-circle-target.active .r4-tophead-circle-icon,
+        html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-circle-target.r4-tophead-active .r4-tophead-circle-icon,
+        html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-circle-target.r4-tophead-inline-active .r4-tophead-circle-icon,
+        html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-active .r4-tophead-circle-icon,
+        html body.r4-sticky-header .b-tophead .r4-tophead-circle-target:hover .r4-tophead-circle-icon,
+        html body.r4-sticky-header .b-tophead .r4-tophead-circle-target.active .r4-tophead-circle-icon,
+        html body.r4-sticky-header .b-tophead .r4-tophead-circle-target.r4-tophead-active .r4-tophead-circle-icon,
+        html body.r4-sticky-header .b-tophead .r4-tophead-circle-target.r4-tophead-inline-active .r4-tophead-circle-icon,
+        html body.r4-sticky-header .b-tophead .r4-tophead-active .r4-tophead-circle-icon {
+            background: transparent !important;
+            border: 0 !important;
+            color: #ddd !important;
+        }
+
+        html body.r4-sticky-header #top-head .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+        html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+        html body.r4-sticky-header .b-tophead .r4-tophead-circle-icon svg.r4-tophead-circle-svg {
+            display: block !important;
+            width: 100% !important;
+            height: 100% !important;
+            flex: 0 0 auto !important;
+            overflow: visible !important;
+            pointer-events: none !important;
+        }
+
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right,
+        html body.r4-sticky-header.r4-content-size-mobile .b-tophead_wrapper .b-tophead-right,
+        html body.r4-sticky-header.r4-content-size-mobile .b-tophead .b-tophead-right {
+            gap: 8px !important;
+        }
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme),
+        html body.r4-sticky-header.r4-content-size-mobile .b-tophead_wrapper .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme),
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .r4-tophead-circle-target,
+        html body.r4-sticky-header.r4-content-size-mobile .b-tophead_wrapper .r4-tophead-circle-target,
+        html body.r4-sticky-header.r4-content-size-mobile .b-tophead .r4-tophead-circle-target,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right .r4-settings.pull-right,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right .r4-hdrezko-logo,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right .r4-logo-stage {
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            line-height: 1 !important;
+        }
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+        html body.r4-sticky-header.r4-content-size-mobile .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right .r4-tophead-btn-wrap > .r4-tophead-action-label,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-btn-wrap > .r4-tophead-action-label,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-btn-wrap > .r4-tophead-action-label,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right .r4-tophead-profile-target .r4-tophead-profile-label,
+        html body.r4-content-size-mobile.r4-header-buttons-labels.r4-sticky-header #top-head .b-tophead-right .r4-tophead-profile-target .r4-tophead-profile-label,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-profile-target .r4-tophead-profile-label,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right .b-tophead__profile .r4-tophead-profile-label,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__profile .r4-tophead-profile-label,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__profile .r4-tophead-profile-label,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right .b-tophead__profile .r4-tophead-action-label,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__profile .r4-tophead-action-label,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__profile .r4-tophead-action-label,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right .b-tophead__profile .b-tophead__username,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__profile .b-tophead__username,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__profile .b-tophead__username,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-sticky-header.r4-content-size-mobile .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo-label,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead__login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead__login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon) {
+            display: none !important;
+        }
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right .r4-settings.pull-right,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-settings.pull-right,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-settings.pull-right,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right .r4-hdrezko-logo,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-hdrezko-logo,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right .r4-logo-stage,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-logo-stage,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-logo-stage,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .r4-tophead-circle-target,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .r4-tophead-circle-target,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .r4-tophead-circle-target,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead__profile,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead__profile,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead__profile,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead__profile .r4-tophead-profile-target,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead__profile .r4-tophead-profile-target,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead__profile .r4-tophead-profile-target,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead__profile > a,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead__profile > a,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead__profile > a {
+            display: inline-flex !important;
+            width: 24px !important;
+            min-width: 24px !important;
+            max-width: 24px !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            gap: 0 !important;
+            justify-content: center !important;
+            margin: 0 !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+        }
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body.r4-sticky-header.r4-content-size-mobile .b-tophead_wrapper .r4-tophead-circle-target .r4-tophead-circle-icon,
+        html body.r4-sticky-header.r4-content-size-mobile .b-tophead .r4-tophead-circle-target .r4-tophead-circle-icon {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: 24px !important;
+            height: 24px !important;
+            min-width: 24px !important;
+            min-height: 24px !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            overflow: visible !important;
+        }
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage svg.r4-hdrezko-logo-svg,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage svg.r4-hdrezko-logo-svg,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage svg.r4-hdrezko-logo-svg {
+            display: block !important;
+            width: 100% !important;
+            height: 100% !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            overflow: visible !important;
+        }
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead__ava,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead__ava,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead__ava,
+        html body.r4-sticky-header.r4-content-size-mobile .b-tophead_wrapper .b-tophead__ava,
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead__ava.r4-tophead-ava-sized,
+        html body.r4-sticky-header.r4-content-size-mobile .b-tophead_wrapper .b-tophead__ava.r4-tophead-ava-sized {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: 20px !important;
+            height: 20px !important;
+            min-width: 20px !important;
+            min-height: 20px !important;
+            max-width: 20px !important;
+            max-height: 20px !important;
+            flex: 0 0 20px !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead__ava svg.r4-tophead-ava-svg,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead__ava svg.r4-tophead-ava-svg,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead__ava svg.r4-tophead-ava-svg,
+        html body.r4-sticky-header.r4-content-size-mobile .b-tophead_wrapper .b-tophead__ava svg.r4-tophead-ava-svg {
+            display: block !important;
+            width: 11px !important;
+            height: 11px !important;
+        }
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead__ava img,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead__ava img,
+        html body.r4-sticky-header.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead__ava img {
+            display: block !important;
+            width: 100% !important;
+            height: 100% !important;
+        }
+
+        @media screen and (max-width: 590px) {
+            html body.r4-sticky-header #top-head .b-tophead-right,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead-right,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead-right,
+            html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right,
+            html body.r4-sticky-header .b-tophead .b-tophead-right {
+                gap: 8px !important;
+            }
+            html body.r4-sticky-header #top-head .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme),
+            html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme),
+            html body.r4-sticky-header #top-head .r4-tophead-circle-target,
+            html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-circle-target,
+            html body.r4-sticky-header .b-tophead .r4-tophead-circle-target,
+            html body.r4-sticky-header #top-head .b-tophead-right .r4-settings.pull-right,
+            html body.r4-sticky-header #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+            html body.r4-sticky-header #top-head .b-tophead-right .r4-hdrezko-logo,
+            html body.r4-sticky-header #top-head .b-tophead-right .r4-logo-stage {
+                height: 24px !important;
+                min-height: 24px !important;
+                max-height: 24px !important;
+                line-height: 1 !important;
+            }
+            html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+            html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-circle-target .r4-tophead-action-label,
+            html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-btn-wrap > .r4-tophead-action-label,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-btn-wrap > .r4-tophead-action-label,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-btn-wrap > .r4-tophead-action-label,
+            html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-profile-target .r4-tophead-profile-label,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-profile-target .r4-tophead-profile-label,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-profile-target .r4-tophead-profile-label,
+            html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile .r4-tophead-profile-label,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__profile .r4-tophead-profile-label,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__profile .r4-tophead-profile-label,
+            html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile .r4-tophead-action-label,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__profile .r4-tophead-action-label,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__profile .r4-tophead-action-label,
+            html body.r4-sticky-header #top-head .b-tophead-right .b-tophead__profile .b-tophead__username,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead-right .b-tophead__profile .b-tophead__username,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead-right .b-tophead__profile .b-tophead__username,
+            html body.r4-sticky-header #top-head .b-tophead-right .r4-hdrezko-logo-label,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead-right .r4-hdrezko-logo-label,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo-label,
+            html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-hdrezko-logo-label,
+            html body.r4-sticky-header #top-head .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead-right .show-login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead__login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon),
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead__login span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon) {
+                display: none !important;
+            }
+            html body.r4-sticky-header #top-head .b-tophead-right .r4-settings.pull-right,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead-right .r4-settings.pull-right,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead-right .r4-settings.pull-right,
+            html body.r4-sticky-header #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead-right .r4-tumbler.r4-tumbler-settings,
+            html body.r4-sticky-header #top-head .b-tophead-right .r4-hdrezko-logo,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead-right .r4-hdrezko-logo,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo,
+            html body.r4-sticky-header #top-head .b-tophead-right .r4-logo-stage,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead-right .r4-logo-stage,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead-right .r4-logo-stage,
+            html body.r4-sticky-header #top-head .r4-tophead-circle-target,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .r4-tophead-circle-target,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .r4-tophead-circle-target,
+            html body.r4-sticky-header #top-head .b-tophead__profile,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead__profile,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead__profile,
+            html body.r4-sticky-header #top-head .b-tophead__profile .r4-tophead-profile-target,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead__profile .r4-tophead-profile-target,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead__profile .r4-tophead-profile-target,
+            html body.r4-sticky-header #top-head .b-tophead__profile > a,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead__profile > a,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead__profile > a {
+                display: inline-flex !important;
+                width: 24px !important;
+                min-width: 24px !important;
+                max-width: 24px !important;
+                height: 24px !important;
+                min-height: 24px !important;
+                max-height: 24px !important;
+                gap: 0 !important;
+                justify-content: center !important;
+                margin: 0 !important;
+                padding-left: 0 !important;
+                padding-right: 0 !important;
+            }
+            html body.r4-sticky-header #top-head .r4-tophead-circle-target .r4-tophead-circle-icon,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .r4-tophead-circle-target .r4-tophead-circle-icon,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .r4-tophead-circle-target .r4-tophead-circle-icon,
+            html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-circle-target .r4-tophead-circle-icon,
+            html body.r4-sticky-header .b-tophead .r4-tophead-circle-target .r4-tophead-circle-icon {
+                display: inline-flex !important;
+                align-items: center !important;
+                justify-content: center !important;
+                width: 24px !important;
+                height: 24px !important;
+                min-width: 24px !important;
+                min-height: 24px !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                overflow: visible !important;
+            }
+            html body.r4-sticky-header #top-head .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .r4-tophead-circle-icon svg.r4-tophead-circle-svg,
+            html body.r4-sticky-header #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage svg.r4-hdrezko-logo-svg,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage svg.r4-hdrezko-logo-svg,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead-right .r4-hdrezko-logo .r4-logo-stage svg.r4-hdrezko-logo-svg {
+                display: block !important;
+                width: 100% !important;
+                height: 100% !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                overflow: visible !important;
+            }
+            html body.r4-sticky-header #top-head .b-tophead__ava,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead__ava,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead__ava,
+            html body.r4-sticky-header .b-tophead_wrapper .b-tophead__ava,
+            html body.r4-sticky-header #top-head .b-tophead__ava.r4-tophead-ava-sized,
+            html body.r4-sticky-header .b-tophead_wrapper .b-tophead__ava.r4-tophead-ava-sized {
+                display: inline-flex !important;
+                align-items: center !important;
+                justify-content: center !important;
+                width: 20px !important;
+                height: 20px !important;
+                min-width: 20px !important;
+                min-height: 20px !important;
+                max-width: 20px !important;
+                max-height: 20px !important;
+                flex: 0 0 20px !important;
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+            html body.r4-sticky-header #top-head .b-tophead__ava svg.r4-tophead-ava-svg,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead__ava svg.r4-tophead-ava-svg,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead__ava svg.r4-tophead-ava-svg,
+            html body.r4-sticky-header .b-tophead_wrapper .b-tophead__ava svg.r4-tophead-ava-svg {
+                display: block !important;
+                width: 11px !important;
+                height: 11px !important;
+            }
+            html body.r4-sticky-header #top-head .b-tophead__ava img,
+            html body.r4-sticky-header.r4-header-buttons-labels #top-head .b-tophead__ava img,
+            html body.r4-sticky-header.r4-header-buttons-both #top-head .b-tophead__ava img {
+                display: block !important;
+                width: 100% !important;
+                height: 100% !important;
+            }
+        }
+
+        /* Keep closed profile dropdown trigger clean without borders, shadows, or glows */
+        html body.r4-sticky-header #top-head .b-tophead-dropdown:not(.hovered):not(:hover):not(.hover):not(.active):not(.open):not(:focus-within),
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown:not(.hovered):not(:hover):not(.hover):not(.active):not(.open):not(:focus-within),
+        html body.r4-sticky-header .b-tophead .b-tophead-dropdown:not(.hovered):not(:hover):not(.hover):not(.active):not(.open):not(:focus-within),
+        html body.r4-sticky-header #top-head .b-tophead__profile:not(.hovered):not(:hover):not(.hover):not(.active):not(.open):not(:focus-within),
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile:not(.hovered):not(:hover):not(.hover):not(.active):not(.open):not(:focus-within),
+        html body.r4-sticky-header .b-tophead .b-tophead__profile:not(.hovered):not(:hover):not(.hover):not(.active):not(.open):not(:focus-within) {
+            background: transparent !important;
+            background-color: transparent !important;
+            background-image: none !important;
+            border: 0 !important;
+            border-color: transparent !important;
+            outline: 0 !important;
+            box-shadow: none !important;
+            text-shadow: none !important;
+            filter: none !important;
+            -webkit-filter: none !important;
+            margin-bottom: 0 !important;
+            padding-bottom: 0 !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead-dropdown:not(.hovered):not(:hover):not(.hover):not(.active):not(.open):not(:focus-within) > ul,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown:not(.hovered):not(:hover):not(.hover):not(.active):not(.open):not(:focus-within) .b-tophead-dropdown-list,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown:not(.hovered):not(:hover):not(.hover):not(.active):not(.open):not(:focus-within) > [class*="dropdown"],
+        html body.r4-sticky-header #top-head .b-tophead-dropdown:not(.hovered):not(:hover):not(.hover):not(.active):not(.open):not(:focus-within) > [class*="menu"],
+        html body.r4-sticky-header #top-head .b-tophead__profile:not(.hovered):not(:hover):not(.hover):not(.active):not(.open):not(:focus-within) > ul,
+        html body.r4-sticky-header #top-head .b-tophead__profile:not(.hovered):not(:hover):not(.hover):not(.active):not(.open):not(:focus-within) .b-tophead__profile-dropdown,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown:not(.hovered):not(:hover):not(.hover):not(.active):not(.open):not(:focus-within) > ul,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown:not(.hovered):not(:hover):not(.hover):not(.active):not(.open):not(:focus-within) .b-tophead-dropdown-list,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile:not(.hovered):not(:hover):not(.hover):not(.active):not(.open):not(:focus-within) .b-tophead__profile-dropdown {
+            border: 0 !important;
+            border-color: transparent !important;
+            border-width: 0 !important;
+            outline: 0 !important;
+            box-shadow: none !important;
+            text-shadow: none !important;
+            filter: none !important;
+            -webkit-filter: none !important;
+        }
+
+        /* Match header background (#060f13) and remove ALL borders, shadows, and glows on "Профиль" dropdown */
+        html body.r4-sticky-header #top-head .b-tophead-dropdown.hovered,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown:hover,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown.hover,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown.active,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown.open,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown:focus-within,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown.hovered,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown:hover,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown.hover,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown.active,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown.open,
+        html body.r4-sticky-header .b-tophead .b-tophead-dropdown.hovered,
+        html body.r4-sticky-header .b-tophead .b-tophead-dropdown:hover,
+        html body.r4-sticky-header .b-tophead-right .b-tophead-dropdown.hovered,
+        html body.r4-sticky-header .b-tophead-right .b-tophead-dropdown:hover,
+        html body.r4-sticky-header.b-theme__template__night #top-head .b-tophead-dropdown.hovered,
+        html body.r4-sticky-header.b-theme__template__night #top-head .b-tophead-dropdown:hover,
+        html body.r4-sticky-header.b-theme__template__night .b-tophead_wrapper .b-tophead-dropdown.hovered,
+        html body.r4-sticky-header.b-theme__template__night .b-tophead_wrapper .b-tophead-dropdown:hover,
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-dropdown.hovered,
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead-dropdown:hover,
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead-dropdown.hovered,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown.hovered > a,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown:hover > a,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown.hovered > a,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown:hover > a,
+        html body.r4-sticky-header #top-head .b-tophead__profile.hovered,
+        html body.r4-sticky-header #top-head .b-tophead__profile:hover,
+        html body.r4-sticky-header #top-head .b-tophead__profile:focus-within,
+        html body.r4-sticky-header #top-head .b-tophead__profile.active,
+        html body.r4-sticky-header #top-head .b-tophead__profile.hover,
+        html body.r4-sticky-header #top-head .b-tophead__profile.open,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown.hovered .b-tophead__profile,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown:hover .b-tophead__profile,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile.hovered,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile:hover,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile:focus-within,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile.active,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile.hover,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile.open,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown.hovered .b-tophead__profile,
+        html body.r4-sticky-header .b-tophead .b-tophead__profile.hovered,
+        html body.r4-sticky-header .b-tophead .b-tophead__profile:hover,
+        html body.r4-sticky-header .b-tophead .b-tophead__profile.active,
+        html body.r4-sticky-header .b-tophead .b-tophead__profile.hover,
+        html body.r4-sticky-header .b-tophead .b-tophead__profile.open,
+        html body.r4-sticky-header.b-theme__template__night #top-head .b-tophead__profile:hover,
+        html body.r4-sticky-header.b-theme__template__night .b-tophead_wrapper .b-tophead__profile:hover,
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead__profile:hover,
+        html body.r4-sticky-header.b-premium_user__body .b-tophead__profile:hover,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown.hovered > ul,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown:hover > ul,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown.hovered .b-tophead-dropdown-list,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown:hover .b-tophead-dropdown-list,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown.hovered > [class*="dropdown"],
+        html body.r4-sticky-header #top-head .b-tophead-dropdown:hover > [class*="dropdown"],
+        html body.r4-sticky-header #top-head .b-tophead-dropdown.hovered > [class*="menu"],
+        html body.r4-sticky-header #top-head .b-tophead-dropdown:hover > [class*="menu"],
+        html body.r4-sticky-header #top-head .b-tophead-dropdown.hovered > [class*="list"],
+        html body.r4-sticky-header #top-head .b-tophead-dropdown:hover > [class*="list"],
+        html body.r4-sticky-header #top-head .b-tophead-dropdown.hovered > [class*="popup"],
+        html body.r4-sticky-header #top-head .b-tophead-dropdown:hover > [class*="popup"],
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown.hovered > ul,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown:hover > ul,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown.hovered .b-tophead-dropdown-list,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown:hover .b-tophead-dropdown-list,
+        html body.r4-sticky-header #top-head .b-tophead__profile.hovered > ul,
+        html body.r4-sticky-header #top-head .b-tophead__profile:hover > ul,
+        html body.r4-sticky-header #top-head .b-tophead__profile.open > ul,
+        html body.r4-sticky-header #top-head .b-tophead__profile.active > ul,
+        html body.r4-sticky-header #top-head .b-tophead__profile.hovered .b-tophead__profile-dropdown,
+        html body.r4-sticky-header #top-head .b-tophead__profile:hover .b-tophead__profile-dropdown,
+        html body.r4-sticky-header #top-head .b-tophead__profile.open .b-tophead__profile-dropdown,
+        html body.r4-sticky-header #top-head .b-tophead__profile.active .b-tophead__profile-dropdown,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile.hovered .b-tophead__profile-dropdown,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile:hover .b-tophead__profile-dropdown,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile.open .b-tophead__profile-dropdown,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown [class*="dropdown"] > .title,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown [class*="dropdown"] > .header,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown [class*="dropdown"] > [class*="title"],
+        html body.r4-sticky-header #top-head .b-tophead-dropdown [class*="dropdown"] > [class*="header"],
+        html body.r4-sticky-header #top-head .b-tophead-dropdown ul > li,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown ul > li.title,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown ul > li[class*="title"],
+        html body.r4-sticky-header #top-head .b-tophead-dropdown ul > li[class*="header"],
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown ul > li,
+        html body.r4-sticky-header #top-head .b-tophead__profile [class*="dropdown"] > .title,
+        html body.r4-sticky-header #top-head .b-tophead__profile [class*="dropdown"] > .header,
+        html body.r4-sticky-header #top-head .b-tophead__profile [class*="dropdown"] > [class*="title"],
+        html body.r4-sticky-header #top-head .b-tophead__profile [class*="dropdown"] > [class*="header"],
+        html body.r4-sticky-header #top-head .b-tophead__profile [class*="menu"] > .title,
+        html body.r4-sticky-header #top-head .b-tophead__profile [class*="menu"] > [class*="title"],
+        html body.r4-sticky-header #top-head .b-tophead__profile [class*="menu"] > [class*="header"],
+        html body.r4-sticky-header #top-head .b-tophead__profile ul > li,
+        html body.r4-sticky-header #top-head .b-tophead__profile ul > li.title,
+        html body.r4-sticky-header #top-head .b-tophead__profile ul > li[class*="title"],
+        html body.r4-sticky-header #top-head .b-tophead__profile ul > li[class*="header"] {
+            background: #060f13 !important;
+            background-color: #060f13 !important;
+            background-image: none !important;
+            border: 0 !important;
+            border-width: 0 !important;
+            border-color: transparent !important;
+            outline: 0 !important;
+            box-shadow: none !important;
+            text-shadow: none !important;
+            filter: none !important;
+            -webkit-filter: none !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead-dropdown > ul,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown .b-tophead-dropdown-list,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown > [class*="dropdown"],
+        html body.r4-sticky-header #top-head .b-tophead-dropdown .b-tophead__profile-dropdown,
+        html body.r4-sticky-header #top-head .b-tophead__profile > ul,
+        html body.r4-sticky-header #top-head .b-tophead__profile .b-tophead__profile-dropdown,
+        html body.r4-sticky-header #top-head .b-tophead__profile [class*="dropdown"],
+        html body.r4-sticky-header #top-head .b-tophead__profile [class*="menu"],
+        html body.r4-sticky-header #top-head .b-tophead__profile [class*="list"],
+        html body.r4-sticky-header #top-head .b-tophead__profile [class*="popup"],
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown > ul,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown .b-tophead-dropdown-list,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown .b-tophead__profile-dropdown,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile > ul,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile .b-tophead__profile-dropdown,
+        html body.r4-sticky-header.b-theme__template__night #top-head .b-tophead__profile > ul,
+        html body.r4-sticky-header.b-theme__template__night #top-head .b-tophead__profile .b-tophead__profile-dropdown,
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead__profile > ul,
+        html body.r4-sticky-header.b-premium_user__body #top-head .b-tophead__profile .b-tophead__profile-dropdown,
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead__profile > ul,
+        html body.r4-sticky-header.b-hd_prem #top-head .b-tophead__profile .b-tophead__profile-dropdown {
+            border: 0 !important;
+            border-width: 0 !important;
+            border-color: transparent !important;
+            outline: 0 !important;
+            box-shadow: none !important;
+            text-shadow: none !important;
+            filter: none !important;
+            -webkit-filter: none !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead-dropdown ul > li,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown ul > li > a,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown ul > li > span,
+        html body.r4-sticky-header #top-head .b-tophead__profile ul > li,
+        html body.r4-sticky-header #top-head .b-tophead__profile ul > li > a,
+        html body.r4-sticky-header #top-head .b-tophead__profile ul > li > span,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown ul > li,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown ul > li > a,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile ul > li,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile ul > li > a {
+            border: 0 !important;
+            border-color: transparent !important;
+            outline: 0 !important;
+            box-shadow: none !important;
+            text-shadow: none !important;
+            filter: none !important;
+            -webkit-filter: none !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead-dropdown ul > li > a:not(:hover),
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown ul > li > a:not(:hover),
+        html body.r4-sticky-header #top-head .b-tophead__profile ul > li > a:not(:hover),
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile ul > li > a:not(:hover),
+        html body.r4-sticky-header #top-head .b-tophead-dropdown.hovered > span:not(.b-tophead__ava),
+        html body.r4-sticky-header #top-head .b-tophead-dropdown:hover > span:not(.b-tophead__ava),
+        html body.r4-sticky-header #top-head .b-tophead-dropdown.hovered > div:not([class*="dropdown"]):not([class*="menu"]):not([class*="list"]):not([class*="popup"]):not(.b-tophead__ava),
+        html body.r4-sticky-header #top-head .b-tophead-dropdown:hover > div:not([class*="dropdown"]):not([class*="menu"]):not([class*="list"]):not([class*="popup"]):not(.b-tophead__ava),
+        html body.r4-sticky-header #top-head .b-tophead__profile:hover > span:not(.b-tophead__ava),
+        html body.r4-sticky-header #top-head .b-tophead__profile:hover > div:not([class*="dropdown"]):not([class*="menu"]):not([class*="list"]):not([class*="popup"]):not(.b-tophead__ava),
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile:hover > span:not(.b-tophead__ava),
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile:hover > div:not([class*="dropdown"]):not([class*="menu"]):not([class*="list"]):not([class*="popup"]):not(.b-tophead__ava) {
+            background: transparent !important;
+            background-color: transparent !important;
+            background-image: none !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead-dropdown ul > li > a:hover,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown ul > li > a:hover,
+        html body.r4-sticky-header #top-head .b-tophead__profile ul > li > a:hover,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile ul > li > a:hover {
+            background: #102630 !important;
+            background-color: #102630 !important;
+            color: #ffffff !important;
+        }
+
+        html body.r4-sticky-header #top-head .b-tophead-dropdown::before,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown::after,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown.hovered::before,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown:hover::before,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown.hovered::before,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-dropdown:hover::before,
+        html body.r4-sticky-header #top-head .b-tophead__profile:not(.b-tophead__ava)::before,
+        html body.r4-sticky-header #top-head .b-tophead__profile:not(.b-tophead__ava)::after,
+        html body.r4-sticky-header #top-head .b-tophead__profile.hovered::before,
+        html body.r4-sticky-header #top-head .b-tophead__profile:hover::before,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile:hover::before,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown ul::before,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown ul::after,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown ul li::before,
+        html body.r4-sticky-header #top-head .b-tophead-dropdown ul li::after,
+        html body.r4-sticky-header #top-head .b-tophead__profile ul::before,
+        html body.r4-sticky-header #top-head .b-tophead__profile ul::after,
+        html body.r4-sticky-header #top-head .b-tophead__profile ul li::before,
+        html body.r4-sticky-header #top-head .b-tophead__profile ul li::after,
+        html body.r4-sticky-header #top-head .b-tophead__profile-dropdown::before,
+        html body.r4-sticky-header #top-head .b-tophead__profile-dropdown::after,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile ul::before,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile ul::after,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile-dropdown::before,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead__profile-dropdown::after {
+            background: transparent !important;
+            background-color: transparent !important;
+            background-image: none !important;
+            border: 0 !important;
+            border-color: transparent !important;
+            outline: 0 !important;
+            box-shadow: none !important;
+            text-shadow: none !important;
+            filter: none !important;
+            -webkit-filter: none !important;
+        }
+
+        /* The settings panel lives in the header: lift the header while the panel is open */
+
+        /* !css */
+        

@@ -1,0 +1,30 @@
+
+        /* css */
+        html body.r4-hide-recommended-collections #main > div.b-collections__newest {
+            display: none !important;
+        }
+        html body.r4-hide-recommended-collections .b-newest_slider_wrapper {
+            margin-bottom: 0 !important;
+            padding-bottom: 8px !important;
+        }
+        html body.r4-hide-recommended-collections .b-newest_slider_wrapper .b-newest_slider {
+            margin-bottom: 0 !important;
+            padding-bottom: 0 !important;
+        }
+        html body.r4-hide-recommended-collections .b-newest_slider_wrapper ~ #main,
+        html body.r4-hide-recommended-collections #main:has(> div.b-collections__newest) {
+            margin-top: 0 !important;
+            padding-top: 8px !important;
+        }
+        html body.r4-hide-recommended-collections .b-newest_slider_wrapper ~ #main > div.b-collections__newest + *,
+        html body.r4-hide-recommended-collections #main > div.b-collections__newest + *,
+        html body.r4-hide-recommended-collections .b-newest_slider_wrapper ~ #main > .b-content__columns:first-of-type,
+        html body.r4-hide-recommended-collections .b-newest_slider_wrapper ~ #main > .b-content__htitle:first-of-type,
+        html body.r4-hide-recommended-collections #main:has(> div.b-collections__newest) > .b-content__columns,
+        html body.r4-hide-recommended-collections #main:has(> div.b-collections__newest) .b-content__columns > *:first-child,
+        html body.r4-hide-recommended-collections .b-newest_slider_wrapper ~ #main .b-content__htitle:first-child {
+            margin-top: 0 !important;
+            padding-top: 0 !important;
+        }
+        /* !css */
+        

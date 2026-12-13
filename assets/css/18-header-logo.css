@@ -1,0 +1,360 @@
+
+        /* css */
+        html body #top-head .b-tophead__logo.r4-header-logo-replaced,
+        html body .b-tophead_wrapper .b-tophead__logo.r4-header-logo-replaced,
+        html body .b-tophead .b-tophead__logo.r4-header-logo-replaced {
+            background: transparent !important;
+            background-color: transparent !important;
+            background-image: none !important;
+            text-indent: 0 !important;
+            font-size: 0 !important;
+            line-height: 0 !important;
+            color: transparent !important;
+            width: auto !important;
+            min-width: 0 !important;
+            max-width: none !important;
+            height: 44px !important;
+            min-height: 44px !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            top: 0 !important;
+            padding: 0 !important;
+            overflow: visible !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            vertical-align: middle !important;
+            text-decoration: none !important;
+            border: 0 !important;
+            box-shadow: none !important;
+            filter: none !important;
+            -webkit-filter: none !important;
+        }
+        /* Suppress native unmasked Premium/Kids ::before glare over custom logos (preserve holiday ::after tooltips) */
+        html body.b-hd_prem #top-head .b-tophead__logo.r4-header-logo-replaced::before,
+        html body.b-hd_prem .b-tophead_wrapper .b-tophead__logo.r4-header-logo-replaced::before,
+        html body.b-hd_prem .b-tophead .b-tophead__logo.r4-header-logo-replaced::before,
+        html body.b-hd_kids #top-head .b-tophead__logo.r4-header-logo-replaced::before,
+        html body.b-hd_kids .b-tophead_wrapper .b-tophead__logo.r4-header-logo-replaced::before,
+        html body.b-hd_kids .b-tophead .b-tophead__logo.r4-header-logo-replaced::before,
+        html body.b-premium_user__body #top-head .b-tophead__logo.r4-header-logo-replaced::before,
+        html body.b-premium_user__body .b-tophead_wrapper .b-tophead__logo.r4-header-logo-replaced::before,
+        html body.b-premium_user__body .b-tophead .b-tophead__logo.r4-header-logo-replaced::before {
+            content: none !important;
+            display: none !important;
+            animation: none !important;
+            box-shadow: none !important;
+            opacity: 0 !important;
+        }
+        html body.b-hd_prem .b-tophead__logo:not(.r4-header-logo-replaced)::before,
+        html body.b-hd_kids .b-tophead__logo:not(.r4-header-logo-replaced)::before {
+            height: 100% !important;
+            box-shadow: 0 0 10px 2px rgba(255, 255, 255, 0.28) !important;
+        }
+        html body:not(.r4-sticky-header) #top-head .b-tophead__logo.r4-header-logo-replaced .r4-header-logo-custom--modern,
+        html body:not(.r4-sticky-header) .b-tophead_wrapper .b-tophead__logo.r4-header-logo-replaced .r4-header-logo-custom--modern {
+            height: auto !important;
+            min-height: 0 !important;
+            align-items: baseline !important;
+        }
+        html body #top-head .b-tophead__logo.r4-header-logo-replaced > *:not(.r4-header-logo-custom),
+        html body .b-tophead_wrapper .b-tophead__logo.r4-header-logo-replaced > *:not(.r4-header-logo-custom),
+        html body .b-tophead .b-tophead__logo.r4-header-logo-replaced > *:not(.r4-header-logo-custom) {
+            display: none !important;
+        }
+        .r4-header-logo-custom {
+            display: inline-flex !important;
+            align-items: center !important;
+            gap: 8px !important;
+            line-height: 1 !important;
+            user-select: none !important;
+            white-space: nowrap !important;
+            text-decoration: none !important;
+        }
+        .r4-header-logo-custom--normal {
+            gap: 0 !important;
+            height: 44px !important;
+            color: #838383 !important;
+            transition: color .15s ease !important;
+        }
+        .r4-header-logo-normal-svg {
+            display: block !important;
+            width: auto !important;
+            height: 44px !important;
+            filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.28)) !important;
+            flex: 0 0 auto !important;
+        }
+        body.r4-sticky-header .r4-header-logo-normal-svg {
+            width: auto !important;
+            height: 44px !important;
+        }
+        .b-tophead__logo:hover .r4-header-logo-custom--normal {
+            color: #afafaf !important;
+        }
+        .r4-header-logo-normal-shine-rect {
+            opacity: 0;
+            transform: translateX(0);
+        }
+        body.b-hd_prem .b-tophead__logo:hover .r4-header-logo-normal-shine-rect,
+        body.b-hd_prem .r4-header-logo-custom--normal:hover .r4-header-logo-normal-shine-rect,
+        body.b-hd_kids .b-tophead__logo:hover .r4-header-logo-normal-shine-rect,
+        body.b-hd_kids .r4-header-logo-custom--normal:hover .r4-header-logo-normal-shine-rect,
+        body.b-premium_user__body .b-tophead__logo:hover .r4-header-logo-normal-shine-rect,
+        body.b-premium_user__body .r4-header-logo-custom--normal:hover .r4-header-logo-normal-shine-rect {
+            animation: r4-logo-normal-shine .55s ease-out 1 !important;
+        }
+        .r4-header-logo-custom--premium {
+            position: relative !important;
+            overflow: hidden !important;
+            gap: 0 !important;
+            height: 44px !important;
+        }
+        body.b-hd_prem .r4-header-logo-custom--premium::after,
+        body.b-hd_kids .r4-header-logo-custom--premium::after,
+        body.b-premium_user__body .r4-header-logo-custom--premium::after {
+            content: "" !important;
+            position: absolute !important;
+            inset: 0 !important;
+            z-index: 2 !important;
+            pointer-events: none !important;
+            -webkit-mask-image: url("{{HEADER_LOGO_PREMIUM_SRC}}") !important;
+            mask-image: url("{{HEADER_LOGO_PREMIUM_SRC}}") !important;
+            -webkit-mask-size: contain !important;
+            mask-size: contain !important;
+            -webkit-mask-repeat: no-repeat !important;
+            mask-repeat: no-repeat !important;
+            -webkit-mask-position: left center !important;
+            mask-position: left center !important;
+            background-image: linear-gradient(110deg, transparent 36%, rgba(255, 255, 255, 0.48) 50%, transparent 64%) !important;
+            background-repeat: no-repeat !important;
+            background-size: 320% 100% !important;
+            background-position: 100% 0;
+            opacity: 0;
+        }
+        body.b-hd_prem .b-tophead__logo:hover .r4-header-logo-custom--premium::after,
+        body.b-hd_prem .r4-header-logo-custom--premium:hover::after,
+        body.b-hd_kids .b-tophead__logo:hover .r4-header-logo-custom--premium::after,
+        body.b-hd_kids .r4-header-logo-custom--premium:hover::after,
+        body.b-premium_user__body .b-tophead__logo:hover .r4-header-logo-custom--premium::after,
+        body.b-premium_user__body .r4-header-logo-custom--premium:hover::after {
+            animation: r4-logo-text-shine .55s ease-out 1 !important;
+        }
+        .r4-header-logo-premium-img {
+            display: block !important;
+            height: 44px !important;
+            width: auto !important;
+            max-width: none !important;
+            max-height: none !important;
+            object-fit: contain !important;
+            flex: 0 0 auto !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            border: 0 !important;
+            background: transparent !important;
+        }
+        body.r4-sticky-header .r4-header-logo-premium-img {
+            height: 44px !important;
+            width: auto !important;
+        }
+        .r4-header-logo-custom--modern {
+            display: inline-flex !important;
+            align-items: baseline !important;
+            gap: 0 !important;
+            height: auto !important;
+            min-height: 0 !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            font-family: Arial, Helvetica, sans-serif !important;
+            font-size: 28px !important;
+            font-weight: 800 !important;
+            font-style: normal !important;
+            letter-spacing: .02em !important;
+            line-height: 1 !important;
+            text-transform: none !important;
+        }
+        .r4-header-logo-modern-hd,
+        .r4-header-logo-modern-rezk {
+            position: relative !important;
+            display: inline-block !important;
+            height: auto !important;
+            line-height: 1 !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            transition: color .15s ease !important;
+        }
+        .r4-header-logo-modern-hd {
+            color: #ddd !important;
+        }
+        .r4-header-logo-modern-rezk {
+            color: #3c9ab5 !important;
+        }
+        body.b-hd_prem .r4-header-logo-modern-hd::after,
+        body.b-hd_kids .r4-header-logo-modern-hd::after,
+        body.b-premium_user__body .r4-header-logo-modern-hd::after,
+        body.b-hd_prem .r4-header-logo-modern-rezk::after,
+        body.b-hd_kids .r4-header-logo-modern-rezk::after,
+        body.b-premium_user__body .r4-header-logo-modern-rezk::after {
+            content: attr(data-text) !important;
+            position: absolute !important;
+            inset: 0 !important;
+            z-index: 2 !important;
+            font: inherit !important;
+            letter-spacing: inherit !important;
+            line-height: inherit !important;
+            text-transform: inherit !important;
+            pointer-events: none !important;
+            -webkit-background-clip: text !important;
+            background-clip: text !important;
+            color: transparent !important;
+            -webkit-text-fill-color: transparent !important;
+            background-repeat: no-repeat !important;
+            background-size: 320% 100% !important;
+            background-position: 100% 0;
+            opacity: 0;
+        }
+        body.b-hd_prem .r4-header-logo-modern-hd::after,
+        body.b-hd_kids .r4-header-logo-modern-hd::after,
+        body.b-premium_user__body .r4-header-logo-modern-hd::after {
+            background-image: linear-gradient(110deg, transparent 36%, rgba(125, 224, 245, 0.45) 50%, transparent 64%) !important;
+        }
+        body.b-hd_prem .r4-header-logo-modern-rezk::after,
+        body.b-hd_kids .r4-header-logo-modern-rezk::after,
+        body.b-premium_user__body .r4-header-logo-modern-rezk::after {
+            background-image: linear-gradient(110deg, transparent 36%, rgba(255, 255, 255, 0.52) 50%, transparent 64%) !important;
+        }
+        .r4-header-logo-modern-a {
+            display: inline-flex !important;
+            align-items: flex-end !important;
+            justify-content: center !important;
+            align-self: baseline !important;
+            height: 0.92em !important;
+            height: 1.24cap !important;
+            aspect-ratio: 20 / 22 !important;
+            width: auto !important;
+            margin-left: 0 !important;
+            margin-top: -0.09em !important;
+            margin-top: -0.12cap !important;
+            margin-bottom: 0 !important;
+            color: #3c9ab5 !important;
+            position: relative !important;
+            top: 0.09em !important;
+            top: 0.12cap !important;
+            overflow: visible !important;
+            flex: 0 0 auto !important;
+            transition: color .15s ease !important;
+        }
+        .r4-header-logo-modern-triangle {
+            display: block !important;
+            width: 100% !important;
+            height: 100% !important;
+            overflow: visible !important;
+            transform-origin: 34.17% 50% !important;
+            transform: translateY(0) rotate(0deg) !important;
+            transition: transform .32s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+            will-change: transform !important;
+        }
+        .r4-header-logo-modern-a-shine-rect {
+            opacity: 0;
+            transform: translateX(0);
+        }
+        .b-tophead__logo:hover .r4-header-logo-modern-hd,
+        .r4-header-logo-custom--modern:hover .r4-header-logo-modern-hd {
+            color: #ddd !important;
+        }
+        .b-tophead__logo:hover .r4-header-logo-modern-rezk,
+        .b-tophead__logo:hover .r4-header-logo-modern-a,
+        .r4-header-logo-custom--modern:hover .r4-header-logo-modern-rezk,
+        .r4-header-logo-custom--modern:hover .r4-header-logo-modern-a {
+            color: #4ec3e3 !important;
+        }
+        .b-tophead__logo:hover .r4-header-logo-modern-triangle,
+        .r4-header-logo-custom--modern:hover .r4-header-logo-modern-triangle {
+            transform: translateY(11.5%) rotate(30deg) !important;
+        }
+        body.b-hd_prem .b-tophead__logo:hover .r4-header-logo-modern-hd::after,
+        body.b-hd_prem .r4-header-logo-custom--modern:hover .r4-header-logo-modern-hd::after,
+        body.b-hd_kids .b-tophead__logo:hover .r4-header-logo-modern-hd::after,
+        body.b-hd_kids .r4-header-logo-custom--modern:hover .r4-header-logo-modern-hd::after,
+        body.b-premium_user__body .b-tophead__logo:hover .r4-header-logo-modern-hd::after,
+        body.b-premium_user__body .r4-header-logo-custom--modern:hover .r4-header-logo-modern-hd::after {
+            animation: r4-logo-text-shine .22s linear 0s 1 !important;
+        }
+        body.b-hd_prem .b-tophead__logo:hover .r4-header-logo-modern-rezk::after,
+        body.b-hd_prem .r4-header-logo-custom--modern:hover .r4-header-logo-modern-rezk::after,
+        body.b-hd_kids .b-tophead__logo:hover .r4-header-logo-modern-rezk::after,
+        body.b-hd_kids .r4-header-logo-custom--modern:hover .r4-header-logo-modern-rezk::after,
+        body.b-premium_user__body .b-tophead__logo:hover .r4-header-logo-modern-rezk::after,
+        body.b-premium_user__body .r4-header-logo-custom--modern:hover .r4-header-logo-modern-rezk::after {
+            animation: r4-logo-text-shine .36s linear .10s 1 !important;
+        }
+        body.b-hd_prem .b-tophead__logo:hover .r4-header-logo-modern-a-shine-rect,
+        body.b-hd_prem .r4-header-logo-custom--modern:hover .r4-header-logo-modern-a-shine-rect,
+        body.b-hd_kids .b-tophead__logo:hover .r4-header-logo-modern-a-shine-rect,
+        body.b-hd_kids .r4-header-logo-custom--modern:hover .r4-header-logo-modern-a-shine-rect,
+        body.b-premium_user__body .b-tophead__logo:hover .r4-header-logo-modern-a-shine-rect,
+        body.b-premium_user__body .r4-header-logo-custom--modern:hover .r4-header-logo-modern-a-shine-rect {
+            animation: r4-logo-triangle-shine .24s linear .34s 1 !important;
+        }
+        @keyframes r4-logo-text-shine {
+            0% {
+                opacity: 0;
+                background-position: 100% 0;
+            }
+            18% {
+                opacity: 1;
+            }
+            82% {
+                opacity: 1;
+            }
+            100% {
+                opacity: 0;
+                background-position: 0% 0;
+            }
+        }
+        @keyframes r4-logo-normal-shine {
+            0% {
+                opacity: 0;
+                transform: translateX(0);
+            }
+            15% {
+                opacity: 1;
+            }
+            85% {
+                opacity: 1;
+            }
+            100% {
+                opacity: 0;
+                transform: translateX(380px);
+            }
+        }
+        @keyframes r4-logo-triangle-shine {
+            0% {
+                opacity: 0;
+                transform: translateX(0);
+            }
+            18% {
+                opacity: 1;
+            }
+            82% {
+                opacity: 1;
+            }
+            100% {
+                opacity: 0;
+                transform: translateX(52px);
+            }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .r4-header-logo-modern-triangle {
+                transition: none !important;
+            }
+            .r4-header-logo-normal-shine-rect,
+            .r4-header-logo-custom--premium::after,
+            .r4-header-logo-modern-hd::after,
+            .r4-header-logo-modern-rezk::after,
+            .r4-header-logo-modern-a-shine-rect {
+                animation: none !important;
+                display: none !important;
+            }
+        }
+        /* Keep logo full-size at <= 590px (including 580px) without shrinking */
+        /* !css */
+        

@@ -1,0 +1,90 @@
+
+
+        /* css */
+
+        .r4-russia {
+            display: block;
+            width: 100%;
+            height: 320px;
+            background-color: black;
+            background-image: url({{r4.images.russia}});
+            background-size: auto 260px;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        body:not(.b-theme__template__night) .r4-russia {
+            filter: invert(94%);
+        }
+
+        .r4-hode-countries-couner-item {
+            position: relative;
+            text-align: center;
+        }
+
+        .r4-hode-countries-couner-item > .b-content__inline_item-cover {
+            box-sizing: border-box;
+            height: 100%;
+        }
+
+        .r4-hode-countries-couner-item .r4-hode-countries-couner {
+            border: 5px solid red;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;width: 50%;
+            min-width: 70px;
+            aspect-ratio : 1 / 1;
+            opacity: 50%
+        }
+
+        .r4-hode-countries-couner-item .r4-hode-countries-couner > div {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        body:not(.b-theme__template__night) .r4-hode-countries-couner-item  .r4-hode-countries-couner > div {
+            color: black;
+        }
+
+        .r4-hode-countries-couner-item  .r4-hode-countries-couner > div > span {
+            display: block;
+            font-size: 30px;
+            margin: 10px;
+        }
+        body.r4-cards-tiny .r4-hode-countries-couner-item .r4-hode-countries-couner {
+            min-width: 34px;
+            border-width: 3px;
+        }
+        body.r4-cards-tiny .r4-hode-countries-couner-item .r4-hode-countries-couner > div > span {
+            font-size: 16px;
+            margin: 4px;
+        }
+
+        .r4-country-dim {
+            filter: brightness(30%);
+        }
+
+        .r4-country-dim .b-content__inline_item-cover img {
+            filter: grayscale(1) brightness(20%);
+        }
+
+        body:not(.r4-country-reveal) .r4-country-hide {
+            display: none !important;
+        }
+
+        body.r4-country-reveal .r4-country-hide {
+            filter: brightness(30%);
+        }
+
+        body.r4-country-reveal .r4-hode-countries-couner-item {
+            display: none !important;
+        }
+
+        /* !css */
+
+        

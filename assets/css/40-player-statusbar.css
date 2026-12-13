@@ -1,0 +1,87 @@
+
+        /* css */
+        .r4-player-statusbar {
+            display: flex !important;
+            align-items: center;
+            gap: 8px;
+            min-height: 30px;
+            box-sizing: border-box;
+            padding: 6px 12px;
+            margin: 6px auto 10px;
+            background: #111a19 !important;
+            border-radius: 2.3px;
+            font-size: 12px;
+            line-height: 1.35;
+            color: #d6dde4 !important;
+            width: 100%;
+            max-width: 100%;
+            overflow: hidden;
+        }
+        body:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #player > .r4-player-statusbar {
+            margin: 6px auto 10px !important;
+        }
+        body:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default).r4-player-statusbar-enabled #player {
+            display: flow-root;
+        }
+        body:not(.r4-player-statusbar-enabled) .r4-player-statusbar,
+        body.r4-fullscreen .r4-player-statusbar,
+        body.r4-player-full-page .r4-player-statusbar {
+            display: none !important;
+        }
+        .r4-player-statusbar-dot {
+            flex: none;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #64748b;
+        }
+        .r4-player-statusbar-ok .r4-player-statusbar-dot {
+            background: #3fae5a;
+        }
+        .r4-player-statusbar-warn .r4-player-statusbar-dot {
+            background: #e0a526;
+        }
+        .r4-player-statusbar-error .r4-player-statusbar-dot {
+            background: #d9534f;
+        }
+        .r4-player-statusbar-loading .r4-player-statusbar-dot {
+            background: #38a3c4;
+            animation: r4-player-status-pulse 1s ease-in-out infinite;
+        }
+        .r4-player-statusbar .r4-player-statusbar-text {
+            color: #d6dde4 !important;
+        }
+        .r4-player-statusbar.r4-player-statusbar-error .r4-player-statusbar-text {
+            color: #ff8b85 !important;
+        }
+        .r4-player-statusbar-text {
+            flex: 1;
+            min-width: 0;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            text-align: left;
+        }
+        @keyframes r4-player-status-pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: .35; }
+        }
+        html body:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #simple-seasons-tabs,
+        html body:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #simple-episodes-tabs,
+        html body:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #player > .b-simple_seasons__list,
+        html body:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #player > .b-simple_episodes__list,
+        html body:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) .b-player .b-simple_seasons__list,
+        html body:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) .b-player .b-simple_episodes__list {
+            box-sizing: border-box !important;
+            margin-left: auto !important;
+            margin-right: auto !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+        }
+        html body.r4-player-statusbar-enabled:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #simple-seasons-tabs,
+        html body.r4-player-statusbar-enabled:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #player > .b-simple_seasons__list {
+            margin-top: 0 !important;
+            padding-top: 0 !important;
+        }
+        /* !css */
+        

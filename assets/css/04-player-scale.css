@@ -1,0 +1,67 @@
+
+
+        /* css */
+
+        #cdnplayer:fullscreen,
+        #cdnplayer:-webkit-full-screen {
+            width: 100% !important;
+            height: 100% !important;
+            max-width: none !important;
+            max-height: none !important;
+            overflow: hidden !important;
+        }
+        body.r4-player-scale-0-75-x #cdnplayer:not(:fullscreen):not(:-webkit-full-screen),
+        body.r4-player-scale-auto #cdnplayer:not(:fullscreen):not(:-webkit-full-screen) {
+            overflow: hidden !important;
+        }
+        body.r4-player-scale-0-75-x #cdnplayer #oframecdnplayer:not(:fullscreen):not(:-webkit-full-screen) {
+            position: absolute !important;
+            width: calc(100% / 0.75) !important;
+            height: calc(100% / 0.75) !important;
+            left: calc((100% - (100% / 0.75)) / 2) !important;
+            top: calc((100% - (100% / 0.75)) / 2) !important;
+            transform: scale(0.75) !important;
+            transform-origin: center center !important;
+        }
+        body.r4-player-scale-1-5-x #cdnplayer #oframecdnplayer:not(:fullscreen):not(:-webkit-full-screen) {
+            position: absolute !important;
+            width: calc(100% / 1.5) !important;
+            height: calc(100% / 1.5) !important;
+            left: calc((100% - (100% / 1.5)) / 2) !important;
+            top: calc((100% - (100% / 1.5)) / 2) !important;
+            transform: scale(1.5) !important;
+            transform-origin: center center !important;
+        }
+        body.r4-player-scale-2-0-x #cdnplayer #oframecdnplayer:not(:fullscreen):not(:-webkit-full-screen) {
+            position: absolute !important;
+            width: 50% !important;
+            height: 50% !important;
+            left: 25% !important;
+            top: 25% !important;
+            transform: scale(2) !important;
+            transform-origin: center center !important;
+        }
+
+        body.r4-player-scale-1-5-x.r4-player-cover:not(.r4-playing) .r4-player-top-bar {
+            padding: 10px;
+        }
+        body.r4-player-scale-1-5-x.r4-player-cover.r4-hide-info:not(.r4-playing) .r4-player-top-bar-cover {
+            width: 100px;
+        }
+        body.r4-player-scale-1-5-x.r4-player-cover.r4-hide-info .r4-player-top-bar-heading {
+            width: calc(100% - 100px - 10px);
+        }
+
+        body.r4-player-scale-2-0-x.r4-player-cover:not(.r4-playing) .r4-player-top-bar {
+            padding: 10px;
+        }
+        body.r4-player-scale-2-0-x.r4-player-cover.r4-hide-info:not(.r4-playing) .r4-player-top-bar-cover {
+            width: 50px;
+        }
+        body.r4-player-scale-2-0-x.r4-player-cover.r4-hide-info .r4-player-top-bar-heading {
+            width: calc(100% - 50px - 10px);
+        }
+
+        /* !css */
+
+        

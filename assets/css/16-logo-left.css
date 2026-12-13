@@ -1,0 +1,79 @@
+
+        /* css */
+        html body #top-head .b-tophead,
+        html body #top-head .b-tophead.b-wrapper,
+        html body .b-tophead_wrapper .b-tophead,
+        html body .b-tophead_wrapper .b-tophead.b-wrapper {
+            display: flex !important;
+            align-items: center !important;
+            justify-content: space-between !important;
+            gap: 10px !important;
+            min-height: 44px !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            padding-left: 30px !important;
+            padding-right: 30px !important;
+            box-sizing: border-box !important;
+        }
+        html body #top-head .b-tophead__logo,
+        html body .b-tophead_wrapper .b-tophead__logo,
+        body.r4-sticky-header .b-tophead__logo {
+            position: relative !important;
+            float: none !important;
+            left: 0 !important;
+            top: 0 !important;
+            bottom: auto !important;
+            margin-left: 0 !important;
+            margin-right: 15px !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            flex: 0 0 auto !important;
+            width: auto !important;
+            min-width: 0 !important;
+            max-width: none !important;
+            height: 44px !important;
+            min-height: 44px !important;
+            overflow: visible !important;
+            vertical-align: middle !important;
+            transform: none !important;
+        }
+        html body #top-head .b-tophead-left,
+        html body .b-tophead_wrapper .b-tophead-left {
+            display: inline-flex !important;
+            align-items: center !important;
+            flex: 0 0 auto !important;
+            width: auto !important;
+            min-width: max-content !important;
+            max-width: none !important;
+            overflow: visible !important;
+            float: none !important;
+            min-height: 44px !important;
+            height: 44px !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+        }
+        html body #top-head .b-tophead::before,
+        html body #top-head .b-tophead::after,
+        html body #top-head .b-tophead.b-wrapper::before,
+        html body #top-head .b-tophead.b-wrapper::after,
+        html body .b-tophead_wrapper .b-tophead::before,
+        html body .b-tophead_wrapper .b-tophead::after,
+        body.r4-sticky-header #top-head .b-tophead::before,
+        body.r4-sticky-header #top-head .b-tophead::after,
+        body.r4-sticky-header #top-head .b-tophead.b-wrapper::before,
+        body.r4-sticky-header #top-head .b-tophead.b-wrapper::after,
+        body.r4-sticky-header .b-tophead_wrapper .b-tophead::before,
+        body.r4-sticky-header .b-tophead_wrapper .b-tophead::after {
+            content: none !important;
+            display: none !important;
+        }
+        /* !css */
+        

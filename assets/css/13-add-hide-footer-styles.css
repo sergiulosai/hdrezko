@@ -1,0 +1,11 @@
+
+        /* css */
+        html body.r4-hide-footer footer,
+        html body.r4-hide-footer #footer,
+        html body.r4-hide-footer .b-footer,
+        html body.r4-hide-footer .b-footer_wrapper,
+        html body.r4-hide-footer .b-footer__wrapper {
+            display: none !important;
+        }
+        /* !css */
+        

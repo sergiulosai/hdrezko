@@ -1,0 +1,232 @@
+
+        /* css */
+
+        /* Night theme */
+
+        body.b-theme__template__night .r4-tumbler {
+            background: #222d33;
+        }
+
+        .r4-settings > ul,
+        body.b-theme__template__night .r4-settings > ul {
+            background: #060f13 !important;
+        }
+
+        .r4-settings > ul:after,
+        body.b-theme__template__night .r4-settings > ul:after {
+            border-bottom-color: #060f13 !important;
+        }
+
+        .r4-settings > ul .r4-tooltip .tooltiptext,
+        .r4-superpanel > ul .r4-tooltip .tooltiptext,
+        body.b-theme__template__night .r4-tooltip .tooltiptext {
+            background: #060f13 !important;
+            color: #ddd !important;
+        }
+
+        .r4-settings > ul .r4-tooltip .tooltiptext:after,
+        .r4-superpanel > ul .r4-tooltip .tooltiptext:after,
+        body.b-theme__template__night .r4-tooltip .tooltiptext:after {
+            border-right-color: #060f13 !important;
+        }
+
+        /* Resize header (to fit settings tumbler) */
+
+        @media screen and (max-width: 590px) {
+            .head-right a,
+            .show-login,
+            .show-search {
+                width: 30px;
+            }
+        }
+
+        .logo-box {
+            background-size: 100px;
+        }
+        @media screen and (max-width: 760px) {
+            .logo-box {
+                width: 70px;
+            }
+        }
+
+        .head-fixed-inner {
+            padding: 0 90px;
+        }
+
+        .show-login > span:not(.r4-tophead-action-label):not(.r4-tophead-circle-icon) {
+            display: none;
+        }
+
+        .show-login i {
+            font-size: 18px;
+        }
+
+        /* Animated SVG HDrezko Logo Trigger */
+
+        .r4-tumbler.r4-tumbler-settings,
+        .b-theme__template__night .r4-tumbler.r4-tumbler-settings,
+        body.r4-sticky-header .r4-tumbler.r4-tumbler-settings {
+            width: auto !important;
+            min-width: 24px !important;
+            height: 24px !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            background: transparent !important;
+            background-color: transparent !important;
+            border: 0 !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            vertical-align: middle !important;
+            cursor: pointer !important;
+            position: relative !important;
+            top: 0 !important;
+            overflow: visible !important;
+        }
+
+        .r4-settings.r4-settings-float .r4-tumbler.r4-tumbler-settings {
+            margin: 0 0 0 10px !important;
+        }
+        .b-tophead-right .r4-settings .r4-tumbler.r4-tumbler-settings {
+            margin: 0 !important;
+        }
+
+        .r4-tumbler.r4-tumbler-settings > .r4-tumbler-point,
+        .r4-tumbler.r4-tumbler-settings > .r4-tumbler-dot {
+            display: none !important;
+        }
+
+        .r4-hdrezko-logo {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: auto !important;
+            min-width: 24px !important;
+            height: 24px !important;
+            line-height: 1 !important;
+            color: #2e859e !important;
+            font-family: var(--r4-site-font, Arial, Helvetica, sans-serif) !important;
+            font-size: 13px !important;
+            font-weight: 500 !important;
+            white-space: nowrap !important;
+            transition: color .15s ease !important;
+            user-select: none !important;
+            contain: layout style !important;
+        }
+
+        .r4-hdrezko-logo-label {
+            display: none !important;
+            align-items: center !important;
+            height: 24px !important;
+            line-height: 1 !important;
+            color: inherit !important;
+            font-family: var(--r4-site-font, Arial, Helvetica, sans-serif) !important;
+            font-size: 13px !important;
+            font-weight: 500 !important;
+            white-space: nowrap !important;
+        }
+
+        .r4-logo-stage {
+            position: relative !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            flex: 0 0 auto !important;
+            width: 24px !important;
+            height: 24px !important;
+            overflow: visible !important;
+            contain: layout style paint !important;
+        }
+
+        .r4-hdrezko-logo-svg {
+            position: absolute !important;
+            inset: 0 !important;
+            display: block !important;
+            width: 100% !important;
+            height: 100% !important;
+            overflow: visible !important;
+            pointer-events: none !important;
+        }
+
+        .r4-hdrezko-logo .r4-logo-circle-play {
+            fill: currentColor !important;
+            transition: fill .15s ease !important;
+        }
+
+        .b-theme__template__night .r4-hdrezko-logo,
+        body.r4-sticky-header .r4-hdrezko-logo,
+        #top-head .r4-hdrezko-logo,
+        .b-tophead_wrapper .r4-hdrezko-logo,
+        .b-tophead .r4-hdrezko-logo,
+        .r4-hdrezko-logo.r4-logo-on-dark {
+            color: #3c9ab5 !important;
+        }
+
+        .r4-tumbler-settings:hover .r4-hdrezko-logo,
+        .r4-tumbler-settings:hover .r4-hdrezko-logo .r4-hdrezko-logo-label,
+        .r4-hdrezko-logo:hover,
+        .r4-hdrezko-logo:hover .r4-hdrezko-logo-label,
+        .r4-tumbler-settings:active .r4-hdrezko-logo,
+        .r4-tumbler-settings:active .r4-hdrezko-logo .r4-hdrezko-logo-label,
+        .r4-hdrezko-logo:active,
+        .r4-hdrezko-logo:active .r4-hdrezko-logo-label,
+        body.r4-settings-active .r4-tumbler-settings .r4-hdrezko-logo,
+        body.r4-settings-active .r4-tumbler-settings .r4-hdrezko-logo .r4-hdrezko-logo-label,
+        body.r4-settings-active .r4-hdrezko-logo,
+        body.r4-settings-active .r4-hdrezko-logo .r4-hdrezko-logo-label {
+            color: #ddd !important;
+        }
+
+        body.r4-header-buttons-labels:not(.r4-content-size-mobile) .r4-hdrezko-logo .r4-logo-stage {
+            display: none !important;
+        }
+        body.r4-header-buttons-labels:not(.r4-content-size-mobile) .r4-hdrezko-logo-label,
+        body.r4-header-buttons-both:not(.r4-content-size-mobile) .r4-hdrezko-logo-label {
+            display: inline-flex !important;
+        }
+        body.r4-header-buttons-both:not(.r4-content-size-mobile) .r4-hdrezko-logo .r4-logo-stage {
+            margin: 0 6px 0 0 !important;
+        }
+
+        body.r4-content-size-mobile .r4-hdrezko-logo,
+        body.r4-content-size-mobile .r4-tumbler.r4-tumbler-settings,
+        body.r4-content-size-mobile.b-theme__template__night .r4-tumbler.r4-tumbler-settings,
+        body.r4-content-size-mobile.r4-sticky-header .r4-tumbler.r4-tumbler-settings {
+            width: 24px !important;
+            min-width: 24px !important;
+            height: 24px !important;
+        }
+        body.r4-content-size-mobile .r4-hdrezko-logo-label {
+            display: none !important;
+        }
+        body.r4-content-size-mobile .r4-logo-stage {
+            display: inline-flex !important;
+            width: 24px !important;
+            height: 24px !important;
+            margin: 0 !important;
+        }
+
+        @media screen and (max-width: 590px) {
+            .r4-hdrezko-logo,
+            .r4-tumbler.r4-tumbler-settings,
+            .b-theme__template__night .r4-tumbler.r4-tumbler-settings,
+            body.r4-sticky-header .r4-tumbler.r4-tumbler-settings {
+                width: 24px !important;
+                min-width: 24px !important;
+                height: 24px !important;
+            }
+            .r4-hdrezko-logo-label {
+                display: none !important;
+            }
+            .r4-logo-stage {
+                display: inline-flex !important;
+                width: 24px !important;
+                height: 24px !important;
+                margin: 0 !important;
+            }
+        }
+
+        /* !css */
+        

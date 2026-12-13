@@ -1,0 +1,36 @@
+
+            body.{{fontClass}} {
+                --r4-site-font: {{fontStack}};
+                font-family: {{fontStack}} !important;
+            }
+            body.{{fontClass}} button,
+            body.{{fontClass}} input,
+            body.{{fontClass}} select,
+            body.{{fontClass}} textarea,
+            body.{{fontClass}} #top-head .b-tophead-right,
+            body.{{fontClass}} #top-head .b-tophead-right a,
+            body.{{fontClass}} #top-head .b-tophead-right button,
+            body.{{fontClass}} #top-head .b-tophead-right span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon):not(.r4-logo-stage):not(.r4-hdrezko-logo),
+            body.{{fontClass}} .b-tophead_wrapper .b-tophead-right a,
+            body.{{fontClass}} .b-tophead_wrapper .b-tophead-right button,
+            body.{{fontClass}} .b-tophead_wrapper .b-tophead-right span:not([class*="icon"]):not([class*="sprt"]):not(.r4-tophead-circle-icon):not(.r4-logo-stage):not(.r4-hdrezko-logo),
+            body.{{fontClass}} .r4-settings > ul,
+            body.{{fontClass}} .r4-settings.r4-settings-portal > ul,
+            body.{{fontClass}} .r4-settings > ul button,
+            body.{{fontClass}} .r4-settings > ul input,
+            body.{{fontClass}} .r4-settings > ul select,
+            body.{{fontClass}} .r4-settings > ul textarea,
+            body.{{fontClass}} .r4-settings > ul *:not(.r4-panel-title):not(.r4-panel-title *):not([class*="icon"]):not([class*="sprt"]):not(svg):not(path):not(code):not(pre),
+            body.{{fontClass}} .r4-superpanel > ul,
+            body.{{fontClass}} .r4-superpanel.r4-superpanel-portal > ul,
+            body.{{fontClass}} .r4-superpanel > ul button,
+            body.{{fontClass}} .r4-superpanel > ul input,
+            body.{{fontClass}} .r4-superpanel > ul select,
+            body.{{fontClass}} .r4-superpanel > ul textarea,
+            body.{{fontClass}} .r4-superpanel > ul *:not(.r4-panel-title):not(.r4-panel-title *):not([class*="icon"]):not([class*="sprt"]):not(svg):not(path):not(code):not(pre),
+            body.{{fontClass}} #top-head .b-tophead-left .r4-superpanel-trigger-label,
+            body.{{fontClass}} .b-tophead_wrapper .b-tophead-left .r4-superpanel-trigger-label,
+            body.{{fontClass}} .r4-dev-modal-dialog {
+                font-family: {{fontStack}} !important;
+            }
+            

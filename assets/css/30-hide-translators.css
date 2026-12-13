@@ -1,0 +1,117 @@
+
+
+        /* css */
+
+        /* Content hide translators (Manual + Auto) */
+
+        body.r4-translators-hide-enabled .b-translator__item.active,
+        body.r4-translators-collapse-manual .b-translator__item.active {
+            cursor: pointer;
+        }
+        body.r4-translators-hide-enabled .b-translators__title,
+        body.r4-translators-collapse-manual .b-translators__title {
+            display: flex !important;
+            align-items: center !important;
+            justify-content: flex-start !important;
+            gap: 10px !important;
+        }
+        body.r4-style-translators.r4-translators-hide-enabled .b-translators__title,
+        body.r4-style-translators.r4-translators-collapse-manual .b-translators__title {
+            gap: 5px !important;
+        }
+        body.r4-translators-hide-enabled .b-translators__title > :is(h1, h2, h3, h4, h5, h6, p),
+        body.r4-translators-collapse-manual .b-translators__title > :is(h1, h2, h3, h4, h5, h6, p) {
+            margin: 0 !important;
+            width: auto !important;
+            flex: 0 1 auto;
+        }
+        body.r4-translators-hide-enabled:not(.r4-style-translators) .b-translators__title > .b-rgstats__help,
+        body.r4-translators-collapse-manual:not(.r4-style-translators) .b-translators__title > .b-rgstats__help {
+            float: none !important;
+            position: static !important;
+            top: auto !important;
+            right: auto !important;
+            bottom: auto !important;
+            left: auto !important;
+            margin: 0 0 0 auto !important;
+            padding: 0 !important;
+            line-height: inherit !important;
+            flex: none !important;
+            white-space: nowrap !important;
+            align-self: center !important;
+        }
+        .r4-toggle-translators-button {
+            display: none !important;
+            content: '';
+            flex: none;
+            width: 15px !important;
+            height: 15px !important;
+            margin: 0 !important;
+            background-image: none !important;
+            background-color: currentColor !important;
+            -webkit-mask: url("{{r4.images.arrow}}") center / 15px 15px no-repeat;
+            mask: url("{{r4.images.arrow}}") center / 15px 15px no-repeat;
+            filter: none !important;
+            color: #3c9ab5;
+            cursor: pointer;
+            transition: transform .2s ease, color .1s linear;
+        }
+        .r4-toggle-translators-button:hover {
+            color: #ffffff;
+        }
+        body.r4-native-light-translators:not(.r4-style-translators):not(.r4-tiles-layout) .r4-toggle-translators-button,
+        body.r4-native-light-translators:not(.r4-style-translators):not(.r4-tiles-layout) .r4-subs-collapse-button,
+        body.r4-native-light-translators:not(.r4-style-translators):not(.r4-tiles-layout) .r4-trailers-collapse-button {
+            filter: none !important;
+            background-color: currentColor !important;
+            color: #3c9ab5;
+        }
+        body.r4-native-light-translators:not(.r4-style-translators):not(.r4-tiles-layout) .r4-trailers-search-button,
+        body.r4-native-light-translators:not(.r4-style-translators):not(.r4-tiles-layout) .r4-trailers-pin-head-button,
+        body.r4-native-light-translators:not(.r4-style-translators):not(.r4-tiles-layout) .r4-trailers-clear-head-button {
+            color: #3c9ab5;
+        }
+        body.r4-native-light-translators:not(.r4-style-translators):not(.r4-tiles-layout) .r4-toggle-translators-button:hover,
+        body.r4-native-light-translators:not(.r4-style-translators):not(.r4-tiles-layout) .r4-subs-collapse-button:hover,
+        body.r4-native-light-translators:not(.r4-style-translators):not(.r4-tiles-layout) .r4-trailers-collapse-button:hover,
+        body.r4-native-light-translators:not(.r4-style-translators):not(.r4-tiles-layout) .r4-trailers-search-button:not(.is-disabled):not(:disabled):hover,
+        body.r4-native-light-translators:not(.r4-style-translators):not(.r4-tiles-layout) .r4-trailers-pin-head-button:not(.is-disabled):not(:disabled):hover,
+        body.r4-native-light-translators:not(.r4-style-translators):not(.r4-tiles-layout) .r4-trailers-clear-head-button:not(.is-disabled):not(:disabled):hover {
+            color: #2e859e !important;
+        }
+        body.r4-native-light-translators:not(.r4-style-translators):not(.r4-tiles-layout) .r4-toggle-translators-button:hover,
+        body.r4-native-light-translators:not(.r4-style-translators):not(.r4-tiles-layout) .r4-subs-collapse-button:hover,
+        body.r4-native-light-translators:not(.r4-style-translators):not(.r4-tiles-layout) .r4-trailers-collapse-button:hover {
+            background-color: currentColor !important;
+        }
+        body.r4-translators-hide-enabled .b-translators__title .r4-toggle-translators-button,
+        body.r4-translators-collapse-manual .b-translators__title .r4-toggle-translators-button {
+            display: inline-block !important;
+            margin: 0 0 0 auto !important;
+        }
+        body.r4-translators-hide-enabled .b-translators__title > .b-rgstats__help + .r4-toggle-translators-button,
+        body.r4-translators-collapse-manual .b-translators__title > .b-rgstats__help + .r4-toggle-translators-button {
+            margin-left: 0 !important;
+        }
+        body.r4-translators-hide-enabled .r4-toggle-translators-button {
+            transform: rotate(180deg);
+        }
+        body.r4-translators-hide-enabled .r4-show-translators .r4-toggle-translators-button {
+            transform: rotate(0deg);
+        }
+        body.r4-translators-collapse-manual .r4-toggle-translators-button {
+            transform: rotate(0deg);
+        }
+        body.r4-translators-collapse-manual .r4-translators-collapsed .r4-toggle-translators-button {
+            transform: rotate(180deg);
+        }
+        body.r4-translators-hide-enabled .b-translators__block:not(.r4-show-translators) .b-translator__item:not(.active):not(.r4-toggle-translators-button) {
+            display: none !important;
+        }
+        body.r4-translators-collapse-manual .b-translators__block.r4-translators-collapsed .b-translator__item:not(.active):not(.r4-toggle-translators-button) {
+            display: none !important;
+        }
+
+        /* !css */
+
+        

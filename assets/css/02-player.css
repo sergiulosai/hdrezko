@@ -1,0 +1,40 @@
+
+
+        /* css */
+
+        /* Style player */
+
+        .b-container .b-player {
+            padding-top: 0 !important;
+        }
+        @media screen {
+            .b-container .b-player {
+                padding-top: 0 !important;
+            }
+        }
+        .b-player #cdnplayer-container {
+            height: auto !important;
+        }
+        .b-player #cdnplayer {
+            width: 100% !important;
+            min-height: 200px !important;
+        }
+        .b-player #cdnplayer-preloader {
+            height: 100%;
+            width: 100%;
+        }
+        .b-player #cdnplayer-preloader.loading.transparent {
+            background: transparent !important;
+        }
+        .b-player .b-simple_seasons__list {
+            padding: 10px;
+        }
+        #oframecdnplayer > pjsdiv[style*="width: 100%; height: 100%;"] {
+            z-index: 0 !important;
+        }
+        #pjsfrrscdnplayer {
+            z-index: 0 !important;
+        }
+        /* !css */
+
+        

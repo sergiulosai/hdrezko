@@ -1,0 +1,1842 @@
+
+        /* css */
+
+        :root {
+            --r4-panel-width: min(400px, 100vw);
+        }
+
+        .r4-settings > ul,
+        .r4-settings.r4-settings-portal > ul {
+            position: fixed !important;
+            top: 0 !important;
+            bottom: 0 !important;
+            right: 0 !important;
+            left: auto !important;
+            width: var(--r4-panel-width, 400px);
+            max-width: 100vw;
+            height: 100vh !important;
+            height: 100dvh !important;
+            max-height: none !important;
+            overflow-y: auto;
+            overflow-x: hidden;
+            overscroll-behavior: contain;
+            overscroll-behavior-y: contain;
+            box-sizing: border-box;
+            z-index: 2147483000;
+            background: #060f13 !important;
+            background-color: #060f13 !important;
+            color: #ddd !important;
+            font-family: var(--r4-site-font, Arial, Helvetica, sans-serif);
+            border: 0 !important;
+            border-width: 0 !important;
+            border-radius: 0 !important;
+            outline: 0 !important;
+            box-shadow: none !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            white-space: normal !important;
+            text-align: left !important;
+            text-transform: none !important;
+            line-height: 1.4 !important;
+            font-size: 12px;
+            transform: translateX(0);
+            visibility: visible;
+            transition: transform .25s ease, visibility .25s;
+        }
+
+        .r4-settings.r4-settings-portal {
+            position: static !important;
+            border: 0 !important;
+            outline: 0 !important;
+            box-shadow: none !important;
+            background: transparent !important;
+        }
+
+        html body {
+            --r4-left-panel-offset: 0px;
+            --r4-right-panel-offset: 0px;
+        }
+
+        html body.r4-settings-active.r4-settings-pinned[class] {
+            --r4-right-panel-offset: var(--r4-panel-width, 400px);
+        }
+
+        html body.r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned[class] {
+            --r4-left-panel-offset: var(--r4-panel-width, 400px);
+        }
+
+        html body.r4-settings-active.r4-settings-pinned[class],
+        html body.r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned[class] {
+            width: max(0px, calc(100% - var(--r4-left-panel-offset, 0px) - var(--r4-right-panel-offset, 0px))) !important;
+            min-width: 0 !important;
+            max-width: max(0px, calc(100% - var(--r4-left-panel-offset, 0px) - var(--r4-right-panel-offset, 0px))) !important;
+            margin-right: var(--r4-right-panel-offset, 0px) !important;
+            margin-left: var(--r4-left-panel-offset, 0px) !important;
+            box-sizing: border-box !important;
+            overflow-x: hidden !important;
+            transition: margin-left .25s ease, margin-right .25s ease, width .25s ease, max-width .25s ease;
+        }
+
+        @media screen and (max-width: 799px) {
+            :root:has(body.r4-settings-active.r4-superpanel-enabled.r4-superpanel-active) {
+                --r4-panel-width: min(400px, 50vw);
+            }
+            html body.r4-settings-active.r4-superpanel-enabled.r4-superpanel-active .r4-settings > ul,
+            html body.r4-settings-active.r4-superpanel-enabled.r4-superpanel-active .r4-superpanel > ul {
+                width: 50vw !important;
+            }
+        }
+
+        html body.r4-settings-active.r4-settings-pinned .r4-settings.r4-settings-portal > ul,
+        html body.r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned .r4-superpanel.r4-superpanel-portal > ul {
+            border: 0 !important;
+            border-left: 0 !important;
+            border-right: 0 !important;
+            border-radius: 0 !important;
+            outline: 0 !important;
+            box-shadow: none !important;
+        }
+
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] #wrapper,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] #footer,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] #top-head,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] #top-nav,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-tophead_wrapper,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-topnav_wrapper {
+            width: 100% !important;
+            max-width: 100% !important;
+            min-width: 0 !important;
+            box-sizing: border-box !important;
+        }
+
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-wrapper,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .glory,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider_wrapper,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] #top-head .b-tophead,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] #top-nav .b-topnav {
+            min-width: 0 !important;
+            box-sizing: border-box !important;
+        }
+
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-content__columns,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-content__main,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-content__main > div,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-post,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-post__columns,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-player,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] #player,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-footer__left {
+            max-width: 100% !important;
+            min-width: 0 !important;
+            box-sizing: border-box !important;
+        }
+
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned) #wrapper #top-head,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned) #top-head,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned) .b-tophead_wrapper,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned).active-brand #wrapper #top-nav,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned) #wrapper #top-nav,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned).active-brand #top-nav,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned) #top-nav,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned).active-brand .b-topnav_wrapper,
+        html body.r4-sticky-header.r4-sticky-header.r4-sticky-header:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned) .b-topnav_wrapper {
+            left: var(--r4-left-panel-offset, 0px) !important;
+            right: var(--r4-right-panel-offset, 0px) !important;
+            width: max(0px, calc(100% - var(--r4-left-panel-offset, 0px) - var(--r4-right-panel-offset, 0px))) !important;
+            max-width: max(0px, calc(100% - var(--r4-left-panel-offset, 0px) - var(--r4-right-panel-offset, 0px))) !important;
+            min-width: 0 !important;
+        }
+
+        .r4-settings > ul {
+            scrollbar-width: none;
+        }
+
+        .r4-settings > ul::-webkit-scrollbar {
+            display: none;
+        }
+
+        /* Unified form controls inside the panel */
+        .r4-settings > ul select,
+        .r4-settings > ul .r4-select,
+        .r4-settings > ul .r4-opensubtitles-input,
+        .r4-settings > ul input[type="text"],
+        .r4-settings > ul input[type="password"] {
+            display: block !important;
+            width: 100% !important;
+            max-width: 100% !important;
+            box-sizing: border-box !important;
+            height: auto !important;
+            margin: 4px 0 2px !important;
+            padding: 5px 6px !important;
+            background: #1a262c !important;
+            color: #ddd !important;
+            border: 1px solid #444 !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
+            font: inherit !important;
+            font-size: 12px !important;
+            line-height: 1.4 !important;
+            outline: none !important;
+        }
+        .r4-settings > ul .r4-opensubtitles-input::placeholder,
+        .r4-settings > ul input[type="text"]::placeholder,
+        .r4-settings > ul input[type="password"]::placeholder {
+            color: #888 !important;
+        }
+
+        .r4-settings > ul select {
+            cursor: pointer;
+        }
+
+        .r4-settings > ul select:focus,
+        .r4-settings > ul .r4-opensubtitles-input:focus,
+        .r4-settings > ul input[type="text"]:focus,
+        .r4-settings > ul input[type="password"]:focus {
+            border-color: #2e859e !important;
+        }
+
+        .r4-settings > ul form.r4-opensubtitles-key-form,
+        .r4-setting-opensubtitles-key form.r4-opensubtitles-key-form,
+        form.r4-opensubtitles-key-form {
+            display: flex !important;
+            flex-direction: column !important;
+            align-items: stretch !important;
+            width: 100% !important;
+            margin: 4px 0 !important;
+            box-sizing: border-box !important;
+            clear: both !important;
+        }
+
+        .r4-settings > ul form.r4-opensubtitles-key-form input.r4-opensubtitles-input,
+        .r4-setting-opensubtitles-key form.r4-opensubtitles-key-form input.r4-opensubtitles-input {
+            width: 100% !important;
+            max-width: 100% !important;
+            margin: 0 !important;
+            height: 30px !important;
+            padding: 5px 6px !important;
+            box-sizing: border-box !important;
+        }
+
+        /* Forms default to vertical stack */
+        .r4-settings > ul form,
+        .r4-setting form {
+            display: flex !important;
+            flex-direction: column !important;
+            align-items: stretch !important;
+            margin: 4px 0 !important;
+        }
+
+        .r4-settings > ul .r4-opensubtitles-button {
+            float: none !important;
+        }
+
+        /* Right-align all buttons inside the panel */
+        .r4-settings > ul button:not(.r4-flag-cell):not(.r4-panel-close):not(.r4-panel-reset):not(.r4-panel-pin):not(.r4-panel-recommend):not(.r4-panel-dev):not(.r4-hide-toggle-icon):not(.r4-hide-toggle-btn):not(.r4-delete-toggle-icon):not(.r4-recommend-toggle-icon):not(.r4-translate-targets-toggle):not(.r4-width-opt-btn),
+        .r4-settings > ul input[type="submit"],
+        .r4-settings > ul input[type="button"],
+        .r4-settings > ul .r4-opensubtitles-button:not(.r4-opensubtitles-auth-button),
+        .r4-custom-button-row button {
+            display: table !important;
+            width: auto !important;
+            height: auto !important;
+            margin: 6px 0 2px auto !important;
+            margin-left: auto !important;
+            margin-right: 0 !important;
+            align-self: flex-end !important;
+            padding: 5px 16px !important;
+            background: transparent !important;
+            color: #ddd !important;
+            border: 1px solid #2e859e !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
+            font: inherit !important;
+            font-size: 12px !important;
+            line-height: 1.4 !important;
+            text-transform: none !important;
+            text-align: center !important;
+            cursor: pointer;
+            transition: background-color .15s linear, color .15s linear;
+        }
+
+        .r4-custom-dummy-element.r4-custom-spacer {
+            height: 7px !important;
+            min-height: 7px !important;
+            margin: 2px 0 !important;
+            border: 0 !important;
+            background: transparent !important;
+            list-style: none !important;
+            box-sizing: border-box !important;
+        }
+
+        /* dev-only-css */
+        .r4-dev-move .r4-custom-dummy-element.r4-custom-spacer {
+            pointer-events: auto !important;
+            cursor: grab !important;
+            outline: 1px dashed rgba(46, 133, 158, .75) !important;
+            outline-offset: -1px;
+            background: rgba(46, 133, 158, .14) !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            min-height: 12px !important;
+            position: relative;
+        }
+
+        .r4-dev-move .r4-custom-dummy-element.r4-custom-spacer::before {
+            content: "— разделитель —";
+            font-size: 10px;
+            color: #4dc0e0;
+            opacity: 0.85;
+            pointer-events: none;
+            letter-spacing: .05em;
+        }
+        /* !dev-only-css */
+
+        .r4-custom-dummy-element.r4-custom-button-row {
+            display: flex !important;
+            justify-content: flex-end !important;
+            width: 100% !important;
+            padding: 4px 14px !important;
+            box-sizing: border-box !important;
+        }
+
+        .r4-settings > ul button:not(.r4-flag-cell):not(.r4-panel-close):not(.r4-panel-reset):not(.r4-panel-pin):not(.r4-panel-recommend):not(.r4-panel-dev):not(.r4-hide-toggle-icon):not(.r4-delete-toggle-icon):not(.r4-recommend-toggle-icon):not(.r4-translate-targets-toggle):not(.r4-width-opt-btn):hover,
+        .r4-settings > ul input[type="submit"]:hover,
+        .r4-settings > ul input[type="button"]:hover,
+        .r4-settings > ul .r4-opensubtitles-button:hover {
+            background: #2e859e !important;
+            color: #ddd !important;
+        }
+
+        .r4-settings > ul .r4-subtitles-langs label {
+            display: flex !important;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+
+        .r4-country-reset {
+            display: block !important;
+        }
+
+        .r4-settings > ul.hidden {
+            display: block !important;
+            visibility: hidden !important;
+            transform: translateX(100%);
+        }
+
+        .r4-settings > ul:before,
+        .r4-settings > ul:after {
+            display: none !important;
+        }
+
+        .r4-settings > ul *,
+        .r4-settings > ul a {
+            text-transform: none !important;
+        }
+
+        .r4-setting-submenu > ul {
+            background: #1a262d !important;
+            margin-left: -14px !important;
+            margin-right: -14px !important;
+        }
+
+        .r4-settings > ul > li,
+        .r4-setting-submenu > ul > li {
+            font-size: 12px !important;
+            font-weight: normal !important;
+            color: #ddd !important;
+            line-height: 1.4 !important;
+            white-space: normal !important;
+            text-align: left !important;
+        }
+
+        .r4-settings > ul > li:not(:first-child):not(.r4-statusbar),
+        .r4-setting-submenu > ul > li {
+            padding-left: 14px !important;
+        }
+
+        .r4-settings > ul:not(.r4-dev-hide-mode):not(.r4-dev-delete-mode) > li:not(:first-child):not(.r4-statusbar),
+        .r4-settings > ul:not(.r4-dev-hide-mode):not(.r4-dev-delete-mode):not(.r4-dev-recommend-mode) .r4-setting-submenu > ul > li {
+            padding-right: 14px !important;
+        }
+
+        .r4-setting-submenu > ul > li {
+            min-height: 0 !important;
+            padding-top: 4px !important;
+            padding-bottom: 4px !important;
+        }
+
+        .r4-settings > ul > li > .r4-setting-submenu > .r4-setting-text-block .r4-setting-label {
+            font-weight: bold;
+            font-size: 14px;
+            letter-spacing: .06em;
+            color: #ddd !important;
+        }
+        .r4-settings > ul > li > .r4-setting-submenu > .r4-setting-submenu-arrow {
+            color: #ddd !important;
+        }
+        .r4-settings > ul > li > .r4-setting-submenu:not(.r4-category-invalid):hover:not(:has(> ul:hover)) > .r4-setting-text-block .r4-setting-label,
+        .r4-settings > ul > li > .r4-setting-submenu:not(.r4-category-invalid).open > .r4-setting-text-block .r4-setting-label,
+        .r4-settings > ul > li > .r4-setting-submenu:not(.r4-category-invalid):has(> ul:not(.hidden)) > .r4-setting-text-block .r4-setting-label,
+        .r4-settings > ul > li > .r4-setting-submenu:not(.r4-category-invalid):hover:not(:has(> ul:hover)) > .r4-setting-submenu-arrow,
+        .r4-settings > ul > li > .r4-setting-submenu:not(.r4-category-invalid).open > .r4-setting-submenu-arrow,
+        .r4-settings > ul > li > .r4-setting-submenu:not(.r4-category-invalid):has(> ul:not(.hidden)) > .r4-setting-submenu-arrow {
+            color: #3c9ab5 !important;
+        }
+        .r4-settings > ul > li > .r4-setting-submenu.r4-category-invalid > .r4-setting-text-block .r4-setting-label,
+        .r4-settings > ul > li > .r4-setting-submenu.r4-category-invalid > .r4-setting-submenu-arrow {
+            color: #888 !important;
+            opacity: 1 !important;
+        }
+        .r4-settings > ul > li > .r4-setting-submenu.r4-category-invalid:hover:not(:has(> ul:hover)) > .r4-setting-text-block .r4-setting-label,
+        .r4-settings > ul > li > .r4-setting-submenu.r4-category-invalid.open > .r4-setting-text-block .r4-setting-label,
+        .r4-settings > ul > li > .r4-setting-submenu.r4-category-invalid:has(> ul:not(.hidden)) > .r4-setting-text-block .r4-setting-label,
+        .r4-settings > ul > li > .r4-setting-submenu.r4-category-invalid:hover:not(:has(> ul:hover)) > .r4-setting-submenu-arrow,
+        .r4-settings > ul > li > .r4-setting-submenu.r4-category-invalid.open > .r4-setting-submenu-arrow,
+        .r4-settings > ul > li > .r4-setting-submenu.r4-category-invalid:has(> ul:not(.hidden)) > .r4-setting-submenu-arrow {
+            color: #ddd !important;
+            opacity: 1 !important;
+        }
+        .r4-settings .r4-setting-label,
+        .r4-settings .r4-subtitles-setting-label,
+        .r4-settings .r4-translate-targets-label,
+        .r4-settings .r4-enhanced-check > .r4-check,
+        .r4-settings .r4-subtitles-langs > label {
+            color: #ddd;
+        }
+
+        .r4-settings > ul,
+        .r4-settings.r4-settings-portal > ul {
+            display: flex !important;
+            flex-direction: column !important;
+            padding: 0 !important;
+            padding-bottom: 0 !important;
+        }
+
+        .r4-settings > ul > li {
+            flex: none;
+        }
+
+        .r4-settings > ul > li:first-child {
+            position: sticky;
+            top: 0;
+            z-index: 2;
+            background: #060f13 !important;
+            height: 44px !important;
+            min-height: 44px !important;
+            box-sizing: border-box;
+            display: flex !important;
+            align-items: center;
+            padding: 0 14px !important;
+            margin: 0 !important;
+        }
+
+        .r4-settings > ul > li:first-child .r4-setting-header {
+            width: 100%;
+            display: flex !important;
+            align-items: center;
+            gap: 2px;
+            text-align: left !important;
+            padding-right: 0 !important;
+        }
+
+        .r4-panel-title {
+            display: inline-flex;
+            align-items: center;
+            font-family: system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+            font-size: 18px !important;
+            font-weight: 800;
+            color: #3c9ab5;
+            letter-spacing: .02em;
+            line-height: 44px;
+            margin-right: auto;
+            user-select: none;
+        }
+
+        .r4-panel-title-hd {
+            color: #ddd;
+        }
+
+        .r4-panel-title-rezko {
+            color: #3c9ab5;
+        }
+
+        .r4-panel-title-o {
+            position: relative !important;
+            top: 0.5px !important;
+            left: -2px !important;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 17px;
+            height: 17px;
+            margin-left: 0.5px;
+            color: #3c9ab5;
+            flex: none;
+        }
+
+        .r4-panel-title-logo-svg {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+
+        .r4-settings .r4-setting-header .r4-panel-close {
+            position: static !important;
+            top: auto;
+            right: auto;
+        }
+
+        .r4-settings > ul > li.r4-statusbar,
+        .r4-settings.r4-settings-portal > ul > li.r4-statusbar {
+            margin: auto 0 0 !important;
+            position: sticky !important;
+            bottom: 0 !important;
+            flex: 0 0 auto !important;
+            width: 100%;
+        }
+
+        .r4-statusbar {
+            position: sticky;
+            bottom: 0;
+            margin-top: auto !important;
+            z-index: 2;
+            display: flex !important;
+            align-items: center;
+            gap: 8px;
+            min-height: 30px !important;
+            box-sizing: border-box;
+            padding: 6px 14px !important;
+            background: #3e464c !important;
+            border-top: 1px solid #333;
+            font-size: 12px !important;
+            color: #999 !important;
+        }
+
+        .r4-statusbar-text {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .r4-statusbar-dot {
+            flex: none;
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #666;
+        }
+
+        .r4-statusbar-ok .r4-statusbar-dot {
+            background: #3fae5a;
+        }
+
+        .r4-statusbar-warn .r4-statusbar-dot {
+            background: #e0a526;
+        }
+
+        .r4-statusbar-error .r4-statusbar-dot {
+            background: #d9534f;
+        }
+
+        .r4-statusbar-error .r4-statusbar-text {
+            color: #ddd;
+        }
+
+        .r4-info {
+            font-size: 12px;
+            color: #999;
+            line-height: 1.5;
+        }
+
+        .r4-info-title {
+            font-weight: bold;
+            color: #ddd;
+        }
+
+        .r4-info-outdated {
+            margin-left: 6px;
+            font-weight: bold;
+            color: #4dc0e0;
+        }
+
+        .r4-info-links a.r4-info-update-blink {
+            animation: r4-blink 1s steps(2, start) infinite;
+            color: #4dc0e0 !important;
+            font-weight: bold;
+        }
+
+        @keyframes r4-blink {
+            to {
+                visibility: hidden;
+            }
+        }
+
+        .r4-info-version {
+            font-weight: normal;
+            color: #888;
+            margin-left: 6px;
+        }
+
+        .r4-info p {
+            margin: 6px 0;
+        }
+
+        .r4-info-list {
+            list-style: disc !important;
+            margin: 6px 0 8px 16px !important;
+            padding: 0 !important;
+        }
+
+        .r4-info-list li {
+            margin: 3px 0;
+            padding: 0 !important;
+            min-height: 0 !important;
+            color: #888;
+        }
+
+        .r4-info-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 14px;
+        }
+
+        .r4-info-links a {
+            color: #2e859e !important;
+            text-decoration: none !important;
+        }
+
+        .r4-info-links a:hover {
+            text-decoration: underline !important;
+        }
+
+        .r4-settings .r4-setting-header {
+            position: relative;
+            padding-right: 30px;
+        }
+
+        .r4-panel-close {
+            position: static;
+            width: 24px;
+            height: 28px;
+            flex: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 0 0 2px;
+            background: none;
+            border: 0;
+            color: #aaa;
+            line-height: 1;
+            cursor: pointer;
+            padding: 0;
+            transition: color .15s linear;
+        }
+
+        .r4-panel-close svg,
+        .r4-dev-modal-close svg {
+            display: block;
+            pointer-events: none;
+        }
+
+        .r4-panel-close:hover {
+            color: #ddd;
+        }
+
+        .r4-enhanced > .r4-tumbler,
+        .r4-enhanced .r4-setting-text-value {
+            display: none !important;
+        }
+
+        .r4-enhanced .r4-setting-text-block {
+            float: none !important;
+            display: block !important;
+            width: 100% !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        .r4-enhanced .r4-setting-label {
+            margin: 0 !important;
+            padding: 0 !important;
+            line-height: 1.4 !important;
+        }
+
+        .r4-enhanced:not(.r4-enhanced-check):not(.r4-custom-button-row):not(.r4-custom-spacer) {
+            position: relative;
+            display: block !important;
+            width: 100% !important;
+            box-sizing: border-box !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        .r4-settings .r4-enhanced-checkbox-group .r4-checkbox-group {
+            display: flex !important;
+            flex-wrap: wrap !important;
+            align-items: center !important;
+            gap: 4px 12px !important;
+            margin: 4px 0 0 !important;
+            padding: 0 !important;
+            line-height: 1.4 !important;
+            box-sizing: border-box !important;
+        }
+
+        .r4-settings .r4-enhanced-checkbox-group .r4-checkbox-group.r4-checkbox-group-grid-3 {
+            display: grid !important;
+            grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.16fr) minmax(0, 0.9fr) !important;
+            gap: 3px 5px !important;
+            margin: 4px 0 0 !important;
+            width: 100% !important;
+        }
+
+        .r4-settings .r4-enhanced-checkbox-group .r4-checkbox-group.r4-checkbox-group-grid-3 .r4-check.r4-checkbox-group-item {
+            display: flex !important;
+            align-items: center !important;
+            gap: 3px !important;
+            min-width: 0 !important;
+            padding: 2px 0 !important;
+            margin: 0 !important;
+            line-height: 1.25 !important;
+            overflow: hidden !important;
+            user-select: none;
+        }
+
+        .r4-settings .r4-enhanced-checkbox-group .r4-checkbox-group .r4-checkbox-group-icon {
+            width: 13px !important;
+            height: 13px !important;
+            min-width: 13px !important;
+            min-height: 13px !important;
+            flex: none !important;
+            display: block !important;
+            color: #3c9ab5 !important;
+            opacity: 1 !important;
+            pointer-events: none;
+        }
+
+        .r4-settings .r4-enhanced-checkbox-group .r4-checkbox-group.r4-checkbox-group-grid-3 .r4-check.r4-checkbox-group-item > span {
+            flex: 1 1 auto !important;
+            min-width: 0 !important;
+            font-size: 11px !important;
+            line-height: 1.25 !important;
+            overflow: hidden !important;
+            text-overflow: ellipsis !important;
+            white-space: nowrap !important;
+            overflow-wrap: normal !important;
+        }
+
+        .r4-settings .r4-enhanced-radio .r4-radio-group {
+            display: flex !important;
+            flex-wrap: wrap !important;
+            align-items: center !important;
+            gap: 2px 10px !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            line-height: 1.4 !important;
+            box-sizing: border-box !important;
+        }
+
+        .r4-settings .r4-enhanced-combo-group .r4-combo-group {
+            display: flex !important;
+            flex-wrap: wrap !important;
+            align-items: center !important;
+            gap: 4px 12px !important;
+            margin: 4px 0 0 !important;
+            padding: 0 !important;
+            line-height: 1.4 !important;
+            box-sizing: border-box !important;
+        }
+
+        .r4-settings .r4-enhanced-combo-group .r4-combo-group .r4-radio-group {
+            display: flex !important;
+            flex-wrap: wrap !important;
+            align-items: center !important;
+            gap: 2px 10px !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            line-height: 1.4 !important;
+            box-sizing: border-box !important;
+        }
+
+        .r4-settings .r4-enhanced-combo-group .r4-combo-group .r4-checkbox-group {
+            display: flex !important;
+            flex-wrap: wrap !important;
+            align-items: center !important;
+            gap: 4px 12px !important;
+            margin: 0 !important;
+            padding: 0 0 0 10px !important;
+            border-left: 1px solid #354248 !important;
+            line-height: 1.4 !important;
+            box-sizing: border-box !important;
+        }
+
+        .r4-enhanced:not(.r4-enhanced-check) > .r4-tooltip {
+            position: absolute !important;
+            top: 0;
+            right: 0;
+            float: none !important;
+        }
+
+        .r4-enhanced-check {
+            display: flex !important;
+            align-items: center !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            box-sizing: border-box !important;
+        }
+
+        .r4-settings > ul .r4-tooltip-icon {
+            display: inline-flex !important;
+            align-items: center;
+            justify-content: center;
+            width: 16px !important;
+            height: 16px !important;
+            box-sizing: border-box;
+            border: 1px solid currentColor !important;
+            border-radius: 50% !important;
+            background: none !important;
+            color: #999 !important;
+            font-size: 10px !important;
+            font-weight: normal !important;
+            font-style: normal;
+            line-height: 1 !important;
+            opacity: .7;
+            cursor: help;
+            transition: opacity .15s linear;
+        }
+
+        .r4-settings > ul .r4-tooltip:hover .r4-tooltip-icon {
+            opacity: 1;
+        }
+
+        .r4-panel-reset,
+        .r4-panel-recommend,
+        .r4-panel-pin {
+            position: static;
+            width: 28px;
+            height: 28px;
+            flex: none;
+            padding: 0;
+            background: none;
+            border: 0;
+            color: #aaa;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: color .15s linear, transform .3s ease;
+        }
+
+        .r4-panel-pin,
+        .r4-panel-pin:hover,
+        .r4-panel-pin:focus,
+        .r4-panel-pin:focus-visible,
+        .r4-panel-pin:active,
+        .r4-panel-pin.active,
+        .r4-panel-pin.active:hover,
+        .r4-panel-pin.active:focus,
+        .r4-panel-pin.active:focus-visible {
+            background: none !important;
+            background-color: transparent !important;
+            border: 0 !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
+            outline: none !important;
+            overflow: visible !important;
+        }
+
+        .r4-panel-pin svg {
+            overflow: visible;
+            transition: transform .2s ease;
+            transform: rotate(35deg);
+        }
+
+        .r4-panel-pin:hover {
+            color: #ddd;
+            transform: none !important;
+        }
+
+        .r4-panel-pin.active {
+            color: #4dc0e0 !important;
+        }
+
+        .r4-panel-pin.active svg {
+            transform: rotate(0deg);
+        }
+
+        .r4-panel-pin.active:hover {
+            color: #ddd !important;
+        }
+
+        .r4-panel-recommend:hover {
+            color: #ddd;
+        }
+
+        .r4-panel-recommend.has-recommended {
+            color: #4dc0e0;
+        }
+
+        .r4-panel-recommend.has-recommended:hover {
+            color: #ddd;
+        }
+
+        .r4-panel-recommend svg {
+            overflow: visible;
+        }
+
+        .r4-panel-recommend .r4-rec-spark-main {
+            transform-origin: 11px 13px;
+            animation: none;
+        }
+
+        .r4-panel-recommend .r4-rec-spark-a {
+            transform-origin: 18px 6px;
+            animation: none;
+        }
+
+        .r4-panel-recommend .r4-rec-spark-b {
+            transform-origin: 19px 17px;
+            animation: none;
+        }
+
+        body.r4-settings-active .r4-panel-recommend .r4-rec-spark-main {
+            animation: r4-rec-breathe 2.6s ease-in-out infinite;
+        }
+
+        body.r4-settings-active .r4-panel-recommend .r4-rec-spark-a {
+            animation: r4-rec-twinkle 2.2s ease-in-out infinite;
+        }
+
+        body.r4-settings-active .r4-panel-recommend .r4-rec-spark-b {
+            animation: r4-rec-twinkle 2.2s ease-in-out 1.1s infinite;
+        }
+
+        .r4-panel-recommend.r4-applied .r4-rec-spark-main {
+            animation: r4-rec-pop .6s ease forwards;
+            color: #4dc0e0;
+        }
+
+        @keyframes r4-rec-breathe {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+        }
+
+        @keyframes r4-rec-twinkle {
+            0%, 100% { opacity: .45; transform: scale(.85); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+
+        @keyframes r4-rec-pop {
+            0% { transform: scale(1) rotate(0deg); }
+            45% { transform: scale(1.28) rotate(22deg); }
+            100% { transform: scale(1) rotate(0deg); }
+        }
+
+        .r4-setting-submenu > ul > li.r4-item-hidden,
+        .r4-settings > ul > li.r4-item-hidden {
+            display: none !important;
+        }
+
+        /* dev-only-css */
+        .r4-panel-reset.r4-panel-dev {
+            right: auto;
+        }
+        .r4-dev-only {
+            display: none !important;
+        }
+        .r4-dev-move ~ * .r4-dev-only,
+        .r4-settings:has(.r4-dev-move) .r4-dev-only {
+            display: flex !important;
+        }
+        .r4-panel-dev.active {
+        }
+        .r4-dev-move .r4-setting-submenu {
+            user-select: none;
+        }
+        .r4-dev-move .r4-setting-submenu > ul:not(.hidden) {
+            min-height: 28px !important;
+        }
+        .r4-dev-move .r4-setting-submenu.r4-dev-drop-target {
+            outline: 1px dashed #4dc0e0 !important;
+            background: rgba(77, 192, 224, 0.08) !important;
+        }
+        .r4-dev-move .r4-setting-submenu > ul > li {
+            cursor: grab;
+            outline: 1px dashed rgba(46, 133, 158, .6);
+            outline-offset: -2px;
+            user-select: none;
+        }
+        .r4-dev-move .r4-setting-submenu > ul > li * {
+            pointer-events: none;
+        }
+        .r4-dev-move .r4-setting-submenu > ul > li.r4-dev-drop-before {
+            border-top: 2px solid #4dc0e0 !important;
+        }
+        .r4-dev-move .r4-setting-submenu > ul > li.r4-dev-drop-after {
+            border-bottom: 2px solid #4dc0e0 !important;
+        }
+        .r4-dev-move .r4-dev-dragging {
+            opacity: .4;
+        }
+        .r4-dev-text-editor [contenteditable="true"],
+        .r4-dev-text-editor .r4-setting-text,
+        .r4-dev-text-editor .r4-setting-text-block strong {
+            outline: 1px dashed rgba(46, 204, 113, .75) !important;
+            outline-offset: 1px !important;
+            cursor: text !important;
+            user-select: text !important;
+            -webkit-user-select: text !important;
+            min-width: 14px;
+            display: inline-block;
+        }
+        .r4-dev-text-editor [contenteditable="true"]:hover,
+        .r4-dev-text-editor .r4-setting-text:hover,
+        .r4-dev-text-editor .r4-setting-text-block strong:hover {
+            background: rgba(46, 204, 113, .18) !important;
+        }
+        .r4-dev-text-editor [contenteditable="true"]:focus {
+            outline: 1px solid #2ecc71 !important;
+            background: rgba(46, 204, 113, .28) !important;
+        }
+        /* !dev-only-css */
+
+        /* Custom Radio Buttons styling per spec */
+        .r4-custom-radio-row {
+            box-sizing: border-box;
+        }
+        .r4-custom-radio-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 4px 0;
+            font-size: 12px;
+            color: #888;
+            cursor: pointer;
+            user-select: none;
+            margin: 0;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+        .r4-custom-radio-item:hover,
+        .r4-custom-radio-item:has(input[type="radio"]:checked),
+        .r4-custom-radio-item input[type="radio"]:checked ~ span {
+            color: #888;
+        }
+        .r4-dev-modal-dialog .r4-custom-radio-item,
+        .r4-dev-modal-dialog .r4-custom-radio-item:hover,
+        .r4-dev-modal-dialog .r4-custom-radio-item:has(input[type="radio"]:checked),
+        .r4-dev-modal-dialog .r4-custom-radio-item input[type="radio"]:checked ~ span {
+            color: #dbe2e6;
+        }
+
+        /* Content-size full-width stepped slider with ticks below */
+        .r4-cs-slider-wrap {
+            --r4-cs-inset-l: 0px;
+            --r4-cs-inset-r: 0px;
+            width: 100%;
+            margin: 6px 0 2px;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .r4-width-opt-btn {
+            appearance: none;
+            -webkit-appearance: none;
+            font: inherit;
+            margin: 0;
+            box-sizing: border-box;
+            cursor: pointer;
+            outline: none;
+        }
+        .r4-cs-range {
+            -webkit-appearance: none;
+            appearance: none;
+            display: block;
+            width: 100% !important;
+            height: 3px;
+            margin: 5px 0 6px !important;
+            padding: 0 !important;
+            border: 0 !important;
+            border-radius: 2px;
+            background: linear-gradient(to right, #2e859e 0%, #2e859e var(--r4-cs-pct, 14.2857%), #2d3c44 var(--r4-cs-pct, 14.2857%), #2d3c44 100%);
+            cursor: pointer;
+            outline: none;
+            box-sizing: border-box;
+        }
+        .r4-cs-range::-webkit-slider-runnable-track {
+            height: 3px;
+            background: transparent;
+            border: 0;
+        }
+        .r4-cs-range::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 12px;
+            height: 12px;
+            margin-top: -4.5px;
+            border-radius: 50%;
+            background: #2e859e;
+            border: 2px solid #ddd;
+            box-sizing: border-box;
+            cursor: pointer;
+            transition: transform .12s ease, background-color .12s ease;
+        }
+        .r4-cs-range:hover::-webkit-slider-thumb {
+            background: #3aa2bf;
+            transform: scale(1.12);
+        }
+        .r4-cs-range::-moz-range-track {
+            height: 3px;
+            background: transparent;
+            border: 0;
+        }
+        .r4-cs-range::-moz-range-thumb {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #2e859e;
+            border: 2px solid #ddd;
+            box-sizing: border-box;
+            cursor: pointer;
+            transition: transform .12s ease, background-color .12s ease;
+        }
+        .r4-cs-range:hover::-moz-range-thumb {
+            background: #3aa2bf;
+            transform: scale(1.12);
+        }
+        .r4-cs-ticks-row {
+            position: relative;
+            width: 100%;
+            height: 17px;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .r4-cs-tick-btn {
+            position: absolute;
+            top: 0;
+            background: transparent;
+            border: 0;
+            padding: 0 2px;
+            color: #666;
+            font-size: 12px !important;
+            line-height: 17px !important;
+            white-space: nowrap;
+            text-align: center;
+            transition: color .12s ease;
+        }
+        .r4-cs-tick-btn.is-first {
+            left: 0;
+            padding: 0;
+            text-align: left;
+        }
+        .r4-cs-tick-btn.is-last {
+            right: 0;
+            padding: 0;
+            text-align: right;
+        }
+        .r4-cs-tick-btn:hover {
+            color: #888;
+        }
+        .r4-cs-tick-btn.is-active,
+        .r4-cs-tick-btn.is-active:hover {
+            color: #ddd;
+        }
+
+        /* Dropdown options: NO background for active/checked option; strictly #2e859e on hover */
+        select,
+        .r4-select,
+        .r4-dev-input select {
+            color-scheme: dark;
+            accent-color: #2e859e !important;
+        }
+        select option,
+        .r4-select option {
+            background-color: #1a262d !important;
+            background: #1a262d !important;
+            color: #888 !important;
+        }
+        select option:checked,
+        .r4-select option:checked {
+            background-color: #1a262d !important;
+            background: #1a262d !important;
+            color: #888 !important;
+        }
+        select option:hover,
+        select option:focus:hover,
+        .r4-select option:hover,
+        .r4-select option:focus:hover {
+            background: #2e859e !important;
+            background-color: #2e859e !important;
+            color: #888 !important;
+        }
+        .r4-dev-input option {
+            background-color: #1a262d !important;
+            background: #1a262d !important;
+            color: #dbe2e6 !important;
+        }
+        .r4-dev-input option:checked {
+            background-color: #1a262d !important;
+            background: #1a262d !important;
+            color: #ffffff !important;
+        }
+        .r4-dev-input option:hover,
+        .r4-dev-input option:focus:hover {
+            background: #2e859e !important;
+            background-color: #2e859e !important;
+            color: #ffffff !important;
+        }
+
+        /* dev-only-css */
+        /* Mode: Hide elements from panel */
+        .r4-dev-hide-mode .r4-setting-submenu > ul > li,
+        .r4-dev-hide-mode > li:has(.r4-setting-submenu) {
+            position: relative;
+            padding-right: 32px !important;
+        }
+        .r4-hide-toggle-icon {
+            display: none !important;
+            position: absolute;
+            right: 8px;
+            top: 8px;
+            background: transparent !important;
+            border: 0 !important;
+            outline: none !important;
+            box-shadow: none !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            cursor: pointer;
+            z-index: 10;
+            color: #999 !important;
+            line-height: 1 !important;
+            transition: color .15s ease, transform .15s ease;
+        }
+        .r4-hide-toggle-icon:hover {
+            color: #2e859e !important;
+            transform: scale(1.2);
+        }
+        .r4-dev-hide-mode .r4-hide-toggle-icon {
+            display: inline-flex !important;
+            align-items: center;
+            justify-content: center;
+        }
+        .r4-setting-submenu > ul > li.r4-item-hidden,
+        .r4-settings > ul > li.r4-item-hidden {
+            display: none !important;
+        }
+        .r4-dev-hide-mode .r4-setting-submenu > ul > li.r4-item-hidden,
+        .r4-settings > ul.r4-dev-hide-mode > li.r4-item-hidden {
+            display: block !important;
+            opacity: 0.45;
+            filter: grayscale(0.8);
+            background: rgba(231, 76, 60, 0.08) !important;
+            border: 1px dashed rgba(231, 76, 60, 0.45) !important;
+        }
+        .r4-dev-hide-mode .r4-setting-submenu > ul > li.r4-item-hidden .r4-hide-toggle-icon,
+        .r4-dev-hide-mode > li.r4-item-hidden > .r4-hide-toggle-icon {
+            color: #e74c3c !important;
+        }
+        .r4-dev-hide-mode .r4-setting-submenu > ul > li.r4-item-hidden .r4-hide-toggle-icon:hover,
+        .r4-dev-hide-mode > li.r4-item-hidden > .r4-hide-toggle-icon:hover {
+            color: #ff6b6b !important;
+        }
+        .r4-dev-unhide-btn:hover {
+            color: #fff !important;
+            text-decoration: underline;
+        }
+        /* Mode: Delete elements from panel */
+        .r4-dev-delete-mode .r4-setting-submenu > ul > li,
+        .r4-dev-delete-mode > li:has(.r4-setting-submenu) {
+            position: relative;
+            padding-right: 32px !important;
+            cursor: pointer;
+        }
+        .r4-dev-delete-mode .r4-setting-submenu > ul > li:hover,
+        .r4-dev-delete-mode > li:has(.r4-setting-submenu):hover {
+            outline: 1px dashed rgba(231, 76, 60, 0.75) !important;
+            background: rgba(231, 76, 60, 0.12) !important;
+        }
+        .r4-dev-move .r4-setting-submenu > ul > li button {
+            pointer-events: none;
+        }
+        .r4-delete-toggle-icon {
+            display: none !important;
+            position: absolute;
+            right: 8px;
+            top: 8px;
+            background: transparent !important;
+            border: 0 !important;
+            outline: none !important;
+            box-shadow: none !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            cursor: pointer;
+            z-index: 10;
+            color: #e74c3c !important;
+            font-size: 13px;
+            line-height: 1 !important;
+            transition: color .15s ease, transform .15s ease;
+        }
+        .r4-delete-toggle-icon:hover {
+            color: #ff6b6b !important;
+            transform: scale(1.2);
+        }
+        .r4-dev-delete-mode .r4-delete-toggle-icon {
+            display: inline-flex !important;
+            align-items: center;
+            justify-content: center;
+        }
+        /* Mode: Recommend element states in panel */
+        .r4-dev-recommend-mode .r4-setting-submenu > ul > li {
+            position: relative;
+            padding-right: 32px !important;
+        }
+        .r4-dev-recommend-mode .r4-enhanced:not(.r4-enhanced-check) > .r4-tooltip {
+            right: 28px;
+        }
+        .r4-recommend-toggle-icon {
+            display: none !important;
+            position: absolute;
+            right: 8px;
+            top: 8px;
+            background: transparent !important;
+            border: 0 !important;
+            outline: none !important;
+            box-shadow: none !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            cursor: pointer;
+            z-index: 10;
+            color: #999 !important;
+            line-height: 1 !important;
+            transition: color .15s ease, transform .15s ease;
+        }
+        .r4-recommend-toggle-icon:hover {
+            color: #f5b041 !important;
+            transform: scale(1.2);
+        }
+        .r4-dev-recommend-mode .r4-recommend-toggle-icon {
+            display: inline-flex !important;
+            align-items: center;
+            justify-content: center;
+        }
+        .r4-dev-recommend-mode .r4-setting-submenu > ul > li.r4-item-recommended {
+            background: rgba(245, 176, 65, 0.08) !important;
+            outline: 1px dashed rgba(245, 176, 65, 0.55) !important;
+            outline-offset: -2px;
+        }
+        .r4-dev-recommend-mode .r4-setting-submenu > ul > li.r4-item-recommended > .r4-recommend-toggle-icon {
+            color: #f5b041 !important;
+        }
+        .r4-dev-modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: transparent !important;
+            z-index: 2147483640 !important;
+            pointer-events: none;
+            box-sizing: border-box;
+            backdrop-filter: none !important;
+            -webkit-backdrop-filter: none !important;
+        }
+        .r4-dev-modal-dialog {
+            position: fixed;
+            top: 60px;
+            right: 40px;
+            background: rgba(21, 34, 40, 0.98);
+            border: 1px solid #2e859e;
+            border-radius: 8px;
+            width: 580px;
+            max-width: calc(100vw - 40px);
+            max-height: calc(100vh - 80px);
+            overflow-y: auto;
+            color: #dbe2e6;
+            font-family: var(--r4-site-font, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif);
+            font-size: 13px;
+            box-shadow: 0 16px 45px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(46, 133, 158, 0.4);
+            display: flex;
+            flex-direction: column;
+            pointer-events: auto;
+            z-index: 2147483647 !important;
+            backdrop-filter: none !important;
+            -webkit-backdrop-filter: none !important;
+        }
+        .r4-dev-modal-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 16px;
+            border-bottom: 1px solid #23343c;
+            background: #111b20;
+            cursor: move;
+            user-select: none;
+        }
+        .r4-dev-modal-head:active {
+            cursor: grabbing;
+        }
+        .r4-dev-modal-title {
+            font-size: 15px;
+            font-weight: 600;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .r4-dev-modal-close {
+            width: 28px;
+            height: 28px;
+            flex: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: none;
+            border: 0;
+            color: #8899a6;
+            line-height: 1;
+            cursor: pointer;
+            padding: 0;
+            transition: color .15s linear;
+        }
+        .r4-dev-modal-close:hover { color: #fff; }
+        .r4-dev-tabs {
+            display: flex;
+            gap: 4px;
+            padding: 8px 18px;
+            background: #0d161a;
+            border-bottom: 1px solid #23343c;
+        }
+        .r4-dev-tab {
+            background: transparent;
+            border: 1px solid transparent;
+            color: #8c9da6;
+            font-size: 12px;
+            font-weight: 500;
+            padding: 6px 14px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all .15s ease;
+        }
+        .r4-dev-tab:hover {
+            color: #dbe2e6;
+            background: #142228;
+        }
+        .r4-dev-tab.active {
+            background: #2e859e;
+            color: #ffffff;
+            border-color: #2e859e;
+            font-weight: 600;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+        }
+        .r4-dev-modal-body {
+            padding: 16px 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .r4-dev-tab-content {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .r4-dev-section {
+            background: #0f191d;
+            border: 1px solid #23343c;
+            border-radius: 6px;
+            padding: 12px 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .r4-dev-section-title {
+            font-size: 13px;
+            font-weight: 600;
+            color: #4dc0e0;
+            margin-bottom: 2px;
+        }
+        .r4-dev-cb-label {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+            color: #eee;
+            user-select: none;
+            font-size: 13px;
+        }
+        .r4-dev-rule-inputs {
+            display: grid;
+            grid-template-columns: 1fr 1fr auto;
+            gap: 8px;
+            align-items: center;
+        }
+        .r4-dev-input {
+            background: #091013;
+            border: 1px solid #2a3c45;
+            border-radius: 4px;
+            color: #fff;
+            padding: 6px 10px;
+            font-size: 12px;
+            font-family: monospace;
+            outline: none;
+            box-sizing: border-box;
+            width: 100%;
+        }
+        .r4-dev-input:focus {
+            border-color: #2e859e;
+        }
+        .r4-dev-btn,
+        a.r4-dev-btn,
+        a.r4-dev-btn:visited {
+            width: auto !important;
+            background: #2e859e;
+            border: 0;
+            border-radius: 4px;
+            color: #ffffff !important;
+            padding: 7px 12px;
+            font-size: 12px;
+            font-weight: 500;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: background .15s;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            text-decoration: none !important;
+            box-sizing: border-box;
+            line-height: normal;
+        }
+        .r4-dev-btn:hover,
+        a.r4-dev-btn:hover {
+            background: #3aa2bf;
+            color: #ffffff !important;
+        }
+        .r4-setting-submenu > ul.r4-category-content-disabled {
+            pointer-events: auto !important;
+        }
+        .r4-settings > ul > li > .r4-setting-submenu.r4-category-tile-disabled:not(.r4-category-invalid) > .r4-setting-text-block .r4-setting-label,
+        .r4-settings > ul > li > .r4-setting-submenu.r4-category-tile-disabled:not(.r4-category-invalid) > .r4-setting-submenu-arrow {
+            opacity: 0.52 !important;
+        }
+        .r4-settings > ul > li > .r4-setting-submenu.r4-category-invalid > .r4-setting-text-block .r4-setting-label,
+        .r4-settings > ul > li > .r4-setting-submenu.r4-category-invalid > .r4-setting-submenu-arrow {
+            color: #888 !important;
+            opacity: 1 !important;
+        }
+        .r4-settings > ul > li > .r4-setting-submenu.r4-category-invalid:hover:not(:has(> ul:hover)) > .r4-setting-text-block .r4-setting-label,
+        .r4-settings > ul > li > .r4-setting-submenu.r4-category-invalid.open > .r4-setting-text-block .r4-setting-label,
+        .r4-settings > ul > li > .r4-setting-submenu.r4-category-invalid:has(> ul:not(.hidden)) > .r4-setting-text-block .r4-setting-label,
+        .r4-settings > ul > li > .r4-setting-submenu.r4-category-invalid:hover:not(:has(> ul:hover)) > .r4-setting-submenu-arrow,
+        .r4-settings > ul > li > .r4-setting-submenu.r4-category-invalid.open > .r4-setting-submenu-arrow,
+        .r4-settings > ul > li > .r4-setting-submenu.r4-category-invalid:has(> ul:not(.hidden)) > .r4-setting-submenu-arrow {
+            color: #ddd !important;
+            opacity: 1 !important;
+        }
+        .r4-settings > ul:not(.r4-dev-move):not(.r4-dev-text-editor):not(.r4-dev-hide-mode):not(.r4-dev-delete-mode):not(.r4-dev-recommend-mode) .r4-setting-submenu > ul.r4-category-content-disabled > li,
+        .r4-settings > ul:not(.r4-dev-move):not(.r4-dev-text-editor):not(.r4-dev-hide-mode):not(.r4-dev-delete-mode):not(.r4-dev-recommend-mode) .r4-setting-submenu > ul.r4-category-content-disabled > * {
+            opacity: 0.42 !important;
+            filter: grayscale(0.55) !important;
+            pointer-events: none !important;
+            user-select: none !important;
+        }
+        .r4-settings > ul:not(.r4-dev-move):not(.r4-dev-text-editor):not(.r4-dev-hide-mode):not(.r4-dev-delete-mode):not(.r4-dev-recommend-mode) .r4-setting-submenu > ul.r4-category-content-disabled > li *,
+        .r4-settings > ul:not(.r4-dev-move):not(.r4-dev-text-editor):not(.r4-dev-hide-mode):not(.r4-dev-delete-mode):not(.r4-dev-recommend-mode) .r4-setting-submenu > ul.r4-category-content-disabled > * * {
+            pointer-events: none !important;
+        }
+        .r4-statusbar-warn .r4-statusbar-text {
+            color: #4dc0e0;
+        }
+        .r4-dev-rules-list {
+            max-height: 130px;
+            overflow-y: auto;
+            border: 1px solid #23343c;
+            border-radius: 4px;
+            background: #091013;
+            padding: 6px 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            font-family: monospace;
+            font-size: 11px;
+        }
+        .r4-dev-rule-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            padding: 3px 6px;
+            background: #142025;
+            border-radius: 3px;
+            color: #b0c0c8;
+        }
+        .r4-dev-rule-text {
+            word-break: break-all;
+            flex: 1;
+        }
+        .r4-dev-rule-del {
+            background: none;
+            border: 0;
+            color: #e74c3c;
+            cursor: pointer;
+            font-size: 14px;
+            padding: 0 4px;
+        }
+        .r4-dev-rule-del:hover { color: #ff6b6b; }
+        .r4-dev-guide {
+            font-size: 11px;
+            color: #8c9da6;
+            line-height: 1.5;
+            background: #0a1215;
+            border: 1px dashed #24353e;
+            border-radius: 4px;
+            padding: 8px 10px;
+            max-height: 220px;
+            overflow-y: auto;
+        }
+        .r4-dev-guide strong { color: #dbe2e6; }
+        .r4-dev-guide code {
+            color: #4dc0e0;
+            background: #152228;
+            padding: 1px 4px;
+            border-radius: 3px;
+            font-family: monospace;
+        }
+        /* !dev-only-css */
+        .r4-setting-submenu-arrow {
+            width: 15px !important;
+            height: 15px !important;
+            margin-right: 0 !important;
+            background-size: 15px 15px !important;
+            background-position: center !important;
+            background-repeat: no-repeat !important;{{expr1}}
+            color: #ddd;
+            transition: transform .2s ease, color .15s linear !important;
+        }
+        .r4-setting-submenu.open > .r4-setting-submenu-arrow,
+        .r4-setting-submenu:not(:has(> ul.hidden)) > .r4-setting-submenu-arrow {
+            transform: rotate(0deg) !important;
+        }
+        .r4-setting-submenu > ul.hidden,
+        .r4-custom-dummy-element .r4-setting-submenu > ul.hidden {
+            display: none !important;
+        }
+        .r4-custom-dummy-element > .r4-setting-submenu > ul {
+            clear: both !important;
+            margin: 8px -14px 0 !important;
+            display: block;
+        }
+        .r4-custom-dummy-element > .r4-setting-submenu > ul:not(.hidden) {
+            display: block !important;
+            min-height: 28px !important;
+        }
+        .r4-custom-dummy-element.r4-category-open > .r4-setting-submenu > .r4-setting-submenu-arrow {
+            transform: rotate(0deg) !important;
+        }
+        /* dev-only-css */
+        .r4-dev-publish-btn {
+            background: #2e859e;
+            border: 0;
+            border-radius: 4px;
+            color: #fff;
+            padding: 7px 12px;
+            font-size: 12px;
+            font-weight: 500;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            transition: background .15s;
+            white-space: nowrap;
+            text-decoration: none;
+            box-sizing: border-box;
+            line-height: normal;
+        }
+        .r4-dev-publish-btn:hover { background: #3aa2bf; color: #fff; }
+        /* !dev-only-css */
+        .r4-panel-reset:not(.r4-panel-pin):not(.r4-panel-recommend):hover {
+            color: #ddd;
+            transform: rotate(-90deg);
+        }
+
+        .r4-enhanced-check .r4-tooltip-icon {
+            margin: 0 0 0 6px;
+        }
+
+        .r4-settings .r4-setting-header a {
+            color: #ddd !important;
+            text-decoration: none !important;
+        }
+
+        .r4-enhanced-check > .r4-setting-text-block {
+            display: none !important;
+        }
+
+        .r4-settings .r4-check,
+        .r4-check {
+            display: flex !important;
+            align-items: center !important;
+            gap: 4px !important;
+            cursor: pointer;
+            margin: 0 !important;
+            padding: 0 !important;
+            border: 0 !important;
+            min-height: 0 !important;
+            height: auto !important;
+            font-size: 12px !important;
+            font-weight: normal !important;
+            line-height: 1.4 !important;
+            vertical-align: middle !important;
+            box-sizing: border-box !important;
+        }
+        .r4-settings .r4-check > span,
+        .r4-check > span {
+            margin: 0 !important;
+            padding: 0 !important;
+            line-height: 1.4 !important;
+            font-size: 12px !important;
+        }
+        .r4-check.r4-checkbox-group-item {
+            color: #888;
+        }
+        .r4-check.r4-checkbox-group-item:hover,
+        .r4-check.r4-checkbox-group-item:has(input[type="checkbox"]:checked),
+        .r4-check.r4-checkbox-group-item input[type="checkbox"]:checked ~ span {
+            color: #888;
+        }
+
+        .r4-check.is-disabled,
+        .r4-check input:disabled {
+            opacity: .45;
+            cursor: default !important;
+        }
+
+        .r4-check.is-disabled input:disabled {
+            opacity: 1;
+        }
+
+        .r4-select {
+            display: block;
+            width: 100%;
+            box-sizing: border-box;
+            margin: 4px 0 2px;
+            padding: 5px 6px;
+            background: #1a1a1a;
+            color: #ddd;
+            border: 1px solid #444;
+            font: inherit;
+            font-size: 12px;
+            cursor: pointer;
+        }
+
+        .r4-select:focus,
+        .r4-select:focus-visible {
+            outline: none !important;
+            box-shadow: none !important;
+            border-color: #2e859e;
+        }
+
+        .r4-settings button:focus,
+        .r4-settings button:focus-visible,
+        .r4-settings input:focus,
+        .r4-settings input:focus-visible,
+        .r4-settings select:focus,
+        .r4-settings select:focus-visible,
+        .r4-settings label:focus,
+        .r4-settings label:focus-visible,
+        .r4-settings a:focus,
+        .r4-settings a:focus-visible,
+        .r4-settings-portal button:focus,
+        .r4-settings-portal button:focus-visible,
+        .r4-settings-portal input:focus,
+        .r4-settings-portal input:focus-visible,
+        .r4-settings-portal select:focus,
+        .r4-settings-portal select:focus-visible,
+        .r4-settings-portal label:focus,
+        .r4-settings-portal label:focus-visible,
+        .r4-setting input:focus,
+        .r4-setting input:focus-visible,
+        .r4-setting button:focus,
+        .r4-setting button:focus-visible,
+        .r4-setting select:focus,
+        .r4-setting select:focus-visible,
+        .r4-subtitles-list-wrapper button:focus,
+        .r4-subtitles-list-wrapper button:focus-visible,
+        .r4-subtitles-list-wrapper input:focus,
+        .r4-subtitles-list-wrapper input:focus-visible,
+        .r4-subtitles-list-wrapper select:focus,
+        .r4-subtitles-list-wrapper select:focus-visible,
+        .r4-subtitles-list-wrapper .r4-subtitles-item:focus,
+        .r4-subtitles-list-wrapper .r4-subtitles-item:focus-visible,
+        .r4-subtitles-list-wrapper .r4-subs-head-button:focus,
+        .r4-subtitles-list-wrapper .r4-subs-head-button:focus-visible {
+            outline: none !important;
+            outline-offset: 0 !important;
+            box-shadow: none !important;
+        }
+
+        .r4-select option,
+        .r4-settings select option,
+        .r4-settings .r4-select option {
+            background-color: #1a262d;
+            color: #888;
+            padding: 4px 8px;
+        }
+        .r4-select option:checked,
+        .r4-settings select option:checked,
+        .r4-settings .r4-select option:checked {
+            color: #888;
+        }
+
+        .r4-dropdown-item,
+        .r4-select-item,
+        .r4-custom-select-item {
+            background-color: transparent;
+            color: #888;
+            cursor: pointer;
+            transition: background .12s, color .12s;
+        }
+
+        .r4-dropdown-item:hover,
+        .r4-select-item:hover,
+        .r4-custom-select-item:hover {
+            background-color: #2e859e !important;
+            color: #888 !important;
+        }
+
+        /* Flag grids: bare flags with gaps, names only in tooltips */
+        .r4-flag-grid {
+            display: grid !important;
+            grid-template-columns: repeat(10, minmax(0, 1fr)) !important;
+            gap: 8px 6px !important;
+            margin: 10px 0 !important;
+        }
+
+        .r4-flag-grid .r4-flag {
+            width: 100% !important;
+            height: auto !important;
+            aspect-ratio: 3 / 2;
+        }
+
+        .r4-flag-cell {
+            appearance: none;
+            background: none !important;
+            border: 0 !important;
+            padding: 0 !important;
+        }
+
+        .r4-flag-cell .r4-flag {
+            transition: transform .15s ease, outline-color .15s linear;
+            outline: 2px solid transparent;
+            outline-offset: 1px;
+        }
+
+        .r4-flag-cell:hover .r4-flag {
+            transform: scale(1.12);
+        }
+
+        /* !css */
+        

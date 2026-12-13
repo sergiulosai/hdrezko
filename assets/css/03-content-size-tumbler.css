@@ -1,0 +1,488 @@
+
+
+        /* css */
+
+        /* Content Size Tumbler */
+        .r4-tumbler-content-size .r4-tumbler-point:nth-child(1) {
+            border-width: 8px;
+        }
+        .r4-tumbler-content-size .r4-tumbler-point:nth-child(2) {
+            border-width: 7px;
+        }
+        .r4-tumbler-content-size .r4-tumbler-point:nth-child(3) {
+            border-width: 6px;
+        }
+        .r4-tumbler-content-size .r4-tumbler-point:nth-child(4) {
+            border-width: 5px;
+        }
+        .r4-tumbler-content-size .r4-tumbler-point:nth-child(5) {
+            border-width: 4px;
+        }
+
+        /* Content Sizes */
+
+        /* Mobile */
+
+        body.r4-content-size-mobile {
+            min-width: 0 !important;
+        }
+        @media screen {
+            body.r4-content-size-mobile {
+                min-width: 0 !important;
+            }
+        }
+        body.r4-content-size-mobile .glory,
+        body.r4-content-size-mobile .b-footer__left {
+            width: auto !important;
+            min-width: 0;
+            max-width: 580px !important;
+        }
+        body.r4-content-size-mobile .b-wrapper,
+        html body.r4-content-size-mobile #main.b-wrapper,
+        html body.r4-content-size-mobile .b-container.b-wrapper,
+        html body.r4-content-size-mobile #top-head .b-tophead,
+        html body.r4-content-size-mobile #top-head .b-tophead.b-wrapper,
+        html body.r4-content-size-mobile .b-tophead_wrapper .b-tophead,
+        html body.r4-content-size-mobile #top-nav .b-topnav,
+        html body.r4-content-size-mobile #top-nav .b-topnav.b-wrapper,
+        html body.r4-content-size-mobile .b-topnav_wrapper .b-topnav {
+            width: 100% !important;
+            min-width: 0 !important;
+            max-width: 580px !important;
+            margin-left: auto !important;
+            margin-right: auto !important;
+            box-sizing: border-box !important;
+        }
+        body.r4-content-size-mobile #wrapper,
+        body.r4-content-size-mobile #main:not(.b-wrapper),
+        body.r4-content-size-mobile .b-container:not(.b-wrapper) {
+            width: 100% !important;
+            min-width: 0 !important;
+            max-width: 100% !important;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            box-sizing: border-box !important;
+            float: none !important;
+        }
+        body.r4-content-size-mobile .b-content__columns,
+        body.r4-content-size-mobile .b-content__main,
+        body.r4-content-size-mobile .b-post,
+        body.r4-content-size-mobile .b-post__columns,
+        body.r4-content-size-mobile .b-player,
+        body.r4-content-size-mobile #player {
+            width: 100% !important;
+            min-width: 0 !important;
+            max-width: 100% !important;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+            box-sizing: border-box !important;
+            float: none !important;
+        }
+        body.r4-content-size-mobile .b-content__main > div {
+            max-width: 100% !important;
+            min-width: 0 !important;
+            box-sizing: border-box !important;
+        }
+        body.r4-content-size-mobile:not(.r4-player-full-page) .b-player,
+        body.r4-content-size-mobile:not(.r4-player-full-page) #player {
+            overflow-x: hidden !important;
+        }
+        body.r4-content-size-mobile:not(.r4-player-full-page):not(.r4-fullscreen) .b-player #cdnplayer-container,
+        body.r4-content-size-mobile:not(.r4-player-full-page):not(.r4-fullscreen) #player #cdnplayer-container,
+        body.r4-content-size-mobile:not(.r4-player-full-page):not(.r4-fullscreen) #cdnplayer-container {
+            width: 100% !important;
+            height: auto !important;
+            min-width: 0 !important;
+            min-height: 0 !important;
+            max-width: 100% !important;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            box-sizing: border-box !important;
+            overflow: hidden !important;
+        }
+        body.r4-content-size-mobile:not(.r4-player-full-page):not(.r4-fullscreen) .b-player #cdnplayer:not(:fullscreen):not(:-webkit-full-screen),
+        body.r4-content-size-mobile:not(.r4-player-full-page):not(.r4-fullscreen) #player #cdnplayer:not(:fullscreen):not(:-webkit-full-screen),
+        body.r4-content-size-mobile:not(.r4-player-full-page):not(.r4-fullscreen) #cdnplayer:not(:fullscreen):not(:-webkit-full-screen) {
+            position: relative !important;
+            width: 100% !important;
+            height: auto !important;
+            aspect-ratio: var(--r4-mobile-player-ratio, 16 / 9) !important;
+            min-width: 0 !important;
+            min-height: 0 !important;
+            max-width: 100% !important;
+            box-sizing: border-box !important;
+            overflow: hidden !important;
+        }
+        body.r4-content-size-mobile:not(.r4-player-full-page):not(.r4-fullscreen):not(.r4-player-scale-0-75-x):not(.r4-player-scale-1-5-x):not(.r4-player-scale-2-0-x):not(.r4-player-scale-auto) #cdnplayer #oframecdnplayer:not(:fullscreen):not(:-webkit-full-screen),
+        body.r4-content-size-mobile:not(.r4-player-full-page):not(.r4-fullscreen):not(.r4-player-scale-0-75-x):not(.r4-player-scale-1-5-x):not(.r4-player-scale-2-0-x):not(.r4-player-scale-auto) #oframecdnplayer:not(:fullscreen):not(:-webkit-full-screen) {
+            position: absolute !important;
+            top: 0 !important;
+            left: 0 !important;
+            width: 100% !important;
+            height: 100% !important;
+            min-width: 0 !important;
+            min-height: 0 !important;
+            max-width: 100% !important;
+            max-height: 100% !important;
+            box-sizing: border-box !important;
+        }
+        body.r4-content-size-mobile:not(.r4-player-full-page):not(.r4-fullscreen) #cdnplayer video,
+        body.r4-content-size-mobile:not(.r4-player-full-page):not(.r4-fullscreen) #oframecdnplayer video {
+            width: 100% !important;
+            height: 100% !important;
+            min-width: 0 !important;
+            min-height: 0 !important;
+            max-width: 100% !important;
+            max-height: 100% !important;
+            box-sizing: border-box !important;
+        }
+        body.r4-content-size-mobile .r4-trailers__block,
+        body.r4-content-size-mobile .r4-trailers__list,
+        body.r4-content-size-mobile .r4-trailer__item,
+        body.r4-content-size-mobile .b-translators__block,
+        body.r4-content-size-mobile #translators-list,
+        body.r4-content-size-mobile .b-translators__list,
+        body.r4-content-size-mobile .r4-subtitles-list-wrapper,
+        body.r4-content-size-mobile .r4-player-statusbar,
+        body.r4-content-size-mobile #simple-seasons-tabs,
+        body.r4-content-size-mobile #simple-episodes-tabs,
+        body.r4-content-size-mobile .b-simple_seasons__list,
+        body.r4-content-size-mobile .b-simple_episodes__list,
+        body.r4-content-size-mobile .b-translator__item,
+        body.r4-content-size-mobile .r4-subtitles-item {
+            max-width: 100% !important;
+            min-width: 0 !important;
+            box-sizing: border-box !important;
+        }
+        body.r4-content-size-mobile.r4-player-cover:not(.r4-playing) .r4-player-top-bar {
+            padding: 10px;
+        }
+        body.r4-content-size-mobile.r4-player-cover.r4-hide-info .r4-player-top-bar-heading {
+            width: calc(100% - 70px - 10px);
+        }
+        body.r4-content-size-mobile.r4-player-cover.r4-hide-info:not(.r4-playing) .r4-player-top-bar-cover {
+            width: 70px;
+        }
+        body.r4-content-size-mobile .b-tophead-right {
+            width: auto;
+        }
+        body.r4-content-size-mobile .b-tophead__subscribe-dropdown-inner {
+            display: none;
+        }
+        body.r4-content-size-mobile .b-theme__switcher > .tumbler__wrapper {
+            margin-left: 0;
+        }
+        body.r4-content-size-mobile .b-topnav__item {
+            margin-right: 10px;
+        }
+        body.r4-content-size-mobile .i-sprt.dropdwn {
+            display: none;
+        }
+        body.r4-content-size-mobile .b-search__form:not(.focused) {
+            width: 25px;
+            right: 30px
+        }
+        body.r4-content-size-mobile .b-tophead__logo {
+            scale: none !important;
+            left: 0 !important;
+        }
+        body.r4-content-size-mobile .b-footer__menu_item {
+            padding-right: 20px;
+        }
+        body.r4-content-size-mobile .b-content__filters_types {
+            margin-top: 20px;
+            float: left;
+        }
+        body.r4-content-size-mobile .b-favorites_content__sidebar {
+            float: none;
+        }
+        body.r4-content-size-mobile .b-newest_slider_wrapper {
+            display: none;
+        }
+        body.r4-content-size-mobile .b-collections__newest {
+            display: none;
+        }
+
+        body.r4-content-size-mobile .b-tophead-right > * {
+            width: auto;
+            overflow: visible;
+        }
+
+        /* 960px */
+
+        body.r4-content-size-default {
+            min-width: 960px !important;
+        }
+
+        body.r4-content-size-default .glory,
+        body.r4-content-size-default .b-newest_slider_wrapper,
+        body.r4-content-size-default .b-wrapper {
+            width: auto !important;
+            min-width: 960px;
+            max-width: 960px;
+            box-sizing: border-box !important;
+        }
+        body.r4-content-size-default .b-content__columns,
+        body.r4-content-size-default .b-content__main,
+        body.r4-content-size-default .b-content__main > div,
+        body.r4-content-size-default .b-post,
+        body.r4-content-size-default .b-post__columns,
+        body.r4-content-size-default .b-player,
+        body.r4-content-size-default #player {
+            max-width: 100% !important;
+            min-width: 0 !important;
+            box-sizing: border-box !important;
+        }
+        body.r4-content-size-default:not(.r4-player-full-page) .b-player,
+        body.r4-content-size-default:not(.r4-player-full-page) #player {
+            overflow-x: hidden !important;
+        }
+        body.r4-content-size-default:not(.r4-player-full-page):not(.r4-fullscreen) .b-player #cdnplayer-container,
+        body.r4-content-size-default:not(.r4-player-full-page):not(.r4-fullscreen) #player #cdnplayer-container,
+        body.r4-content-size-default:not(.r4-player-full-page):not(.r4-fullscreen) #cdnplayer-container {
+            width: 100% !important;
+            height: auto !important;
+            min-width: 0 !important;
+            min-height: 0 !important;
+            max-width: 100% !important;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            box-sizing: border-box !important;
+            overflow: hidden !important;
+        }
+        body.r4-content-size-default:not(.r4-player-full-page):not(.r4-fullscreen) .b-player #cdnplayer:not(:fullscreen):not(:-webkit-full-screen),
+        body.r4-content-size-default:not(.r4-player-full-page):not(.r4-fullscreen) #player #cdnplayer:not(:fullscreen):not(:-webkit-full-screen),
+        body.r4-content-size-default:not(.r4-player-full-page):not(.r4-fullscreen) #cdnplayer:not(:fullscreen):not(:-webkit-full-screen) {
+            position: relative !important;
+            width: 100% !important;
+            height: auto !important;
+            aspect-ratio: var(--r4-mobile-player-ratio, 16 / 9) !important;
+            min-width: 0 !important;
+            min-height: 0 !important;
+            max-width: 100% !important;
+            box-sizing: border-box !important;
+            overflow: hidden !important;
+        }
+        body.r4-content-size-default:not(.r4-player-full-page):not(.r4-fullscreen):not(.r4-player-scale-0-75-x):not(.r4-player-scale-1-5-x):not(.r4-player-scale-2-0-x):not(.r4-player-scale-auto) #cdnplayer #oframecdnplayer:not(:fullscreen):not(:-webkit-full-screen),
+        body.r4-content-size-default:not(.r4-player-full-page):not(.r4-fullscreen):not(.r4-player-scale-0-75-x):not(.r4-player-scale-1-5-x):not(.r4-player-scale-2-0-x):not(.r4-player-scale-auto) #oframecdnplayer:not(:fullscreen):not(:-webkit-full-screen) {
+            position: absolute !important;
+            top: 0 !important;
+            left: 0 !important;
+            width: 100% !important;
+            height: 100% !important;
+            min-width: 0 !important;
+            min-height: 0 !important;
+            max-width: 100% !important;
+            max-height: 100% !important;
+            box-sizing: border-box !important;
+            overflow: hidden !important;
+        }
+        body.r4-content-size-default:not(.r4-player-full-page):not(.r4-fullscreen) #cdnplayer video,
+        body.r4-content-size-default:not(.r4-player-full-page):not(.r4-fullscreen) #oframecdnplayer video {
+            width: 100% !important;
+            height: 100% !important;
+            min-width: 0 !important;
+            min-height: 0 !important;
+            max-width: 100% !important;
+            max-height: 100% !important;
+            box-sizing: border-box !important;
+        }
+        body.r4-content-size-default:not(.r4-player-full-page):not(.r4-fullscreen) .r4-player-top-bar,
+        body.r4-content-size-default:not(.r4-player-full-page):not(.r4-fullscreen) .r4-player-inline-controls {
+            max-width: 100% !important;
+            box-sizing: border-box !important;
+            overflow: hidden !important;
+        }
+        body.r4-content-size-default .r4-trailers__block,
+        body.r4-content-size-default .r4-trailers__list,
+        body.r4-content-size-default .r4-trailer__item,
+        body.r4-content-size-default .b-translators__block,
+        body.r4-content-size-default #translators-list,
+        body.r4-content-size-default .b-translators__list,
+        body.r4-content-size-default .r4-subtitles-list-wrapper,
+        body.r4-content-size-default .r4-player-statusbar,
+        body.r4-content-size-default #simple-seasons-tabs,
+        body.r4-content-size-default #simple-episodes-tabs,
+        body.r4-content-size-default .b-simple_seasons__list,
+        body.r4-content-size-default .b-simple_episodes__list,
+        body.r4-content-size-default .b-translator__item,
+        body.r4-content-size-default .r4-subtitles-item {
+            max-width: 100% !important;
+            min-width: 0 !important;
+            box-sizing: border-box !important;
+        }
+
+        /* 1280px */
+
+        body.r4-content-size-wide .glory,
+        body.r4-content-size-wide .b-newest_slider_wrapper,
+        body.r4-content-size-wide .b-wrapper {
+            width: auto !important;
+            min-width: 960px;
+            max-width: 1280px;
+        }
+
+        /* 1440px */
+
+        body.r4-content-size-ultrawide .glory,
+        body.r4-content-size-ultrawide .b-newest_slider_wrapper,
+        body.r4-content-size-ultrawide .b-wrapper {
+            width: auto !important;
+            min-width: 960px;
+            max-width: 1440px;
+        }
+
+        /* 1600px */
+
+        body.r4-content-size-ultraultrawide .glory,
+        body.r4-content-size-ultraultrawide .b-newest_slider_wrapper,
+        body.r4-content-size-ultraultrawide .b-wrapper {
+            width: auto !important;
+            min-width: 960px;
+            max-width: 1600px;
+        }
+
+        /* 1920px */
+
+        body.r4-content-size-fhd .glory,
+        body.r4-content-size-fhd .b-newest_slider_wrapper,
+        body.r4-content-size-fhd .b-wrapper {
+            width: auto !important;
+            min-width: 960px;
+            max-width: 1920px;
+        }
+
+        /* 2560px */
+
+        body.r4-content-size-qhd .glory,
+        body.r4-content-size-qhd .b-newest_slider_wrapper,
+        body.r4-content-size-qhd .b-wrapper {
+            width: auto !important;
+            min-width: 960px;
+            max-width: 2560px;
+        }
+
+        /* 100% */
+
+        body.r4-content-size-full .glory,
+        body.r4-content-size-full .b-newest_slider_wrapper,
+        body.r4-content-size-full .b-wrapper {
+            width: auto !important;
+            min-width: 960px;
+        }
+
+        /* Wide content sizes (> 960px): ensure player container fills available content width even when tiles-layout is off */
+        body:is(.r4-content-size-wide, .r4-content-size-ultrawide, .r4-content-size-ultraultrawide, .r4-content-size-fhd, .r4-content-size-qhd, .r4-content-size-full) .b-content__columns,
+        body:is(.r4-content-size-wide, .r4-content-size-ultrawide, .r4-content-size-ultraultrawide, .r4-content-size-fhd, .r4-content-size-qhd, .r4-content-size-full) .b-content__main,
+        body:is(.r4-content-size-wide, .r4-content-size-ultrawide, .r4-content-size-ultraultrawide, .r4-content-size-fhd, .r4-content-size-qhd, .r4-content-size-full) .b-content__main > div,
+        body:is(.r4-content-size-wide, .r4-content-size-ultrawide, .r4-content-size-ultraultrawide, .r4-content-size-fhd, .r4-content-size-qhd, .r4-content-size-full) .b-post,
+        body:is(.r4-content-size-wide, .r4-content-size-ultrawide, .r4-content-size-ultraultrawide, .r4-content-size-fhd, .r4-content-size-qhd, .r4-content-size-full) .b-post__columns,
+        body:is(.r4-content-size-wide, .r4-content-size-ultrawide, .r4-content-size-ultraultrawide, .r4-content-size-fhd, .r4-content-size-qhd, .r4-content-size-full) .b-player,
+        body:is(.r4-content-size-wide, .r4-content-size-ultrawide, .r4-content-size-ultraultrawide, .r4-content-size-fhd, .r4-content-size-qhd, .r4-content-size-full) #player {
+            max-width: 100% !important;
+            min-width: 0 !important;
+            box-sizing: border-box !important;
+        }
+        body:not(.r4-tiles-layout):not(.r4-player-full-page):not(.r4-fullscreen):is(.r4-content-size-wide, .r4-content-size-ultrawide, .r4-content-size-ultraultrawide, .r4-content-size-fhd, .r4-content-size-qhd, .r4-content-size-full) .b-player,
+        body:not(.r4-tiles-layout):not(.r4-player-full-page):not(.r4-fullscreen):is(.r4-content-size-wide, .r4-content-size-ultrawide, .r4-content-size-ultraultrawide, .r4-content-size-fhd, .r4-content-size-qhd, .r4-content-size-full) #player {
+            width: 100% !important;
+            overflow-x: hidden !important;
+        }
+        body:not(.r4-tiles-layout):not(.r4-player-full-page):not(.r4-fullscreen):is(.r4-content-size-wide, .r4-content-size-ultrawide, .r4-content-size-ultraultrawide, .r4-content-size-fhd, .r4-content-size-qhd, .r4-content-size-full) .b-player #cdnplayer-container,
+        body:not(.r4-tiles-layout):not(.r4-player-full-page):not(.r4-fullscreen):is(.r4-content-size-wide, .r4-content-size-ultrawide, .r4-content-size-ultraultrawide, .r4-content-size-fhd, .r4-content-size-qhd, .r4-content-size-full) #player #cdnplayer-container,
+        body:not(.r4-tiles-layout):not(.r4-player-full-page):not(.r4-fullscreen):is(.r4-content-size-wide, .r4-content-size-ultrawide, .r4-content-size-ultraultrawide, .r4-content-size-fhd, .r4-content-size-qhd, .r4-content-size-full) #cdnplayer-container {
+            width: 100% !important;
+            height: auto !important;
+            min-width: 0 !important;
+            min-height: 0 !important;
+            max-width: 100% !important;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            box-sizing: border-box !important;
+            overflow: hidden !important;
+        }
+        body:not(.r4-tiles-layout):not(.r4-player-full-page):not(.r4-fullscreen):is(.r4-content-size-wide, .r4-content-size-ultrawide, .r4-content-size-ultraultrawide, .r4-content-size-fhd, .r4-content-size-qhd, .r4-content-size-full) .b-player #cdnplayer:not(:fullscreen):not(:-webkit-full-screen),
+        body:not(.r4-tiles-layout):not(.r4-player-full-page):not(.r4-fullscreen):is(.r4-content-size-wide, .r4-content-size-ultrawide, .r4-content-size-ultraultrawide, .r4-content-size-fhd, .r4-content-size-qhd, .r4-content-size-full) #player #cdnplayer:not(:fullscreen):not(:-webkit-full-screen),
+        body:not(.r4-tiles-layout):not(.r4-player-full-page):not(.r4-fullscreen):is(.r4-content-size-wide, .r4-content-size-ultrawide, .r4-content-size-ultraultrawide, .r4-content-size-fhd, .r4-content-size-qhd, .r4-content-size-full) #cdnplayer:not(:fullscreen):not(:-webkit-full-screen) {
+            position: relative !important;
+            width: 100% !important;
+            height: auto !important;
+            aspect-ratio: var(--r4-mobile-player-ratio, 16 / 9) !important;
+            min-width: 0 !important;
+            min-height: 0 !important;
+            max-width: 100% !important;
+            box-sizing: border-box !important;
+            overflow: hidden !important;
+        }
+        body:not(.r4-tiles-layout):not(.r4-player-full-page):not(.r4-fullscreen):not(.r4-player-scale-0-75-x):not(.r4-player-scale-1-5-x):not(.r4-player-scale-2-0-x):not(.r4-player-scale-auto):is(.r4-content-size-wide, .r4-content-size-ultrawide, .r4-content-size-ultraultrawide, .r4-content-size-fhd, .r4-content-size-qhd, .r4-content-size-full) #cdnplayer #oframecdnplayer:not(:fullscreen):not(:-webkit-full-screen),
+        body:not(.r4-tiles-layout):not(.r4-player-full-page):not(.r4-fullscreen):not(.r4-player-scale-0-75-x):not(.r4-player-scale-1-5-x):not(.r4-player-scale-2-0-x):not(.r4-player-scale-auto):is(.r4-content-size-wide, .r4-content-size-ultrawide, .r4-content-size-ultraultrawide, .r4-content-size-fhd, .r4-content-size-qhd, .r4-content-size-full) #oframecdnplayer:not(:fullscreen):not(:-webkit-full-screen) {
+            position: absolute !important;
+            top: 0 !important;
+            left: 0 !important;
+            width: 100% !important;
+            height: 100% !important;
+            min-width: 0 !important;
+            min-height: 0 !important;
+            max-width: 100% !important;
+            max-height: 100% !important;
+            box-sizing: border-box !important;
+            overflow: hidden !important;
+        }
+        body:not(.r4-tiles-layout):not(.r4-player-full-page):not(.r4-fullscreen):is(.r4-content-size-wide, .r4-content-size-ultrawide, .r4-content-size-ultraultrawide, .r4-content-size-fhd, .r4-content-size-qhd, .r4-content-size-full) #cdnplayer video,
+        body:not(.r4-tiles-layout):not(.r4-player-full-page):not(.r4-fullscreen):is(.r4-content-size-wide, .r4-content-size-ultrawide, .r4-content-size-ultraultrawide, .r4-content-size-fhd, .r4-content-size-qhd, .r4-content-size-full) #oframecdnplayer video {
+            width: 100% !important;
+            height: 100% !important;
+            min-width: 0 !important;
+            min-height: 0 !important;
+            max-width: 100% !important;
+            max-height: 100% !important;
+            box-sizing: border-box !important;
+        }
+
+        /* Newest Slider */
+
+        .b-newest_slider_wrapper {
+            margin: auto
+        }
+
+        /* Prevent fixed 960px minimum width from overflowing narrow viewports (e.g. 580px) */
+        @media screen and (max-width: 960px) {
+            body.r4-content-size-default,
+            body.r4-content-size-wide,
+            body.r4-content-size-ultrawide,
+            body.r4-content-size-ultraultrawide,
+            body.r4-content-size-fhd,
+            body.r4-content-size-qhd,
+            body.r4-content-size-full {
+                min-width: 0 !important;
+            }
+            body.r4-content-size-default .glory,
+            body.r4-content-size-default .b-newest_slider_wrapper,
+            body.r4-content-size-default .b-wrapper,
+            body.r4-content-size-wide .glory,
+            body.r4-content-size-wide .b-newest_slider_wrapper,
+            body.r4-content-size-wide .b-wrapper,
+            body.r4-content-size-ultrawide .glory,
+            body.r4-content-size-ultrawide .b-newest_slider_wrapper,
+            body.r4-content-size-ultrawide .b-wrapper,
+            body.r4-content-size-ultraultrawide .glory,
+            body.r4-content-size-ultraultrawide .b-newest_slider_wrapper,
+            body.r4-content-size-ultraultrawide .b-wrapper,
+            body.r4-content-size-fhd .glory,
+            body.r4-content-size-fhd .b-newest_slider_wrapper,
+            body.r4-content-size-fhd .b-wrapper,
+            body.r4-content-size-qhd .glory,
+            body.r4-content-size-qhd .b-newest_slider_wrapper,
+            body.r4-content-size-qhd .b-wrapper,
+            body.r4-content-size-full .glory,
+            body.r4-content-size-full .b-newest_slider_wrapper,
+            body.r4-content-size-full .b-wrapper {
+                min-width: 0 !important;
+            }
+        }
+
+        /* !css */
+
+        

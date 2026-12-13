@@ -1,0 +1,336 @@
+
+        /* css */
+        body.r4-translator-flags .b-translator__item > img {
+            display: inline-block !important;
+            vertical-align: middle;
+            margin: -2px 5px 0 0 !important;
+            float: none !important;
+            flex: none;
+        }
+        body.r4-style-translators.r4-translator-flags .b-translator__item > img,
+        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-translator-flags .b-translator__item > img {
+            margin: 0 !important;
+        }
+        body.r4-style-translators:not(.r4-translator-flags) .b-translator__item > img:not(.r4-translator-flag),
+        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default):not(.r4-translator-flags) .b-translator__item > img:not(.r4-translator-flag) {
+            flex: none;
+            margin: 0 !important;
+            vertical-align: middle;
+        }
+        body.r4-translator-flags-hidden .b-translator__item img,
+        body.r4-translator-flags-hidden .b-translator__item .r4-translator-flag {
+            display: none !important;
+        }
+        body.r4-style-translators .b-translator__item .b-prem_translator,
+        body.r4-style-translators .b-translator__item.b-prem_translator::before,
+        body.r4-style-translators .b-translator__item .b-prem_translator::before {
+            display: none !important;
+        }
+        body.r4-style-translators .b-translator__item:has(.b-prem_translator),
+        body.r4-style-translators .b-translator__item.b-prem_translator {
+            color: #eebaff !important;
+            background-image: none !important;
+        }
+        body.r4-premium-translator .b-simple_season__item,
+        body.r4-premium-translator .b-simple_season__item::after,
+        body.r4-premium-translator .b-simple_season__item *,
+        body.r4-premium-translator .b-simple_season__item.active,
+        body.r4-premium-translator .b-simple_season__item:hover,
+        body.r4-premium-translator.r4-mark-watched-seasons .b-simple_season__item.r4-watched:not(.active),
+        body.r4-premium-translator.r4-mark-watched-seasons:not(.b-theme__template__night) .b-simple_season__item.r4-watched:not(.active),
+        body.r4-premium-translator .b-simple_episode__item,
+        body.r4-premium-translator .b-simple_episode__item::after,
+        body.r4-premium-translator .b-simple_episode__item *,
+        body.r4-premium-translator .b-simple_episode__item.active,
+        body.r4-premium-translator .b-simple_episode__item:hover,
+        body.r4-premium-translator.r4-mark-watched-episodes .b-simple_episode__item.r4-watched:not(.active),
+        body.r4-premium-translator.r4-mark-watched-episodes:not(.b-theme__template__night) .b-simple_episode__item.r4-watched:not(.active),
+        body.r4-premium-translator .r4-subtitles-list .r4-subtitles-item,
+        body.r4-premium-translator .r4-subtitles-list .r4-subtitles-item.active,
+        body.r4-premium-translator .r4-subtitles-list .r4-subtitles-item:hover,
+        body.r4-premium-translator .r4-subtitles-list .r4-subtitles-item *:not(.r4-flag-unknown) {
+            color: #eebaff !important;
+        }
+        .b-translator__item > .r4-translator-flag.r4-flag-unknown {
+            display: none !important;
+            flex: none;
+        }
+        body.r4-translator-flags .b-translator__item > .r4-translator-flag.r4-flag-unknown {
+            display: inline-flex !important;
+            margin: 0 5px 0 0 !important;
+            flex: none;
+        }
+        body.r4-style-translators.r4-translator-flags .b-translator__item > .r4-translator-flag.r4-flag-unknown,
+        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-translator-flags .b-translator__item > .r4-translator-flag.r4-flag-unknown {
+            margin: 0 !important;
+        }
+        .b-translator__item > img.r4-translator-flag {
+            display: none !important;
+            width: 16px !important;
+            height: 16px !important;
+            max-width: none !important;
+            flex: none;
+            vertical-align: text-bottom;
+        }
+        .b-translator__item > img.r4-translator-flag.r4-flag-fallback,
+        .r4-subtitles-item-flag.r4-flag-fallback {
+            height: 11px !important;
+            margin: 2.5px 0 !important;
+            object-fit: cover;
+        }
+        body:not(.r4-style-translators):is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default).r4-translator-flags .b-translator__item > img.r4-translator-flag.r4-flag-fallback {
+            margin: 2.5px 5px 2.5px 0 !important;
+        }
+        body.r4-translator-flags .b-translator__item > img.r4-translator-flag {
+            display: inline-block !important;
+        }
+        body.r4-translators-block.r4-square-translators:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #translators-list.b-translators__list,
+        body.r4-translators-block.r4-square-translators:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #translators-list:not(.b-translators__block),
+        body.r4-translators-block.r4-square-translators:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) .b-translators__list {
+            display: flex !important;
+            flex-direction: row !important;
+            flex-wrap: wrap !important;
+            justify-content: flex-start !important;
+            align-items: flex-start !important;
+            align-content: flex-start !important;
+            gap: 5px !important;
+            width: 100% !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            list-style: none !important;
+        }
+        body.r4-translators-block.r4-square-translators:not(.r4-style-translators):is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #translators-list.b-translators__list,
+        body.r4-translators-block.r4-square-translators:not(.r4-style-translators):is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #translators-list:not(.b-translators__block),
+        body.r4-translators-block.r4-square-translators:not(.r4-style-translators):is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) .b-translators__list {
+            gap: var(--r4-native-tile-gap-y, 5px) var(--r4-native-tile-gap-x, 5px) !important;
+        }
+        body.r4-square-translators :is(#translators-list.b-translators__list, .b-translators__list)::before,
+        body.r4-square-translators :is(#translators-list.b-translators__list, .b-translators__list)::after,
+        body.r4-square-translators :is(#translators-list.b-translators__list, .b-translators__list) > br {
+            content: none !important;
+            display: none !important;
+        }
+        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-square-translators #player > .b-translators__block {
+            width: var(--r4-tile-w, 233px) !important;
+            max-width: var(--r4-tile-w, 233px) !important;
+        }
+        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-square-translators #player > .b-translators__block > .b-rgstats__help {
+            max-width: 100%;
+            white-space: normal;
+        }
+        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-square-translators #player > .b-translators__block > #translators-list.b-translators__list,
+        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-square-translators #player > .b-translators__block > .b-translators__list,
+        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-square-translators #translators-list.b-translators__list,
+        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-square-translators .b-translators__list {
+            flex-direction: row !important;
+            flex-wrap: wrap !important;
+            justify-content: flex-start !important;
+            align-items: flex-start !important;
+            align-content: flex-start !important;
+            width: 100% !important;
+        }
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators .b-translators__block #translators-list li.b-translator__item:not(.r4-toggle-translators-button),
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators .b-translators__block .b-translator__item:not(.r4-toggle-translators-button),
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators #translators-list .b-translator__item:not(.r4-toggle-translators-button),
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators .b-translators__list .b-translator__item:not(.r4-toggle-translators-button),
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators .b-translator__item:not(.r4-toggle-translators-button) {
+            position: relative !important;
+            float: none !important;
+            flex: 0 0 auto !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            align-self: flex-start !important;
+            gap: 0 !important;
+            width: var(--r4-tile-h, 30px) !important;
+            min-width: var(--r4-tile-h, 30px) !important;
+            max-width: var(--r4-tile-h, 30px) !important;
+            height: var(--r4-tile-h, 30px) !important;
+            min-height: 0 !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            font-size: 0 !important;
+            line-height: 0 !important;
+            text-align: center !important;
+            text-indent: 0 !important;
+            overflow: hidden !important;
+            box-sizing: border-box !important;
+        }
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators:not(.r4-style-translators):is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) .b-translators__block #translators-list li.b-translator__item:not(.r4-toggle-translators-button),
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators:not(.r4-style-translators):is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #translators-list .b-translator__item:not(.r4-toggle-translators-button),
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators:not(.r4-style-translators):is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) .b-translators__list .b-translator__item:not(.r4-toggle-translators-button),
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators:not(.r4-style-translators):is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) .b-translator__item:not(.r4-toggle-translators-button) {
+            width: var(--r4-native-tile-h, var(--r4-tile-h, 30px)) !important;
+            min-width: var(--r4-native-tile-h, var(--r4-tile-h, 30px)) !important;
+            max-width: var(--r4-native-tile-h, var(--r4-tile-h, 30px)) !important;
+            height: var(--r4-native-tile-h, var(--r4-tile-h, 30px)) !important;
+            padding: 0 !important;
+        }
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators .b-translator__item:not(.r4-toggle-translators-button)::before,
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators .b-translator__item:not(.r4-toggle-translators-button)::after {
+            content: none !important;
+            display: none !important;
+        }
+        body.r4-square-translators .b-translator__item:not(.r4-toggle-translators-button) > .r4-translator-label,
+        body.r4-square-translators .b-translator__item:not(.r4-toggle-translators-button) > .b-prem_translator {
+            display: none !important;
+        }
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators .b-translator__item:not(.r4-toggle-translators-button) > img,
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators.r4-translator-flags .b-translator__item:not(.r4-toggle-translators-button) > img,
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators:not(.r4-translator-flags) .b-translator__item:not(.r4-toggle-translators-button) > img,
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators.r4-translator-flags-hidden .b-translator__item:not(.r4-toggle-translators-button) > img,
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators.r4-translator-flags-hidden .b-translator__item:not(.r4-toggle-translators-button) > img.r4-translator-flag {
+            display: block !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            float: none !important;
+            flex: none !important;
+        }
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators .b-translator__item:not(.r4-toggle-translators-button) > .r4-translator-flag.r4-flag-unknown,
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators.r4-translator-flags .b-translator__item:not(.r4-toggle-translators-button) > .r4-translator-flag.r4-flag-unknown,
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators:not(.r4-translator-flags) .b-translator__item:not(.r4-toggle-translators-button) > .r4-translator-flag.r4-flag-unknown,
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators.r4-translator-flags-hidden .b-translator__item:not(.r4-toggle-translators-button) > .r4-translator-flag.r4-flag-unknown {
+            display: inline-flex !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            flex: none !important;
+        }
+        html body.r4-square-trailers.r4-square-trailers.r4-square-trailers.r4-square-trailers .r4-trailers__list .r4-trailer__item {
+            position: relative !important;
+            flex: 0 0 auto !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            gap: 0 !important;
+            width: var(--r4-tile-h, 30px) !important;
+            min-width: var(--r4-tile-h, 30px) !important;
+            max-width: var(--r4-tile-h, 30px) !important;
+            height: var(--r4-tile-h, 30px) !important;
+            min-height: 0 !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            font-size: 0 !important;
+            line-height: 0 !important;
+            text-align: center !important;
+            overflow: hidden !important;
+            box-sizing: border-box !important;
+        }
+        html body.r4-square-trailers.r4-square-trailers.r4-square-trailers.r4-square-trailers:not(.r4-style-translators) .r4-trailers__list .r4-trailer__item {
+            width: var(--r4-native-tile-h, var(--r4-tile-h, 30px)) !important;
+            min-width: var(--r4-native-tile-h, var(--r4-tile-h, 30px)) !important;
+            max-width: var(--r4-native-tile-h, var(--r4-tile-h, 30px)) !important;
+            height: var(--r4-native-tile-h, var(--r4-tile-h, 30px)) !important;
+            padding: 0 !important;
+        }
+        body.r4-square-trailers .r4-trailers__list .r4-trailer__item > .r4-trailer__label,
+        body.r4-square-trailers .r4-trailers__list .r4-trailer__item > .r4-trailer__actions {
+            display: none !important;
+        }
+        html body.r4-square-trailers.r4-square-trailers.r4-square-trailers.r4-square-trailers .r4-trailers__list .r4-trailer__item > img.r4-trailer-flag,
+        html body.r4-square-trailers.r4-square-trailers.r4-square-trailers.r4-square-trailers.r4-translator-flags .r4-trailers__list .r4-trailer__item > img.r4-trailer-flag,
+        html body.r4-square-trailers.r4-square-trailers.r4-square-trailers.r4-square-trailers:not(.r4-translator-flags) .r4-trailers__list .r4-trailer__item > img.r4-trailer-flag,
+        html body.r4-square-trailers.r4-square-trailers.r4-square-trailers.r4-square-trailers.r4-translator-flags-hidden .r4-trailers__list .r4-trailer__item > img.r4-trailer-flag {
+            display: block !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            flex: none !important;
+        }
+        html body.r4-square-trailers.r4-square-trailers.r4-square-trailers.r4-square-trailers .r4-trailers__list .r4-trailer__item > .r4-trailer-flag.r4-flag-unknown,
+        html body.r4-square-trailers.r4-square-trailers.r4-square-trailers.r4-square-trailers.r4-translator-flags .r4-trailers__list .r4-trailer__item > .r4-trailer-flag.r4-flag-unknown,
+        html body.r4-square-trailers.r4-square-trailers.r4-square-trailers.r4-square-trailers:not(.r4-translator-flags) .r4-trailers__list .r4-trailer__item > .r4-trailer-flag.r4-flag-unknown,
+        html body.r4-square-trailers.r4-square-trailers.r4-square-trailers.r4-square-trailers.r4-translator-flags-hidden .r4-trailers__list .r4-trailer__item > .r4-trailer-flag.r4-flag-unknown {
+            display: inline-flex !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            flex: none !important;
+        }
+        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-square-subtitles #player > .r4-subtitles-list-wrapper.r4-subs-tiles {
+            width: var(--r4-tile-w, 233px) !important;
+            max-width: var(--r4-tile-w, 233px) !important;
+        }
+        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-square-subtitles .r4-subs-tiles .r4-subtitles-list {
+            flex-direction: row !important;
+            flex-wrap: wrap !important;
+            justify-content: flex-start !important;
+            align-items: flex-start !important;
+            align-content: flex-start !important;
+            width: 100% !important;
+        }
+        html body.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item {
+            position: relative !important;
+            flex: 0 0 auto !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            align-self: flex-start !important;
+            gap: 0 !important;
+            width: var(--r4-tile-h, 30px) !important;
+            min-width: var(--r4-tile-h, 30px) !important;
+            max-width: var(--r4-tile-h, 30px) !important;
+            height: var(--r4-tile-h, 30px) !important;
+            min-height: 0 !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            font-size: 0 !important;
+            line-height: 0 !important;
+            text-align: center !important;
+            text-indent: 0 !important;
+            overflow: hidden !important;
+            box-sizing: border-box !important;
+        }
+        html body.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles:not(.r4-style-translators):is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item {
+            width: var(--r4-native-tile-h, var(--r4-tile-h, 30px)) !important;
+            min-width: var(--r4-native-tile-h, var(--r4-tile-h, 30px)) !important;
+            max-width: var(--r4-native-tile-h, var(--r4-tile-h, 30px)) !important;
+            height: var(--r4-native-tile-h, var(--r4-tile-h, 30px)) !important;
+            padding: 0 !important;
+        }
+        body.r4-square-subtitles .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item > .r4-subtitles-item-title,
+        body.r4-square-subtitles .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item > .r4-subtitles-item-actions,
+        body.r4-square-subtitles .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item > .r4-subtitles-item-lang {
+            display: none !important;
+        }
+        html body.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item > img.r4-subtitles-item-flag,
+        html body.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles.r4-translator-flags .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item > img.r4-subtitles-item-flag,
+        html body.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles:not(.r4-translator-flags) .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item > img.r4-subtitles-item-flag,
+        html body.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles.r4-translator-flags-hidden .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item > img.r4-subtitles-item-flag {
+            display: block !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            flex: none !important;
+        }
+        html body.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item > .r4-subtitles-item-flag.r4-flag-unknown,
+        html body.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles.r4-translator-flags .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item > .r4-subtitles-item-flag.r4-flag-unknown,
+        html body.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles:not(.r4-translator-flags) .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item > .r4-subtitles-item-flag.r4-flag-unknown,
+        html body.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles.r4-translator-flags-hidden .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item > .r4-subtitles-item-flag.r4-flag-unknown {
+            display: inline-flex !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            flex: none !important;
+        }
+        /* Narrow square tiles during tool picking: normal-sized checkbox centered over/instead of the flag */
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators.r4-subs-pick-clone .b-translators__block #translators-list li.b-translator__item:not(.active):not(.r4-toggle-translators-button) > :is(img, .r4-translator-flag, .r4-translator-flag.r4-flag-unknown),
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators.r4-subs-pick-clone .b-translators__block .b-translator__item:not(.active):not(.r4-toggle-translators-button) > :is(img, .r4-translator-flag, .r4-translator-flag.r4-flag-unknown),
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators.r4-subs-pick-clone .b-translator__item:not(.active):not(.r4-toggle-translators-button) > :is(img, .r4-translator-flag, .r4-translator-flag.r4-flag-unknown),
+        html body.r4-square-trailers.r4-square-trailers.r4-square-trailers.r4-square-trailers .r4-trailers__list.is-picking-translate-source .r4-trailer__item.r4-eligible-translate-source > :is(img.r4-trailer-flag, .r4-trailer-flag, .r4-trailer-flag.r4-flag-unknown),
+        html body.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles .r4-subs-tiles .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item.r4-eligible-translate-source > :is(img.r4-subtitles-item-flag, .r4-subtitles-item-flag, .r4-subtitles-item-flag.r4-flag-unknown) {
+            display: none !important;
+        }
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators.r4-subs-pick-clone .b-translators__block #translators-list li.b-translator__item:not(.r4-toggle-translators-button) > input.r4-translator-clone-checkbox,
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators.r4-subs-pick-clone .b-translators__block .b-translator__item:not(.r4-toggle-translators-button) > input.r4-translator-clone-checkbox,
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators.r4-subs-pick-clone .b-translator__item:not(.r4-toggle-translators-button) > input.r4-translator-clone-checkbox,
+        html body.r4-square-trailers.r4-square-trailers.r4-square-trailers.r4-square-trailers .r4-trailers__list.is-picking-translate-source .r4-trailer__item.r4-eligible-translate-source > .r4-subtitles-source-checkbox,
+        html body.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles .r4-subs-tiles .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item.r4-eligible-translate-source > .r4-subtitles-source-checkbox {
+            position: static !important;
+            top: auto !important;
+            left: auto !important;
+            width: 14px !important;
+            height: 14px !important;
+            min-width: 14px !important;
+            min-height: 14px !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            flex: none !important;
+        }
+        /* !css */
+        

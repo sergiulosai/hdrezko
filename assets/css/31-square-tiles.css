@@ -1,0 +1,59 @@
+
+        /* css */
+        body.r4-square-seasons .b-simple_seasons__list:not([style*="display: none"]):not([style*="display:none"]):not(.hidden):not([hidden]),
+        body.r4-square-episodes .b-simple_episodes__list:not([style*="display: none"]):not([style*="display:none"]):not(.hidden):not([hidden]) {
+            display: flex !important;
+            flex-wrap: wrap !important;
+            align-items: flex-start !important;
+            align-content: flex-start !important;
+        }
+        body.r4-square-seasons .b-simple_seasons__list::after,
+        body.r4-square-episodes .b-simple_episodes__list::after {
+            content: none !important;
+            display: none !important;
+        }
+        body.r4-square-seasons .b-simple_seasons__list > br,
+        body.r4-square-episodes .b-simple_episodes__list > br {
+            display: none !important;
+        }
+        body.r4-square-seasons .b-simple_season__item[data-r4-num],
+        body.r4-square-episodes .b-simple_episode__item[data-r4-num] {
+            position: relative;
+            flex: 0 0 auto;
+            vertical-align: top;
+            min-width: 0 !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+            text-indent: -9999px;
+            overflow: hidden;
+            white-space: nowrap;
+            box-sizing: border-box;
+        }
+        body.r4-square-seasons:not(.r4-style-translators) .b-simple_season__item,
+        body.r4-square-episodes:not(.r4-style-translators) .b-simple_episode__item {
+            margin-left: 0 !important;
+        }
+        body.r4-square-seasons:not(.r4-style-translators) .b-simple_season__item {
+            margin-right: var(--r4-sq-s-gap, 5px) !important;
+        }
+        body.r4-square-episodes:not(.r4-style-translators) .b-simple_episode__item {
+            margin-right: var(--r4-sq-e-gap, 5px) !important;
+        }
+        body.r4-square-seasons .b-simple_season__item[data-r4-num] {
+            width: var(--r4-sq-s, 30px) !important;
+        }
+        body.r4-square-episodes .b-simple_episode__item[data-r4-num] {
+            width: var(--r4-sq-e, 30px) !important;
+        }
+        body.r4-square-seasons .b-simple_season__item[data-r4-num]::after,
+        body.r4-square-episodes .b-simple_episode__item[data-r4-num]::after {
+            content: attr(data-r4-num);
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-indent: 0;
+        }
+        /* !css */
+        

@@ -1,0 +1,511 @@
+
+        /* css */
+
+        .r4-superpanel {
+            position: relative;
+        }
+
+        .r4-superpanel.r4-superpanel-portal {
+            position: static !important;
+            border: 0 !important;
+            outline: 0 !important;
+            box-shadow: none !important;
+            background: transparent !important;
+        }
+
+        .r4-superpanel > ul,
+        .r4-superpanel.r4-superpanel-portal > ul {
+            position: fixed !important;
+            top: 0 !important;
+            bottom: 0 !important;
+            left: 0 !important;
+            right: auto !important;
+            width: var(--r4-panel-width, 400px);
+            max-width: 100vw;
+            height: 100vh !important;
+            height: 100dvh !important;
+            max-height: none !important;
+            overflow-y: auto;
+            overflow-x: hidden;
+            overscroll-behavior: contain;
+            overscroll-behavior-y: contain;
+            box-sizing: border-box;
+            z-index: 2147483000;
+            background: #060f13 !important;
+            background-color: #060f13 !important;
+            color: #ddd !important;
+            font-family: var(--r4-site-font, Arial, Helvetica, sans-serif);
+            border: 0 !important;
+            border-width: 0 !important;
+            border-radius: 0 !important;
+            outline: 0 !important;
+            box-shadow: none !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            white-space: normal !important;
+            text-align: left !important;
+            text-transform: none !important;
+            line-height: 1.4 !important;
+            font-size: 12px;
+            display: flex !important;
+            flex-direction: column !important;
+            scrollbar-width: none;
+            transform: translateX(0);
+            visibility: visible;
+            transition: transform .25s ease, visibility .25s;
+        }
+
+        .r4-superpanel > ul::-webkit-scrollbar {
+            display: none;
+        }
+
+        .r4-superpanel > ul:before,
+        .r4-superpanel > ul:after {
+            display: none !important;
+        }
+
+        .r4-superpanel > ul.hidden,
+        .r4-superpanel.r4-superpanel-portal > ul.hidden,
+        body:not(.r4-superpanel-enabled) .r4-superpanel > ul,
+        body:not(.r4-superpanel-enabled) .r4-superpanel.r4-superpanel-portal > ul {
+            display: flex !important;
+            visibility: hidden !important;
+            pointer-events: none !important;
+            transform: translateX(-100%);
+        }
+
+        .r4-superpanel > ul *,
+        .r4-superpanel > ul a {
+            text-transform: none !important;
+        }
+
+        .r4-superpanel > ul > li {
+            flex: none;
+            margin: 0 !important;
+            padding-top: 5px;
+            padding-bottom: 5px;
+            min-height: 30px;
+            box-sizing: border-box;
+        }
+
+        .r4-superpanel > ul > li,
+        .r4-superpanel .r4-setting-submenu > ul > li {
+            font-size: 12px !important;
+            font-weight: normal !important;
+            color: #ddd !important;
+            line-height: 1.4 !important;
+            white-space: normal !important;
+            text-align: left !important;
+        }
+
+        .r4-superpanel > ul > li .r4-setting,
+        .r4-superpanel .r4-setting-submenu > ul > li .r4-setting {
+            display: inline-block;
+            width: 100%;
+        }
+
+        .r4-superpanel .r4-setting-text-block {
+            float: left;
+            position: relative;
+            padding-top: 5px;
+        }
+
+        .r4-superpanel .r4-setting-submenu {
+            position: relative;
+            cursor: pointer;
+        }
+
+        .r4-superpanel .r4-setting-submenu > ul {
+            background: #1a262d !important;
+            margin: 30px -14px 0 !important;
+            padding: 10px 0;
+            cursor: auto;
+        }
+
+        .r4-superpanel > ul > li:nth-last-child(2) .r4-setting-submenu > ul {
+            margin-bottom: -5px !important;
+        }
+
+        .r4-superpanel .r4-setting-submenu > ul:not(.hidden) {
+            min-height: 28px;
+        }
+
+        .r4-superpanel .r4-setting-submenu > ul.hidden {
+            display: none !important;
+        }
+
+        .r4-superpanel > ul > li:not(:first-child):not(.r4-statusbar),
+        .r4-superpanel .r4-setting-submenu > ul > li {
+            padding-left: 14px !important;
+            padding-right: 14px !important;
+        }
+
+        .r4-superpanel .r4-setting-submenu > ul > li {
+            min-height: 0 !important;
+            padding-top: 4px !important;
+            padding-bottom: 4px !important;
+        }
+
+        .r4-superpanel > ul > li > .r4-setting-submenu > .r4-setting-text-block .r4-setting-label {
+            font-weight: bold;
+            font-size: 14px;
+            letter-spacing: .06em;
+            color: #ddd !important;
+        }
+
+        .r4-superpanel > ul > li > .r4-setting-submenu > .r4-setting-submenu-arrow {
+            color: #ddd !important;
+        }
+
+        .r4-superpanel > ul > li > .r4-setting-submenu:not(.r4-category-invalid):hover:not(:has(> ul:hover)) > .r4-setting-text-block .r4-setting-label,
+        .r4-superpanel > ul > li > .r4-setting-submenu:not(.r4-category-invalid).open > .r4-setting-text-block .r4-setting-label,
+        .r4-superpanel > ul > li > .r4-setting-submenu:not(.r4-category-invalid):has(> ul:not(.hidden)) > .r4-setting-text-block .r4-setting-label,
+        .r4-superpanel > ul > li > .r4-setting-submenu:not(.r4-category-invalid):hover:not(:has(> ul:hover)) > .r4-setting-submenu-arrow,
+        .r4-superpanel > ul > li > .r4-setting-submenu:not(.r4-category-invalid).open > .r4-setting-submenu-arrow,
+        .r4-superpanel > ul > li > .r4-setting-submenu:not(.r4-category-invalid):has(> ul:not(.hidden)) > .r4-setting-submenu-arrow {
+            color: #3c9ab5 !important;
+        }
+
+        .r4-superpanel > ul > li > .r4-setting-submenu.r4-category-invalid > .r4-setting-text-block .r4-setting-label,
+        .r4-superpanel > ul > li > .r4-setting-submenu.r4-category-invalid > .r4-setting-submenu-arrow {
+            color: #888 !important;
+            opacity: 1 !important;
+        }
+
+        .r4-superpanel > ul > li > .r4-setting-submenu.r4-category-tile-disabled:not(.r4-category-invalid) > .r4-setting-text-block .r4-setting-label,
+        .r4-superpanel > ul > li > .r4-setting-submenu.r4-category-tile-disabled:not(.r4-category-invalid) > .r4-setting-submenu-arrow {
+            opacity: 0.52 !important;
+        }
+
+        .r4-superpanel .r4-setting-submenu > ul.r4-category-content-disabled > li,
+        .r4-superpanel .r4-setting-submenu > ul.r4-category-content-disabled > * {
+            opacity: 0.42 !important;
+            filter: grayscale(0.55) !important;
+            pointer-events: none !important;
+            user-select: none !important;
+        }
+
+        .r4-superpanel .r4-setting-label,
+        .r4-superpanel .r4-enhanced-check > .r4-check {
+            color: #ddd;
+        }
+
+        .r4-superpanel > ul > li:first-child {
+            position: sticky;
+            top: 0;
+            z-index: 2;
+            background: #060f13 !important;
+            height: 44px !important;
+            min-height: 44px !important;
+            box-sizing: border-box;
+            display: flex !important;
+            align-items: center;
+            padding: 0 14px !important;
+            margin: 0 !important;
+        }
+
+        .r4-superpanel > ul > li:first-child .r4-setting-header {
+            width: 100%;
+            position: relative;
+            display: flex !important;
+            align-items: center;
+            gap: 2px;
+            text-align: left !important;
+            padding-right: 0 !important;
+        }
+
+        .r4-superpanel .r4-setting-header .r4-panel-close {
+            position: static !important;
+            top: auto;
+            right: auto;
+        }
+
+        .r4-superpanel .r4-setting-header a {
+            color: #ddd !important;
+            text-decoration: none !important;
+        }
+
+        .r4-superpanel > ul > li.r4-statusbar,
+        .r4-superpanel.r4-superpanel-portal > ul > li.r4-statusbar {
+            margin: auto 0 0 !important;
+            position: sticky !important;
+            bottom: 0 !important;
+            flex: 0 0 auto !important;
+            width: 100%;
+        }
+
+        .r4-superpanel > ul select,
+        .r4-superpanel > ul .r4-select,
+        .r4-superpanel > ul input[type="text"],
+        .r4-superpanel > ul input[type="password"] {
+            display: block !important;
+            width: 100% !important;
+            max-width: 100% !important;
+            box-sizing: border-box !important;
+            height: auto !important;
+            margin: 4px 0 2px !important;
+            padding: 5px 6px !important;
+            background: #1a262c !important;
+            color: #ddd !important;
+            border: 1px solid #444 !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
+            font: inherit !important;
+            font-size: 12px !important;
+            line-height: 1.4 !important;
+            outline: none !important;
+        }
+
+        .r4-superpanel > ul select {
+            cursor: pointer;
+        }
+
+        .r4-superpanel > ul select:focus,
+        .r4-superpanel > ul input[type="text"]:focus,
+        .r4-superpanel > ul input[type="password"]:focus {
+            border-color: #2e859e !important;
+        }
+
+        .r4-superpanel > ul button:not(.r4-flag-cell):not(.r4-panel-close):not(.r4-panel-reset):not(.r4-panel-pin):not(.r4-panel-recommend):not(.r4-panel-dev):not(.r4-hide-toggle-icon):not(.r4-hide-toggle-btn):not(.r4-delete-toggle-icon):not(.r4-recommend-toggle-icon):not(.r4-translate-targets-toggle):not(.r4-width-opt-btn),
+        .r4-superpanel > ul input[type="submit"],
+        .r4-superpanel > ul input[type="button"] {
+            display: table !important;
+            width: auto !important;
+            height: auto !important;
+            margin: 6px 0 2px auto !important;
+            margin-left: auto !important;
+            margin-right: 0 !important;
+            align-self: flex-end !important;
+            padding: 5px 16px !important;
+            background: transparent !important;
+            color: #ddd !important;
+            border: 1px solid #2e859e !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
+            font: inherit !important;
+            font-size: 12px !important;
+            line-height: 1.4 !important;
+            text-transform: none !important;
+            text-align: center !important;
+            cursor: pointer;
+            transition: background-color .15s linear, color .15s linear;
+        }
+
+        .r4-superpanel > ul button:not(.r4-flag-cell):not(.r4-panel-close):not(.r4-panel-reset):not(.r4-panel-pin):not(.r4-panel-recommend):not(.r4-panel-dev):not(.r4-hide-toggle-icon):not(.r4-delete-toggle-icon):not(.r4-recommend-toggle-icon):not(.r4-translate-targets-toggle):not(.r4-width-opt-btn):hover,
+        .r4-superpanel > ul input[type="submit"]:hover,
+        .r4-superpanel > ul input[type="button"]:hover {
+            background: #2e859e !important;
+            color: #ddd !important;
+        }
+
+        .r4-superpanel .r4-check,
+        .r4-superpanel .r4-check > span,
+        .r4-superpanel .r4-check input {
+            box-sizing: border-box !important;
+        }
+
+        .r4-superpanel .r4-enhanced-checkbox-group .r4-checkbox-group {
+            display: flex !important;
+            flex-wrap: wrap !important;
+            align-items: center !important;
+            gap: 4px 12px !important;
+            margin: 4px 0 0 !important;
+            padding: 0 !important;
+            line-height: 1.4 !important;
+            box-sizing: border-box !important;
+        }
+
+        .r4-superpanel .r4-enhanced-radio .r4-radio-group {
+            display: flex !important;
+            flex-wrap: wrap !important;
+            align-items: center !important;
+            gap: 2px 10px !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            line-height: 1.4 !important;
+            box-sizing: border-box !important;
+        }
+
+        .r4-superpanel > ul .r4-tooltip-icon {
+            display: inline-flex !important;
+            align-items: center;
+            justify-content: center;
+            width: 16px !important;
+            height: 16px !important;
+            box-sizing: border-box;
+            border: 1px solid currentColor !important;
+            border-radius: 50% !important;
+            background: none !important;
+            color: #999 !important;
+            font-size: 10px !important;
+            font-weight: normal !important;
+            font-style: normal;
+            line-height: 1 !important;
+            opacity: .7;
+            cursor: help;
+            transition: opacity .15s linear;
+        }
+
+        .r4-superpanel > ul .r4-tooltip:hover .r4-tooltip-icon {
+            opacity: 1;
+        }
+
+        .r4-superpanel button:focus,
+        .r4-superpanel button:focus-visible,
+        .r4-superpanel input:focus,
+        .r4-superpanel input:focus-visible,
+        .r4-superpanel select:focus,
+        .r4-superpanel select:focus-visible,
+        .r4-superpanel label:focus,
+        .r4-superpanel label:focus-visible,
+        .r4-superpanel a:focus,
+        .r4-superpanel a:focus-visible,
+        .r4-superpanel-portal button:focus,
+        .r4-superpanel-portal button:focus-visible,
+        .r4-superpanel-portal input:focus,
+        .r4-superpanel-portal input:focus-visible,
+        .r4-superpanel-portal select:focus,
+        .r4-superpanel-portal select:focus-visible,
+        .r4-superpanel-portal label:focus,
+        .r4-superpanel-portal label:focus-visible {
+            outline: none !important;
+            outline-offset: 0 !important;
+            box-shadow: none !important;
+        }
+
+        .r4-superpanel select option,
+        .r4-superpanel .r4-select option {
+            background-color: #1a262d;
+            color: #888;
+            padding: 4px 8px;
+        }
+
+        .r4-superpanel select option:checked,
+        .r4-superpanel .r4-select option:checked {
+            color: #888;
+        }
+
+        /* Left Header Trigger Button for Superpanel */
+        .r4-superpanel-trigger {
+            display: none !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: auto !important;
+            min-width: 24px !important;
+            height: 24px !important;
+            margin: 0 12px 0 0 !important;
+            padding: 0 !important;
+            background: transparent !important;
+            background-color: transparent !important;
+            border: 0 !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
+            color: #2e859e !important;
+            font-family: var(--r4-site-font, Arial, Helvetica, sans-serif) !important;
+            font-size: 13px !important;
+            font-weight: 500 !important;
+            line-height: 1 !important;
+            white-space: nowrap !important;
+            cursor: pointer !important;
+            vertical-align: middle !important;
+            user-select: none !important;
+            transition: color .15s ease !important;
+            flex: 0 0 auto !important;
+            outline: none !important;
+        }
+
+        body.r4-superpanel-enabled .r4-superpanel-trigger {
+            display: inline-flex !important;
+        }
+
+        .b-theme__template__night .r4-superpanel-trigger,
+        body.r4-sticky-header .r4-superpanel-trigger,
+        #top-head .r4-superpanel-trigger,
+        .b-tophead_wrapper .r4-superpanel-trigger,
+        .b-tophead .r4-superpanel-trigger {
+            color: #3c9ab5 !important;
+        }
+
+        .r4-superpanel-trigger:hover,
+        .r4-superpanel-trigger:hover .r4-superpanel-trigger-label,
+        .r4-superpanel-trigger:active,
+        .r4-superpanel-trigger:active .r4-superpanel-trigger-label,
+        body.r4-superpanel-active .r4-superpanel-trigger,
+        body.r4-superpanel-active .r4-superpanel-trigger .r4-superpanel-trigger-label {
+            color: #ddd !important;
+        }
+
+        .r4-superpanel-trigger-stage {
+            position: relative !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            flex: 0 0 auto !important;
+            width: 24px !important;
+            height: 24px !important;
+        }
+
+        .r4-superpanel-trigger-svg {
+            display: block !important;
+            width: 20px !important;
+            height: 20px !important;
+            pointer-events: none !important;
+        }
+
+        .r4-superpanel-trigger-label {
+            display: none !important;
+            align-items: center !important;
+            height: 24px !important;
+            line-height: 1 !important;
+            color: inherit !important;
+            font-family: var(--r4-site-font, Arial, Helvetica, sans-serif) !important;
+            font-size: 13px !important;
+            font-weight: 500 !important;
+            white-space: nowrap !important;
+        }
+
+        body.r4-header-buttons-labels:not(.r4-content-size-mobile) .r4-superpanel-trigger .r4-superpanel-trigger-stage {
+            display: none !important;
+        }
+        body.r4-header-buttons-labels:not(.r4-content-size-mobile) .r4-superpanel-trigger-label,
+        body.r4-header-buttons-both:not(.r4-content-size-mobile) .r4-superpanel-trigger-label {
+            display: inline-flex !important;
+        }
+        body.r4-header-buttons-both:not(.r4-content-size-mobile) .r4-superpanel-trigger .r4-superpanel-trigger-stage {
+            margin: 0 6px 0 0 !important;
+        }
+
+        body.r4-content-size-mobile .r4-superpanel-trigger {
+            width: 24px !important;
+            min-width: 24px !important;
+            height: 24px !important;
+        }
+        body.r4-content-size-mobile .r4-superpanel-trigger-label {
+            display: none !important;
+        }
+        body.r4-content-size-mobile .r4-superpanel-trigger-stage {
+            display: inline-flex !important;
+            width: 24px !important;
+            height: 24px !important;
+            margin: 0 !important;
+        }
+
+        @media screen and (max-width: 590px) {
+            .r4-superpanel-trigger {
+                width: 24px !important;
+                min-width: 24px !important;
+                height: 24px !important;
+            }
+            .r4-superpanel-trigger-label {
+                display: none !important;
+            }
+            .r4-superpanel-trigger-stage {
+                display: inline-flex !important;
+                width: 24px !important;
+                height: 24px !important;
+                margin: 0 !important;
+            }
+        }
+
+        /* !css */
+        

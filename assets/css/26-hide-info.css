@@ -1,0 +1,71 @@
+
+
+        /* css */
+
+        /* Content hide info (button) */
+
+        .r4-hide-info-button {
+            content: '';
+            width: 15px;
+            height: 15px;
+            margin-right: 5px;
+            background-size: 15px 15px;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-image: url("{{r4.images.arrow}}");
+            cursor: pointer;
+            z-index: 2;
+            position: absolute;
+            right: 10px;
+            top: 18px;
+        }
+        .b-post__title {
+            position: relative;
+        }
+        .b-translators__title {
+            margin-right: 0;
+        }
+        body.r4-hide-info .r4-hide-info-button {
+            transform: rotate(180deg);
+        }
+
+        /* for light theme make arrow white only when info hidden */
+        body:not(.b-theme__template__night).r4-hide-info .r4-hide-info-button,
+        /* for dark theme always make arrow white */
+        body.b-theme__template__night .r4-hide-info-button {
+            filter: invert(100%) sepia(95%) saturate(21%) hue-rotate(280deg) brightness(106%) contrast(106%);
+        }
+
+        body.r4-hide-info.r4-hide-title .r4-hide-info-button {
+            margin-top: -15px;
+        }
+
+
+        /* Content hide info (hidden styles) */
+
+        body.r4-hide-info .b-post__title [itemprop="name"],
+        body.r4-hide-info .b-post__origtitle,
+        body.r4-hide-info .b-post__infotable,
+        body.r4-hide-info .b-post__description,
+        body.r4-hide-info .b-post__infolast {
+            display: none !important;
+        }
+
+        /* Hide Ukraie block info */
+
+        .b-player-block-strip,
+        .b-player-block-inform,
+        .b-player-block-inform2 {
+            top: 0 !important;
+            margin: 0 0 10px 0 !important;
+        }
+
+        body.r4-hide-info .b-player-block-strip,
+        body.r4-hide-info .b-player-block-inform,
+        body.r4-hide-info .b-player-block-inform2 {
+            display: none !important;
+        }
+
+        /* !css */
+
+        

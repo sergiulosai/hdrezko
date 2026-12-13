@@ -1,0 +1,144 @@
+
+        /* css */
+        /* Keep site header (#top-head & #top-nav) identical to dark theme even in light theme */
+        html body #top-head,
+        html body .b-tophead_wrapper,
+        html body #top-head .b-tophead,
+        html body #top-head .b-tophead.b-wrapper,
+        html body.b-hd_prem #top-head,
+        html body .b-hd_prem #top-head,
+        html body.r4-sticky-header .b-tophead,
+        html body.r4-sticky-header .b-tophead.b-wrapper,
+        html body.r4-sticky-header #top-head,
+        html body.r4-sticky-header.b-hd_prem #top-head,
+        html body.r4-sticky-header .b-hd_prem #top-head {
+            background: #060f13 !important;
+            background-color: #060f13 !important;
+            background-image: none !important;
+        }
+        html body #top-head,
+        html body .b-tophead_wrapper,
+        html body.r4-sticky-header #top-head,
+        html body.r4-sticky-header .b-tophead_wrapper {
+            border-bottom-color: rgba(255, 255, 255, 0.08) !important;
+        }
+        html body:not(.r4-sticky-header) #top-head .b-tophead__logo,
+        html body:not(.r4-sticky-header) .b-tophead_wrapper .b-tophead__logo {
+            color: #ddd !important;
+        }
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right a,
+        html body:not(.r4-sticky-header) .b-tophead_wrapper .b-tophead-right a {
+            color: #bbb !important;
+        }
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right a:hover,
+        html body:not(.r4-sticky-header) .b-tophead_wrapper .b-tophead-right a:hover,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right > button:hover,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right > button:active,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right > button.active,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right > button.r4-tophead-active,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .r4-tophead-circle-target:hover,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .r4-tophead-circle-target:hover .r4-tophead-circle-icon,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .r4-tophead-circle-target:hover span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .r4-tophead-circle-target.active,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .r4-tophead-circle-target.active .r4-tophead-circle-icon,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .r4-tophead-circle-target.active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-active,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-active .r4-tophead-circle-icon,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-inline-active,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-inline-active .r4-tophead-circle-icon,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .r4-tophead-circle-target.r4-tophead-inline-active span:not(.r4-tophead-native-icon-hidden):not(.r4-tophead-circle-icon),
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .b-tophead__profile:hover,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .b-tophead__profile:hover > a,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .b-tophead__profile:hover > a > span:not(.b-tophead__ava),
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .b-tophead__profile.open > a,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .b-tophead__profile.active > a,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .b-tophead-dropdown:hover > a,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .b-tophead-dropdown.open > a,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .b-tophead-dropdown.active > a,
+        html body:not(.r4-sticky-header).r4-settings-active #top-head .b-tophead-right .r4-hdrezko-logo,
+        html body:not(.r4-sticky-header).r4-settings-active #top-head .b-tophead-right .r4-hdrezko-logo .r4-hdrezko-logo-label,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .r4-hdrezko-logo:hover,
+        html body:not(.r4-sticky-header) #top-head .b-tophead-right .r4-hdrezko-logo:hover .r4-hdrezko-logo-label {
+            color: #ddd !important;
+        }
+        html body:not(.r4-sticky-header).b-premium_user__body #top-head .b-tophead-right .b-tophead__profile > a,
+        html body:not(.r4-sticky-header).b-hd_prem #top-head .b-tophead-right .b-tophead__profile > a {
+            color: #eebaff !important;
+        }
+        html body:not(.r4-sticky-header).b-premium_user__body #top-head .b-tophead-right .b-tophead__profile:hover > a,
+        html body:not(.r4-sticky-header).b-premium_user__body #top-head .b-tophead-right .b-tophead__profile.active > a,
+        html body:not(.r4-sticky-header).b-premium_user__body #top-head .b-tophead-right .b-tophead__profile.open > a,
+        html body:not(.r4-sticky-header).b-hd_prem #top-head .b-tophead-right .b-tophead__profile:hover > a,
+        html body:not(.r4-sticky-header).b-hd_prem #top-head .b-tophead-right .b-tophead__profile.active > a,
+        html body:not(.r4-sticky-header).b-hd_prem #top-head .b-tophead-right .b-tophead__profile.open > a {
+            color: #ddd !important;
+        }
+        html body #top-head .b-tophead-right .b-theme__switcher,
+        html body .b-tophead_wrapper .b-tophead-right .b-theme__switcher {
+            color: #bbb !important;
+        }
+        html body:not(.r4-sticky-header) #top-nav,
+        html body:not(.r4-sticky-header) .b-topnav_wrapper {
+            background: #1a2830 !important;
+            background-color: #1a2830 !important;
+            background-image: none !important;
+            border-bottom-color: rgba(255, 255, 255, 0.06) !important;
+        }
+        html body:not(.r4-sticky-header) #top-nav .b-topnav,
+        html body:not(.r4-sticky-header) .b-topnav_wrapper .b-topnav {
+            background: transparent !important;
+            background-color: transparent !important;
+        }
+        html body:not(.r4-sticky-header) #top-nav .b-topnav__item-link,
+        html body:not(.r4-sticky-header) .b-topnav_wrapper .b-topnav__item-link {
+            color: #dce5e9 !important;
+        }
+        html body:not(.r4-sticky-header) #top-nav .b-topnav__item-link:hover,
+        html body:not(.r4-sticky-header) .b-topnav_wrapper .b-topnav__item-link:hover {
+            color: #54bad6 !important;
+        }
+        /* Keep subheader dropdown arrows identical to dark theme even in light theme */
+        html body:not(.b-theme__template__night) #top-nav .b-topnav__item-link .i-sprt.dropdwn,
+        html body:not(.b-theme__template__night) #top-nav .b-topnav__item-link .dropdwn,
+        html body:not(.b-theme__template__night) #top-nav .b-topnav__item-link svg,
+        html body:not(.b-theme__template__night) .b-topnav_wrapper .b-topnav__item-link .i-sprt.dropdwn,
+        html body:not(.b-theme__template__night) .b-topnav_wrapper .b-topnav__item-link .dropdwn,
+        html body:not(.b-theme__template__night) .b-topnav_wrapper .b-topnav__item-link svg {
+            color: inherit !important;
+            border-top-color: currentColor !important;
+        }
+        html body:not(.b-theme__template__night):not(.r4-sticky-header) #top-nav .b-topnav__item-link .i-sprt.dropdwn,
+        html body:not(.b-theme__template__night):not(.r4-sticky-header) #top-nav .b-topnav__item-link .dropdwn,
+        html body:not(.b-theme__template__night):not(.r4-sticky-header) .b-topnav_wrapper .b-topnav__item-link .i-sprt.dropdwn,
+        html body:not(.b-theme__template__night):not(.r4-sticky-header) .b-topnav_wrapper .b-topnav__item-link .dropdwn {
+            filter: brightness(0) invert(0.88) !important;
+            -webkit-filter: brightness(0) invert(0.88) !important;
+        }
+        html body:not(.b-theme__template__night):not(.r4-sticky-header) #top-nav .b-topnav__item:hover > .b-topnav__item-link .i-sprt.dropdwn,
+        html body:not(.b-theme__template__night):not(.r4-sticky-header) #top-nav .b-topnav__item-link:hover .i-sprt.dropdwn,
+        html body:not(.b-theme__template__night):not(.r4-sticky-header) #top-nav .b-topnav__item:hover > .b-topnav__item-link .dropdwn,
+        html body:not(.b-theme__template__night):not(.r4-sticky-header) #top-nav .b-topnav__item-link:hover .dropdwn,
+        html body:not(.b-theme__template__night):not(.r4-sticky-header) .b-topnav_wrapper .b-topnav__item:hover > .b-topnav__item-link .i-sprt.dropdwn,
+        html body:not(.b-theme__template__night):not(.r4-sticky-header) .b-topnav_wrapper .b-topnav__item-link:hover .i-sprt.dropdwn,
+        html body:not(.b-theme__template__night).r4-sticky-header #top-nav .b-topnav__item-link .i-sprt.dropdwn,
+        html body:not(.b-theme__template__night).r4-sticky-header #top-nav .b-topnav__item-link .dropdwn,
+        html body:not(.b-theme__template__night).r4-sticky-header .b-topnav_wrapper .b-topnav__item-link .i-sprt.dropdwn,
+        html body:not(.b-theme__template__night).r4-sticky-header .b-topnav_wrapper .b-topnav__item-link .dropdwn {
+            filter: brightness(0) invert(1) !important;
+            -webkit-filter: brightness(0) invert(1) !important;
+        }
+        html body:not(.r4-sticky-header) #top-nav .b-topnav__sub,
+        html body:not(.r4-sticky-header) #top-nav .b-topnav__sub_inner,
+        html body:not(.r4-sticky-header) .b-topnav_wrapper .b-topnav__sub,
+        html body:not(.r4-sticky-header) .b-topnav_wrapper .b-topnav__sub_inner {
+            background: #222d33 !important;
+            background-color: #222d33 !important;
+            color: #ffffff !important;
+        }
+        html body:not(.r4-sticky-header) #top-nav .b-topnav__sub_inner a,
+        html body:not(.r4-sticky-header) .b-topnav_wrapper .b-topnav__sub_inner a {
+            color: #ffffff !important;
+        }
+        /* !css */
+        

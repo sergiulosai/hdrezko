@@ -1,0 +1,10 @@
+
+        /* css */
+        body.r4-hide-info-blocks .b-dwnapp,
+        body.r4-hide-info-blocks .r4-russia,
+        body.r4-hide-info-blocks .b-info__message,
+        body.r4-hide-info-blocks .b-tophead__holiday_icon {
+            display: none !important;
+        }
+        /* !css */
+        

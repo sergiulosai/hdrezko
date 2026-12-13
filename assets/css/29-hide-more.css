@@ -1,0 +1,52 @@
+
+
+        /* css */
+
+        .r4-more-title {;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .r4-more-title .title {
+            float: left;
+        }
+
+        body.r4-more-hide .r4-more-title {
+            margin-bottom: 20px;
+        }
+
+        body.r4-more-hide .r4-more-holder {
+            display: none;
+        }
+
+        .r4-more-hide-act {
+            color: #878586;
+            cursor: pointer;
+            float: right;
+            font-size: 12px;
+            font-weight: normal;
+        }
+
+        .r4-more-hide-act:hover {
+            text-decoration: underline;
+        }
+
+        .r4-more-hide-act-show {
+            display: none;
+        }
+
+        .r4-more-hide-act-hide {
+            display: block;
+        }
+
+        body.r4-more-hide .r4-more-hide-act-show {
+            display: block;
+        }
+
+        body.r4-more-hide .r4-more-hide-act-hide {
+            display: none;
+        }
+
+        /* !css */
+
+        

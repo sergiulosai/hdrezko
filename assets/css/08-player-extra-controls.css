@@ -1,0 +1,479 @@
+
+
+        /* css */
+
+        body.r4-player-full-page {
+            height: 100%;
+            overflow: hidden;
+        }
+
+        html body.r4-player-full-page #player,
+        body.r4-player-full-page .b-player {
+            display: flex !important;
+            flex-direction: column !important;
+            position: fixed !important;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 0 !important;
+            width: 100% !important;
+            height: 100% !important;
+            z-index: 1000;
+        }
+
+        html body.r4-player-full-page #player > #cdnplayer-container,
+        body.r4-player-full-page #cdnplayer-container {
+            order: -1 !important;
+            flex: 1 1 0% !important;
+            min-height: 0 !important;
+            align-self: stretch !important;
+            width: 100% !important;
+            height: 100% !important;
+            max-width: none !important;
+            margin: 0 !important;
+        }
+
+        body.r4-player-full-page #cdnplayer {
+            width: 100% !important;
+            height: 100% !important;
+        }
+
+        body.r4-player-full-page .b-post__status_wrapper {
+            display: none !important;
+        }
+
+        html body.r4-player-full-page #player > #simple-seasons-tabs,
+        html body.r4-player-full-page #player > .b-simple_seasons__list {
+            order: 2 !important;
+            flex: 0 0 auto !important;
+            align-self: stretch !important;
+            width: 100% !important;
+            max-width: 100% !important;
+            box-sizing: border-box !important;
+            margin: 0 !important;
+            padding: 6px 10px !important;
+        }
+
+        html body.r4-player-full-page #player > #simple-episodes-tabs,
+        html body.r4-player-full-page #player > .b-simple_episodes__list {
+            order: 3 !important;
+            flex: 0 0 auto !important;
+            align-self: stretch !important;
+            width: 100% !important;
+            max-width: 100% !important;
+            box-sizing: border-box !important;
+            margin: 0 !important;
+            padding: 6px 10px !important;
+        }
+
+        body.r4-player-full-page footer {
+            display: none !important;
+        }
+
+        .r4-player-top-bar {
+            display: none;
+            box-sizing: border-box !important;
+            position: absolute;
+            width: 100%;
+            top: 0;
+            left: 0;
+            padding: 10px;
+            background: linear-gradient(
+                to bottom,
+                rgba(0, 0, 0, .6) 0%,
+                rgba(0, 0, 0, .1) 70%,
+                rgba(0, 0, 0, 0) 100%
+            );
+            pointer-events: none;
+            z-index: 1;
+            transition: all .5s ease-out;
+        }
+
+
+        body.r4-player-cover:not(.r4-playing) .r4-player-top-bar {
+            padding: 30px;
+            transition: all .5s ease-in;
+        }
+
+        .r4-player-top-bar-enabled .r4-player-top-bar {
+            display: block;
+        }
+
+        .r4-player-top-bar:hover {
+            display: block !important;
+            visibility: visible !important;
+        }
+
+        .r4-player-top-bar.hidden,
+        .r4-player-top-bar.hidden:hover {
+            display: none !important;
+        }
+
+        .r4-player-top-bar-heading {
+            display: inline-block;
+            margin-bottom: 20px;
+            width: calc(100% - 200px - 10px);
+        }
+
+        .r4-player-top-bar-cover {
+            float: left;
+            margin-right: 10px;
+            width: 43px;
+            border-radius: 3px;
+            transition: all .5s ease-out;
+        }
+
+        body.r4-player-cover.r4-hide-info:not(.r4-playing) .r4-player-top-bar-cover {
+            width: 200px;
+            border-radius: 7px;
+            transition: all .5s ease-in;
+        }
+
+        .r4-player-top-bar-title {
+            display: inline-block;
+            cursor: pointer;
+            position: relative;
+            text-align: left;
+            line-height: 20px;
+            font-size: 20px;
+            font-weight: bold;
+            pointer-events: all;
+            padding-left: 10px;
+            user-select: none;
+        }
+
+        body.r4-player-full-page .r4-player-top-bar-title {
+            padding-left: 30px;
+        }
+
+        .r4-player-top-bar-origtitle {
+            display: inline-block;
+            position: relative;
+            text-align: left;
+            line-height: 14px;
+            font-size: 14px;
+            pointer-events: all;
+            padding-left: 10px;
+            user-select: none;
+            padding-top: 5px;
+            opacity: 70%;
+        }
+
+        body.r4-player-full-page .r4-player-top-bar-origtitle {
+            padding-left: 30px;
+        }
+
+        .r4-player-top-bar-episode {
+            display: inline-block;
+            position: relative;
+            text-align: left;
+            line-height: 14px;
+            font-size: 12px;
+            pointer-events: all;
+            padding-left: 10px;
+            user-select: none;
+            padding-top: 5px;
+            opacity: 50%;
+        }
+
+        body.r4-player-full-page .r4-player-top-bar-episode {
+            padding-left: 30px;
+        }
+
+        body.r4-player-full-page .r4-player-top-bar-title:before {
+            content: '';
+            position: absolute;
+            top: 2px;
+            left: 0;
+            width: 15px;
+            height: 15px;
+            margin-right: 10px;
+            background-size: 15px 15px;
+            background-repeat: no-repeat;
+            background-image: url("{{r4.images.arrow}}");
+            filter: invert(100%) sepia(95%) saturate(21%) hue-rotate(280deg) brightness(106%) contrast(106%);
+            transform: rotate(-90deg);
+        }
+
+        .r4-player-control {
+            display: none;
+            content: '';
+            position: relative;
+            float: left;
+            cursor: pointer;
+            pointer-events: all;
+            z-index: 2;
+            border-radius: 2.3px;
+            background: rgba(23, 35, 34, .7);
+            transition: opacity 0.1s linear 0s, background 0.1s linear 0s, transform 0.1s linear 0s;
+            cursor: point;
+        }
+
+        .r4-player-control:hover {
+            background: #2e859e;
+        }
+
+        .r4-player-extra-controls-enabled .r4-player-control {
+            display: block;
+        }
+
+        .r4-player-extra-controls-enabled .r4-player-extra-controls-hidden {
+            display: none !important;
+        }
+
+        .r4-player-inline-controls {
+            position: absolute;
+            inset: 0;
+            z-index: 3;
+            pointer-events: none;
+        }
+
+        .r4-player-inline-controls.hidden {
+            display: none !important;
+        }
+
+        .r4-player-inline-control {
+            display: none;
+            position: absolute !important;
+            float: none !important;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 35px !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            background: transparent !important;
+            border: 0 !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
+            pointer-events: auto;
+            cursor: pointer;
+            opacity: 0.9;
+            transition: opacity 0.12s linear, transform 0.12s linear;
+        }
+
+        .r4-player-inline-control.r4-player-control-prev,
+        .r4-player-inline-control.r4-player-control-next,
+        .r4-player-inline-control.r4-player-control-replay,
+        .r4-player-inline-control.r4-player-control-forward {
+            width: 28px !important;
+        }
+
+        .r4-player-inline-control.r4-player-control-pip,
+        .r4-player-inline-control.r4-player-control-expand {
+            width: 32px !important;
+        }
+
+        .r4-player-extra-controls-enabled .r4-player-inline-control {
+            display: flex;
+        }
+
+        .r4-player-inline-control.hidden {
+            display: none !important;
+        }
+
+        .r4-player-inline-control:hover {
+            background: transparent !important;
+            opacity: 1;
+        }
+
+        .r4-player-control-icon {
+            content: '';
+            position: absolute;
+            background-repeat: no-repeat;
+            filter: invert(100%);
+        }
+
+        .r4-player-inline-control .r4-player-control-icon {
+            position: static !important;
+            top: auto !important;
+            right: auto !important;
+            left: auto !important;
+            width: 20px;
+            height: 20px;
+            background-size: 20px 20px;
+            background-position: center;
+            transition: transform 0.12s ease;
+        }
+
+        .r4-player-inline-control .r4-player-control-prev-icon,
+        .r4-player-inline-control .r4-player-control-next-icon,
+        .r4-player-inline-control .r4-player-control-replay-icon,
+        .r4-player-inline-control .r4-player-control-forward-icon {
+            width: 16px;
+            height: 16px;
+            background-size: 16px 16px;
+        }
+
+        .r4-player-inline-controls.r4-compact .r4-player-inline-control.r4-player-control-prev,
+        .r4-player-inline-controls.r4-compact .r4-player-inline-control.r4-player-control-next,
+        .r4-player-inline-controls.r4-compact .r4-player-inline-control.r4-player-control-replay,
+        .r4-player-inline-controls.r4-compact .r4-player-inline-control.r4-player-control-forward {
+            width: 20px !important;
+        }
+
+        .r4-player-inline-controls.r4-compact .r4-player-inline-control.r4-player-control-pip,
+        .r4-player-inline-controls.r4-compact .r4-player-inline-control.r4-player-control-expand {
+            width: 24px !important;
+        }
+
+        .r4-player-inline-controls.r4-compact .r4-player-inline-control .r4-player-control-icon {
+            width: 15px;
+            height: 15px;
+            background-size: 15px 15px;
+        }
+
+        .r4-player-inline-controls.r4-compact .r4-player-inline-control .r4-player-control-prev-icon,
+        .r4-player-inline-controls.r4-compact .r4-player-inline-control .r4-player-control-next-icon,
+        .r4-player-inline-controls.r4-compact .r4-player-inline-control .r4-player-control-replay-icon,
+        .r4-player-inline-controls.r4-compact .r4-player-inline-control .r4-player-control-forward-icon {
+            width: 13px;
+            height: 13px;
+            background-size: 13px 13px;
+        }
+
+        .r4-player-inline-control:hover .r4-player-control-icon {
+            transform: scale(1.1);
+        }
+
+        .r4-player-inline-control:hover .r4-player-control-prev-icon {
+            transform: rotate(180deg) scale(1.1);
+        }
+
+        body.r4-player-full-page .r4-player-inline-control:hover .r4-player-control-expand-icon {
+            transform: rotate(-90deg) scale(1.1);
+        }
+
+        .r4-player-control-prev-icon {
+            background-image: url({{r4.images.next}});
+            transform: rotate(180deg);
+        }
+
+        .r4-player-control-next-icon {
+            background-image: url({{r4.images.next}});
+        }
+
+        .r4-player-control-replay-icon {
+            background-image: url({{r4.images.replay}});
+        }
+
+        .r4-player-control-forward-icon {
+            background-image: url({{r4.images.forward}});
+        }
+
+        .r4-player-control-expand-icon {
+            top: 8px;
+            right: 11px;
+            width: 20px;
+            height: 20px;
+            background-size: 20px 20px;
+            background-image: url({{r4.images.expand}});
+        }
+
+        .r4-player-control-pip-icon {
+            top: 8px;
+            right: 11px;
+            width: 20px;
+            height: 20px;
+            background-size: 20px 20px;
+            background-image: url({{r4.images.pip}});
+        }
+
+        .r4-player-control-subtitles-icon {
+            top: 8px;
+            right: 11px;
+            width: 20px;
+            height: 20px;
+            background-size: 20px 20px;
+            background-image: url({{r4.images.subtitles}});
+        }
+
+        body.r4-player-full-page .r4-player-control-expand-icon {
+            background-image: url({{r4.images.collapse}}) !important;
+            transform: rotate(-90deg);
+        }
+
+        body.r4-player-full-page .b-footer {
+            margin-top: 0 !important;
+        }
+
+        .r4-player-control-large-next,
+        .r4-player-control-large-prev {
+            position: absolute;
+            width: 100%;
+            height: 200%;
+            top: -50%;
+            background: #00000000;
+            border-radius: 50%;
+            transition: background-color 0.5s ease;
+            display: none;
+        }
+
+        .r4-player-extra-controls-enabled.r4-player-triple-click-enabled .r4-player-control-large-next,
+        .r4-player-extra-controls-enabled.r4-player-triple-click-enabled .r4-player-control-large-prev {
+            display: block;
+        }
+
+        .r4-player-control-large-next {
+            right: -75%;
+        }
+
+        .r4-player-control-large-prev {
+            left: -75%;
+        }
+
+        .r4-player-control-large-prev.active:before,
+        .r4-player-control-large-next.active:before {
+            content: '';
+            background-repeat: no-repeat;
+            background-size: 30px 30px;
+            background-position: center;
+            height: 100%;
+            width: 100%;
+            position: absolute;
+            filter: invert(100%) sepia(95%) saturate(21%) hue-rotate(280deg) brightness(106%) contrast(106%);
+            opacity: .5;
+        }
+
+        .r4-player-control-large-prev.active:before {
+            margin-left: calc(75% / 2);
+        }
+
+        .r4-player-control-large-next.active:before {
+            margin-left: calc(-75% / 2);
+        }
+
+        .r4-player-control-large-prev.replay:before {
+            background-image: url({{r4.images.replay}});
+        }
+
+        .r4-player-control-large-next.forward:before {
+            background-image: url({{r4.images.forward}});
+        }
+
+        .r4-player-control-large-prev.prev:before {
+            background-image: url({{r4.images.next}});
+            transform: rotate(180deg);
+        }
+
+        .r4-player-control-large-next.next:before {
+            background-image: url({{r4.images.next}});
+        }
+
+        .r4-player-control-large-prev.active,
+        .r4-player-control-large-next.active {
+            background: #00000070;
+        }
+
+        #oframecdnplayer > pjsdiv {
+            z-index: 1;
+        }
+
+        #oframecdnplayer > pjsdiv[style*="width: 100%; height: 100%;"] {
+            z-index: 0;
+        }
+
+        /* !css */
+
+        

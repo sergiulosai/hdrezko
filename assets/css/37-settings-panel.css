@@ -1914,6 +1914,16 @@
             color: #4dc0e0 !important;
             transform: none !important;
         }
+        /* r4-hotkey-arrow-glyphs */
+        input[type="checkbox"].r4-hotkey-checkbox[data-hotkey-arrow="1"]::after,
+        input[type="checkbox"].r4-hotkey-checkbox[data-hotkey-arrow="1"]:checked::after {
+            font-family: "Segoe UI Symbol", "Apple Symbols", "Noto Sans Symbols2", "DejaVu Sans", system-ui, sans-serif;
+            font-size: 11px;
+            font-weight: 700;
+            line-height: 1 !important;
+            transform: translateY(-0.5px) !important;
+        }
+        /* !r4-hotkey-arrow-glyphs */
         /* !r4-hotkey-checkboxes */
 
         /* !css */

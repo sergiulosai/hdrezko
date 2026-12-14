@@ -218,6 +218,7 @@
             position: static !important;
             top: auto;
             right: auto;
+            margin: 0 -4.5px 0 2px !important;
         }
 
         .r4-superpanel .r4-setting-header a {

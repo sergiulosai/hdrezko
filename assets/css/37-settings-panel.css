@@ -626,7 +626,7 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            margin: 0 0 0 2px;
+            margin: 0 -4.5px 0 2px !important;
             background: none;
             border: 0;
             color: #aaa;
@@ -1837,6 +1837,84 @@
         .r4-flag-cell:hover .r4-flag {
             transform: scale(1.12);
         }
+
+        /* r4-hotkey-checkboxes */
+        .r4-settings input[type="checkbox"].r4-hotkey-checkbox,
+        input[type="checkbox"].r4-hotkey-checkbox {
+            box-shadow: none !important;
+            text-shadow: none !important;
+            filter: none !important;
+            outline: none !important;
+            overflow: hidden !important;
+        }
+        .r4-settings input[type="checkbox"].r4-hotkey-checkbox:focus,
+        .r4-settings input[type="checkbox"].r4-hotkey-checkbox:focus-visible,
+        .r4-settings input[type="checkbox"].r4-hotkey-checkbox:hover,
+        input[type="checkbox"].r4-hotkey-checkbox:focus,
+        input[type="checkbox"].r4-hotkey-checkbox:focus-visible,
+        input[type="checkbox"].r4-hotkey-checkbox:hover {
+            box-shadow: none !important;
+            text-shadow: none !important;
+            filter: none !important;
+            outline: none !important;
+        }
+        input[type="checkbox"].r4-hotkey-checkbox::after,
+        input[type="checkbox"].r4-hotkey-checkbox:checked::after {
+            content: attr(data-hotkey-symbol);
+            width: auto !important;
+            height: auto !important;
+            border: 0 !important;
+            border-width: 0 !important;
+            border-radius: 0 !important;
+            background: transparent !important;
+            transform: none !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            display: block !important;
+            font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+            font-size: 9px;
+            font-weight: 700;
+            line-height: 1 !important;
+            letter-spacing: 0 !important;
+            color: #9aa8b0;
+            text-align: center !important;
+            text-shadow: none !important;
+            box-shadow: none !important;
+            filter: none !important;
+            pointer-events: none;
+            user-select: none;
+        }
+        input[type="checkbox"].r4-hotkey-checkbox:checked::after {
+            color: #ffffff;
+        }
+        input[type="checkbox"].r4-hotkey-checkbox[data-hotkey-len="2"]::after,
+        input[type="checkbox"].r4-hotkey-checkbox[data-hotkey-len="2"]:checked::after {
+            font-size: 7.5px;
+        }
+        input[type="checkbox"].r4-hotkey-checkbox[data-hotkey-len="3"]::after,
+        input[type="checkbox"].r4-hotkey-checkbox[data-hotkey-len="3"]:checked::after {
+            font-size: 6.5px;
+        }
+        input[type="checkbox"].r4-hotkey-checkbox[data-hotkey-space="1"]::after,
+        input[type="checkbox"].r4-hotkey-checkbox[data-hotkey-space="1"]:checked::after {
+            font-family: "Segoe UI Symbol", "Apple Symbols", "Noto Sans Symbols2", "DejaVu Sans", system-ui, sans-serif;
+            font-size: 10px;
+            font-weight: 700;
+            line-height: 1 !important;
+            transform: translateY(-2px) !important;
+        }
+        input[type="checkbox"].r4-hotkey-checkbox[data-hotkey-capturing="1"],
+        input[type="checkbox"].r4-hotkey-checkbox[data-hotkey-capturing="1"]:checked {
+            background-color: #16323d !important;
+            border-color: #4dc0e0 !important;
+            box-shadow: none !important;
+        }
+        input[type="checkbox"].r4-hotkey-checkbox[data-hotkey-capturing="1"]::after,
+        input[type="checkbox"].r4-hotkey-checkbox[data-hotkey-capturing="1"]:checked::after {
+            color: #4dc0e0 !important;
+            transform: none !important;
+        }
+        /* !r4-hotkey-checkboxes */
 
         /* !css */
         

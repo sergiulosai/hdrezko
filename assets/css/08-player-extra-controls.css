@@ -310,6 +310,8 @@
             flex: 0 0 auto !important;
             height: var(--r4-extra-bar-h, calc(35px * var(--r4-extra-scale, 1))) !important;
             min-width: 0 !important;
+            margin: 0 !important;
+            border: 0 !important;
             padding: 0 calc(4px * var(--r4-extra-scale, 1)) !important;
             gap: calc(2px * var(--r4-extra-scale, 1)) !important;
             box-sizing: border-box !important;
@@ -324,6 +326,8 @@
             width: var(--r4-play-btn-w, calc(40px * var(--r4-extra-duo-scale, var(--r4-extra-scale, 1)))) !important;
             min-width: var(--r4-play-btn-w, calc(40px * var(--r4-extra-duo-scale, var(--r4-extra-scale, 1)))) !important;
             max-width: var(--r4-play-btn-w, calc(40px * var(--r4-extra-duo-scale, var(--r4-extra-scale, 1)))) !important;
+            margin: 0 !important;
+            border: 0 !important;
             box-sizing: border-box !important;
             padding: 0 calc(2px * var(--r4-extra-duo-scale, var(--r4-extra-scale, 1))) !important;
             gap: 0 !important;

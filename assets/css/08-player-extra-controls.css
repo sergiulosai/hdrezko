@@ -85,13 +85,14 @@
         }
 
         .r4-player-top-bar {
+            --r4-top-bar-pad: 10px;
             display: none;
             box-sizing: border-box !important;
             position: absolute;
             width: 100%;
-            top: var(--r4-extra-top-bar-offset, 0px);
+            top: 0;
             left: 0;
-            padding: 10px;
+            padding: var(--r4-top-bar-pad);
             background: linear-gradient(
                 to bottom,
                 rgba(0, 0, 0, .6) 0%,
@@ -104,7 +105,8 @@
         }
 
         body.r4-player-cover:not(.r4-playing) .r4-player-top-bar {
-            padding: 30px;
+            --r4-top-bar-pad: 30px;
+            padding: var(--r4-top-bar-pad);
             transition: all .5s ease-in;
         }
 
@@ -246,7 +248,8 @@
         }
 
         body.r4-extra-panel-top #cdnplayer.r4-has-extra-panel #oframecdnplayer .r4-player-top-bar {
-            top: var(--r4-extra-top-bar-offset, 0px) !important;
+            top: 0 !important;
+            padding-top: calc(var(--r4-top-bar-pad, 10px) + var(--r4-extra-top-bar-offset, 0px)) !important;
         }
 
         body.r4-player-idle #cdnplayer.r4-has-extra-panel > .r4-player-extra-panel:not(:hover),
@@ -317,10 +320,10 @@
         }
 
         .r4-player-extra-panel .r4-extra-block-duo {
-            width: var(--r4-play-btn-w, calc(40px * var(--r4-extra-scale, 1))) !important;
-            min-width: var(--r4-play-btn-w, calc(40px * var(--r4-extra-scale, 1))) !important;
-            max-width: var(--r4-play-btn-w, calc(40px * var(--r4-extra-scale, 1))) !important;
-            padding: 0 calc(2px * var(--r4-extra-scale, 1)) !important;
+            width: var(--r4-play-btn-w, calc(40px * var(--r4-extra-duo-scale, var(--r4-extra-scale, 1)))) !important;
+            min-width: var(--r4-play-btn-w, calc(40px * var(--r4-extra-duo-scale, var(--r4-extra-scale, 1)))) !important;
+            max-width: var(--r4-play-btn-w, calc(40px * var(--r4-extra-duo-scale, var(--r4-extra-scale, 1)))) !important;
+            padding: 0 calc(2px * var(--r4-extra-duo-scale, var(--r4-extra-scale, 1))) !important;
             gap: 0 !important;
             justify-content: space-between !important;
         }
@@ -406,8 +409,8 @@
         }
 
         .r4-player-extra-panel .r4-extra-block-duo .r4-extra-btn svg {
-            width: calc(16px * var(--r4-extra-scale, 1)) !important;
-            height: calc(16px * var(--r4-extra-scale, 1)) !important;
+            width: calc(16px * var(--r4-extra-duo-scale, var(--r4-extra-scale, 1))) !important;
+            height: calc(16px * var(--r4-extra-duo-scale, var(--r4-extra-scale, 1))) !important;
         }
 
         .r4-player-extra-panel .r4-extra-readout {

@@ -9,7 +9,7 @@
             padding: 6px 12px;
             margin: 6px auto 10px;
             background: var(--r4-extra-bar-bg, rgba(23, 35, 34, .7)) !important;
-            border-radius: var(--r4-extra-bar-radius, 2.3px);
+            border-radius: var(--r4-extra-bar-radius, 2.3px) !important;
             font-size: 12px;
             line-height: 1.35;
             color: #cfe3ec !important;
@@ -70,6 +70,10 @@
         .r4-player-statusbar.r4-player-statusbar-loading .r4-player-statusbar-text {
             color: #4bc3e8 !important;
             animation: r4-player-status-pulse 1.1s ease-in-out infinite;
+        }
+
+        .r4-player-statusbar.r4-player-statusbar-info .r4-player-statusbar-text {
+            color: #7ccce0 !important;
         }
 
         .r4-player-statusbar-text {

@@ -19,9 +19,13 @@
         }
 
         .r4-extra-statusbar-slot > .r4-player-statusbar {
+            flex: 1 1 0% !important;
+            width: 100% !important;
+            min-width: 0 !important;
+            max-width: 100% !important;
             height: var(--r4-extra-bar-h, calc(35px * var(--r4-extra-scale, 1))) !important;
             min-height: 0 !important;
-            padding: 0 calc(12px * var(--r4-extra-scale, 1)) !important;
+            padding: 0 calc(10px * var(--r4-extra-scale, 1)) !important;
             margin: 0 !important;
             background: var(--r4-extra-bar-bg, rgba(23, 35, 34, .7)) !important;
             border-radius: var(--r4-extra-bar-radius, calc(2.3px * var(--r4-extra-scale, 1))) !important;

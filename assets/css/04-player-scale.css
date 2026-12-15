@@ -43,7 +43,8 @@
         }
 
         body.r4-player-scale-1-5-x.r4-player-cover:not(.r4-playing) .r4-player-top-bar {
-            padding: 10px;
+            --r4-top-bar-pad: 10px;
+            padding: var(--r4-top-bar-pad);
         }
         body.r4-player-scale-1-5-x.r4-player-cover.r4-hide-info:not(.r4-playing) .r4-player-top-bar-cover {
             width: 100px;
@@ -53,7 +54,8 @@
         }
 
         body.r4-player-scale-2-0-x.r4-player-cover:not(.r4-playing) .r4-player-top-bar {
-            padding: 10px;
+            --r4-top-bar-pad: 10px;
+            padding: var(--r4-top-bar-pad);
         }
         body.r4-player-scale-2-0-x.r4-player-cover.r4-hide-info:not(.r4-playing) .r4-player-top-bar-cover {
             width: 50px;

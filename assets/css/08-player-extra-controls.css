@@ -37,61 +37,19 @@
             height: 100% !important;
         }
 
-        body:not(.r4-player-full-page):not(.r4-fullscreen) #player #cdnplayer-container.r4-has-extra-panel {
-            display: flex !important;
-            flex-direction: column !important;
-            height: auto !important;
+        #cdnplayer.r4-has-extra-panel {
             position: relative;
-            z-index: 1;
-            overflow: visible !important;
-            background: transparent !important;
         }
 
-        body:not(.r4-player-full-page):not(.r4-fullscreen) #player #cdnplayer-container.r4-has-extra-panel > #cdnplayer {
-            order: 1 !important;
-            flex: 0 0 auto !important;
-            width: 100% !important;
-            min-width: 0 !important;
-            position: relative;
-            z-index: 1;
-        }
-
-        html body.r4-player-full-page #player > #cdnplayer-container.r4-has-extra-panel,
-        html body.r4-player-full-page #player #cdnplayer-container.r4-has-extra-panel,
-        #cdnplayer-container.r4-has-extra-panel:fullscreen,
-        #cdnplayer-container.r4-has-extra-panel:-webkit-full-screen,
-        body.r4-fullscreen #player #cdnplayer-container.r4-has-extra-panel {
-            display: flex !important;
-            flex-direction: column !important;
+        #cdnplayer.r4-has-extra-panel:fullscreen,
+        #cdnplayer.r4-has-extra-panel:-webkit-full-screen,
+        body.r4-fullscreen #cdnplayer.r4-has-extra-panel {
             width: 100% !important;
             height: 100% !important;
             max-width: none !important;
             max-height: none !important;
             margin: 0 !important;
             background: #000 !important;
-        }
-
-        html body.r4-player-full-page #player > #cdnplayer-container.r4-has-extra-panel > #cdnplayer,
-        html body.r4-player-full-page #player #cdnplayer-container.r4-has-extra-panel > #cdnplayer,
-        #cdnplayer-container.r4-has-extra-panel:fullscreen > #cdnplayer,
-        #cdnplayer-container.r4-has-extra-panel:-webkit-full-screen > #cdnplayer,
-        body.r4-fullscreen #player #cdnplayer-container.r4-has-extra-panel > #cdnplayer {
-            order: 1 !important;
-            flex: 1 1 0% !important;
-            min-height: 0 !important;
-            width: 100% !important;
-            min-width: 0 !important;
-            height: auto !important;
-            aspect-ratio: auto !important;
-            position: relative;
-            background: #000;
-        }
-
-        #cdnplayer-container.r4-has-extra-panel > #cdnplayer-preloader {
-            position: absolute;
-            inset: 0;
-            pointer-events: none;
-            z-index: 3;
         }
 
         body.r4-player-full-page .b-post__status_wrapper {
@@ -131,7 +89,7 @@
             box-sizing: border-box !important;
             position: absolute;
             width: 100%;
-            top: 0;
+            top: var(--r4-extra-top-bar-offset, 0px);
             left: 0;
             padding: 10px;
             background: linear-gradient(
@@ -250,51 +208,55 @@
             transform: rotate(-90deg);
         }
 
-        /* Extra panel (mounted below or above #cdnplayer inside #cdnplayer-container) */
+        /* Extra panel (mounted inside #cdnplayer overlay layer, above or at top without shifting player) */
 
         .r4-player-extra-panel {
             display: none;
         }
 
-        #cdnplayer-container.r4-has-extra-panel > .r4-player-extra-panel {
+        #cdnplayer.r4-has-extra-panel > .r4-player-extra-panel {
             display: flex !important;
-            flex-wrap: wrap;
-            align-items: center;
-            flex: 0 0 auto !important;
-            order: 2 !important;
+            flex-wrap: nowrap !important;
+            align-items: center !important;
+            position: absolute !important;
+            left: 0 !important;
+            right: 0 !important;
+            top: auto !important;
+            bottom: calc(
+                var(--r4-extra-inset-b, calc(10px * var(--r4-extra-scale, 1)))
+                + var(--r4-extra-bar-h, calc(35px * var(--r4-extra-scale, 1)))
+                + var(--r4-extra-row-gap, calc(4px * var(--r4-extra-scale, 1)))
+            ) !important;
             width: 100% !important;
             min-width: 0 !important;
             max-width: 100% !important;
             box-sizing: border-box !important;
-            gap: calc(6px * var(--r4-extra-scale, 1)) var(--r4-extra-bar-gap, calc(10px * var(--r4-extra-scale, 1)));
-            padding: 0 var(--r4-extra-inset-r, calc(10px * var(--r4-extra-scale, 1))) 0 var(--r4-extra-inset-l, calc(10px * var(--r4-extra-scale, 1)));
-            margin: calc(6px * var(--r4-extra-scale, 1)) 0 0 !important;
+            gap: var(--r4-extra-bar-gap, calc(10px * var(--r4-extra-scale, 1))) !important;
+            padding: 0 var(--r4-extra-inset-r, calc(10px * var(--r4-extra-scale, 1))) 0 var(--r4-extra-inset-l, calc(10px * var(--r4-extra-scale, 1))) !important;
+            margin: 0 !important;
             background: transparent !important;
             background-color: transparent !important;
-            position: relative;
-            z-index: 2;
+            z-index: 20 !important;
+            pointer-events: none;
             user-select: none;
             transition: opacity .2s ease;
         }
 
-        body.r4-extra-panel-top #cdnplayer-container.r4-has-extra-panel > .r4-player-extra-panel {
-            order: 0 !important;
-            margin: 0 0 calc(6px * var(--r4-extra-scale, 1)) !important;
+        body.r4-extra-panel-top #cdnplayer.r4-has-extra-panel > .r4-player-extra-panel {
+            top: var(--r4-extra-inset-b, calc(10px * var(--r4-extra-scale, 1))) !important;
+            bottom: auto !important;
         }
 
-        body.r4-player-full-page #cdnplayer-container.r4-has-extra-panel > .r4-player-extra-panel,
-        body.r4-fullscreen #cdnplayer-container.r4-has-extra-panel > .r4-player-extra-panel {
-            padding-top: calc(6px * var(--r4-extra-scale, 1));
-            padding-bottom: calc(6px * var(--r4-extra-scale, 1));
-            margin: 0 !important;
+        body.r4-player-idle #cdnplayer.r4-has-extra-panel > .r4-player-extra-panel:not(:hover) {
+            opacity: 0 !important;
         }
 
-        body.r4-fullscreen.r4-player-idle #cdnplayer-container.r4-has-extra-panel > .r4-player-extra-panel {
-            opacity: 0;
-            pointer-events: none;
+        body.r4-player-idle #cdnplayer.r4-has-extra-panel > .r4-player-extra-panel:not(:hover) > * {
+            pointer-events: none !important;
         }
 
-        #cdnplayer-container.r4-trailer-active > .r4-player-extra-panel {
+        #cdnplayer-container.r4-trailer-active .r4-player-extra-panel,
+        #cdnplayer.r4-trailer-active > .r4-player-extra-panel {
             display: none !important;
         }
 
@@ -332,19 +294,21 @@
             display: block;
             flex: 1 1 0%;
             min-width: 0;
+            pointer-events: none;
         }
 
         .r4-player-extra-panel .r4-extra-block {
             align-items: center;
-            flex: 0 0 auto;
+            flex: 0 0 auto !important;
             height: var(--r4-extra-bar-h, calc(35px * var(--r4-extra-scale, 1)));
             min-width: 0;
-            padding: 0 calc(6px * var(--r4-extra-scale, 1));
+            padding: 0 calc(4px * var(--r4-extra-scale, 1));
             gap: calc(2px * var(--r4-extra-scale, 1));
             box-sizing: border-box !important;
             background: var(--r4-extra-bar-bg, rgba(23, 35, 34, .7)) !important;
             border-radius: var(--r4-extra-bar-radius, calc(2.3px * var(--r4-extra-scale, 1)));
             overflow: hidden;
+            pointer-events: auto;
         }
 
         .r4-player-extra-panel .r4-extra-block-nav {
@@ -361,11 +325,13 @@
         }
 
         .r4-player-extra-panel .r4-extra-statusbar-slot {
-            flex: 1 1 180px;
-            min-width: 0;
-            max-width: 100%;
+            flex: 1 1 0% !important;
+            min-width: 0 !important;
+            max-width: 100% !important;
             height: var(--r4-extra-bar-h, calc(35px * var(--r4-extra-scale, 1)));
             align-items: center;
+            overflow: hidden !important;
+            pointer-events: auto;
         }
 
         .r4-player-extra-panel .r4-extra-btn {
@@ -377,8 +343,8 @@
             justify-content: center !important;
             flex: 0 0 auto;
             height: 100%;
-            min-width: calc(28px * var(--r4-extra-scale, 1));
-            padding: 0 calc(4px * var(--r4-extra-scale, 1)) !important;
+            min-width: calc(26px * var(--r4-extra-scale, 1));
+            padding: 0 calc(3px * var(--r4-extra-scale, 1)) !important;
             margin: 0 !important;
             border: 0 !important;
             border-radius: 0 !important;
@@ -386,7 +352,7 @@
             background: transparent !important;
             background-color: transparent !important;
             box-shadow: none !important;
-            color: rgba(255, 255, 255, .9) !important;
+            color: rgba(255, 255, 255, .92) !important;
             cursor: pointer !important;
             text-decoration: none !important;
             transition: color .14s ease, opacity .14s ease, transform .12s ease;
@@ -414,7 +380,7 @@
             background-color: transparent !important;
             box-shadow: none !important;
             outline: none !important;
-            color: rgba(255, 255, 255, .9) !important;
+            color: rgba(255, 255, 255, .92) !important;
             opacity: .34 !important;
             cursor: default !important;
         }
@@ -435,8 +401,8 @@
             line-height: 1;
             color: rgba(255, 255, 255, .86);
             margin-left: calc(2px * var(--r4-extra-scale, 1));
-            padding: 0 calc(4px * var(--r4-extra-scale, 1));
-            min-width: calc(40px * var(--r4-extra-scale, 1));
+            padding: 0 calc(3px * var(--r4-extra-scale, 1));
+            min-width: calc(38px * var(--r4-extra-scale, 1));
             text-align: right;
             white-space: nowrap;
             box-sizing: border-box;

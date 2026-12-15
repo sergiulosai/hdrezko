@@ -105,4 +105,47 @@
             padding-top: 0 !important;
         }
 
+        /* === R4 EXTRA STATUSBAR START === */
+        .r4-player-statusbar-dot {
+            display: none !important;
+        }
+
+        .r4-player-statusbar.r4-player-statusbar-ok .r4-player-statusbar-text {
+            color: #3fae5a !important;
+        }
+        .r4-player-statusbar.r4-player-statusbar-warn .r4-player-statusbar-text {
+            color: #e0a526 !important;
+        }
+        .r4-player-statusbar.r4-player-statusbar-error .r4-player-statusbar-text {
+            color: #ff6b65 !important;
+        }
+        .r4-player-statusbar.r4-player-statusbar-loading .r4-player-statusbar-text {
+            color: #38a3c4 !important;
+            animation: r4-player-status-pulse 1s ease-in-out infinite;
+        }
+        .r4-player-statusbar.r4-player-statusbar-info .r4-player-statusbar-text {
+            color: #7ccce0 !important;
+        }
+
+        body.r4-player-statusbar-enabled .r4-player-extra-panel .r4-extra-statusbar-slot > .r4-player-statusbar {
+            display: flex !important;
+            align-items: center !important;
+            height: 100% !important;
+            min-height: 0 !important;
+            width: 100% !important;
+            max-width: 100% !important;
+            margin: 0 !important;
+            padding: 0 calc(10px * var(--r4-extra-scale, 1)) !important;
+            background: var(--r4-extra-bar-bg, rgba(23, 35, 34, 0.7)) !important;
+            border-radius: var(--r4-extra-bar-radius, calc(2.3px * var(--r4-extra-scale, 1))) !important;
+            font-size: calc(12px * var(--r4-extra-scale, 1)) !important;
+            line-height: 1.2 !important;
+            pointer-events: auto !important;
+        }
+
+        body:not(.r4-player-statusbar-enabled) .r4-player-extra-panel .r4-extra-statusbar-slot > .r4-player-statusbar {
+            display: none !important;
+        }
+        /* === R4 EXTRA STATUSBAR END === */
+
         /* !css */

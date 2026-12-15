@@ -320,9 +320,11 @@
         }
 
         .r4-player-extra-panel .r4-extra-block-duo {
+            flex: 0 0 var(--r4-play-btn-w, calc(40px * var(--r4-extra-duo-scale, var(--r4-extra-scale, 1)))) !important;
             width: var(--r4-play-btn-w, calc(40px * var(--r4-extra-duo-scale, var(--r4-extra-scale, 1)))) !important;
             min-width: var(--r4-play-btn-w, calc(40px * var(--r4-extra-duo-scale, var(--r4-extra-scale, 1)))) !important;
             max-width: var(--r4-play-btn-w, calc(40px * var(--r4-extra-duo-scale, var(--r4-extra-scale, 1)))) !important;
+            box-sizing: border-box !important;
             padding: 0 calc(2px * var(--r4-extra-duo-scale, var(--r4-extra-scale, 1))) !important;
             gap: 0 !important;
             justify-content: space-between !important;
@@ -428,6 +430,10 @@
             box-sizing: border-box !important;
         }
 
+        .r4-player-extra-panel .r4-extra-speed-value {
+            min-width: calc(46px * var(--r4-extra-scale, 1)) !important;
+        }
+
         body.r4-player-extra-mode-enabled .r4-player-extra-mode-hidden {
             display: none !important;
         }
@@ -510,6 +516,54 @@
 
         #oframecdnplayer > pjsdiv[style*="width: 100%; height: 100%;"] {
             z-index: 0;
+        }
+
+                #oframecdnplayer .r4-native-speed-indicator-hidden {
+            opacity: 0 !important;
+            visibility: hidden !important;
+        }
+
+        #oframecdnplayer .r4-native-custom-speed-row {
+            box-sizing: border-box !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: space-between !important;
+            gap: 6px !important;
+            width: 100% !important;
+            padding: 0 10px !important;
+            color: #3c9ab5 !important;
+            background: rgba(60, 154, 181, .14) !important;
+            font-size: 12px !important;
+            font-weight: 600 !important;
+            line-height: 1.2 !important;
+            cursor: default !important;
+            user-select: none !important;
+            pointer-events: auto !important;
+        }
+
+        #oframecdnplayer .r4-native-custom-speed-dot {
+            width: 6px !important;
+            height: 6px !important;
+            border-radius: 50% !important;
+            background: #3c9ab5 !important;
+            flex: 0 0 auto !important;
+        }
+
+        #oframecdnplayer .r4-native-custom-speed-label {
+            flex: 1 1 auto !important;
+            text-align: left !important;
+            white-space: nowrap !important;
+            overflow: hidden !important;
+            text-overflow: ellipsis !important;
+        }
+
+        #oframecdnplayer .r4-native-custom-speed-tag {
+            flex: 0 0 auto !important;
+            font-size: 10px !important;
+            font-weight: 500 !important;
+            opacity: .72 !important;
+            color: rgba(255, 255, 255, .82) !important;
+            white-space: nowrap !important;
         }
 
         /* !css */

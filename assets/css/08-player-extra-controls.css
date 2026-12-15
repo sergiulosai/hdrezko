@@ -492,4 +492,220 @@
             z-index: 0;
         }
 
+        /* === R4 EXTRA PANEL START === */
+        body.r4-extra-panel-top #cdnplayer.r4-has-extra-panel #oframecdnplayer .r4-player-top-bar {
+            top: var(--r4-extra-top-bar-offset, 0px) !important;
+        }
+
+        .r4-player-extra-mode-enabled .r4-player-extra-mode-hidden {
+            display: none !important;
+        }
+
+        #cdnplayer.r4-has-extra-panel:not(:fullscreen) {
+            position: relative;
+        }
+
+        .r4-player-extra-panel {
+            display: none !important;
+            position: absolute !important;
+            left: var(--r4-extra-inset-l, calc(10px * var(--r4-extra-scale, 1))) !important;
+            right: var(--r4-extra-inset-r, calc(10px * var(--r4-extra-scale, 1))) !important;
+            bottom: var(--r4-extra-inset-b, calc(10px * var(--r4-extra-scale, 1))) !important;
+            top: auto !important;
+            z-index: 4 !important;
+            box-sizing: border-box !important;
+            flex-direction: row !important;
+            flex-wrap: nowrap !important;
+            align-items: stretch !important;
+            justify-content: flex-start !important;
+            gap: var(--r4-extra-bar-gap, calc(10px * var(--r4-extra-scale, 1))) !important;
+            height: var(--r4-extra-bar-h, calc(35px * var(--r4-extra-scale, 1))) !important;
+            min-height: var(--r4-extra-bar-h, calc(35px * var(--r4-extra-scale, 1))) !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            background: transparent !important;
+            border: 0 !important;
+            box-shadow: none !important;
+            pointer-events: none !important;
+            user-select: none !important;
+            -webkit-user-select: none !important;
+            opacity: 1 !important;
+            transition: opacity 0.2s ease !important;
+        }
+
+        body.r4-extra-panel-has-tools #cdnplayer.r4-has-extra-panel > .r4-player-extra-panel {
+            display: flex !important;
+        }
+
+        body.r4-extra-panel-top #cdnplayer.r4-has-extra-panel > .r4-player-extra-panel {
+            top: var(--r4-extra-inset-b, calc(10px * var(--r4-extra-scale, 1))) !important;
+            bottom: auto !important;
+        }
+
+        body.r4-extra-panel-bottom #cdnplayer.r4-has-extra-panel > .r4-player-extra-panel {
+            top: auto !important;
+            bottom: var(--r4-extra-inset-b, calc(10px * var(--r4-extra-scale, 1))) !important;
+        }
+
+        #cdnplayer.r4-trailer-active > .r4-player-extra-panel,
+        #cdnplayer-container.r4-trailer-active .r4-player-extra-panel {
+            display: none !important;
+        }
+
+        #cdnplayer:has(> #oframecdnplayer.r4-player-idle) > .r4-player-extra-panel,
+        body.r4-player-idle #cdnplayer > .r4-player-extra-panel {
+            opacity: 0 !important;
+            pointer-events: none !important;
+        }
+
+        #cdnplayer:has(> #oframecdnplayer.r4-player-idle) > .r4-player-extra-panel *,
+        body.r4-player-idle #cdnplayer > .r4-player-extra-panel * {
+            pointer-events: none !important;
+        }
+
+        .r4-player-extra-panel .r4-extra-block,
+        .r4-player-extra-panel .r4-extra-statusbar-slot {
+            display: none !important;
+        }
+
+        body.r4-player-extra-nav-enabled .r4-player-extra-panel .r4-extra-block-nav {
+            display: inline-flex !important;
+        }
+        body.r4-player-statusbar-enabled .r4-player-extra-panel .r4-extra-statusbar-slot {
+            display: flex !important;
+        }
+        body.r4-player-extra-seek-enabled .r4-player-extra-panel .r4-extra-block-seek {
+            display: inline-flex !important;
+        }
+        body.r4-player-extra-speed-enabled .r4-player-extra-panel .r4-extra-block-speed {
+            display: inline-flex !important;
+        }
+        body.r4-player-extra-subtitles-enabled .r4-player-extra-panel .r4-extra-block-subtitles {
+            display: inline-flex !important;
+        }
+        body.r4-player-extra-mode-enabled .r4-player-extra-panel .r4-extra-block-mode {
+            display: inline-flex !important;
+        }
+
+        .r4-player-extra-panel .r4-extra-statusbar-slot {
+            flex: 1 1 0% !important;
+            min-width: 0 !important;
+            height: 100% !important;
+            align-items: stretch !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            overflow: hidden !important;
+            pointer-events: auto !important;
+        }
+
+        .r4-player-extra-panel .r4-extra-spacer {
+            display: none !important;
+        }
+
+        body:not(.r4-player-statusbar-enabled) .r4-player-extra-panel .r4-extra-spacer {
+            display: block !important;
+            flex: 1 1 0% !important;
+            min-width: 0 !important;
+            pointer-events: none !important;
+        }
+
+        .r4-player-extra-panel .r4-extra-block {
+            flex: 0 0 auto !important;
+            align-items: center !important;
+            justify-content: center !important;
+            height: 100% !important;
+            box-sizing: border-box !important;
+            padding: 0 calc(4px * var(--r4-extra-scale, 1)) !important;
+            gap: calc(2px * var(--r4-extra-scale, 1)) !important;
+            background: var(--r4-extra-bar-bg, rgba(23, 35, 34, 0.7)) !important;
+            border-radius: var(--r4-extra-bar-radius, calc(2.3px * var(--r4-extra-scale, 1))) !important;
+            pointer-events: auto !important;
+            overflow: hidden !important;
+        }
+
+        .r4-player-extra-panel .r4-extra-block.r4-extra-block-duo {
+            width: var(--r4-play-btn-w, calc(40px * var(--r4-extra-scale, 1))) !important;
+            min-width: var(--r4-play-btn-w, calc(40px * var(--r4-extra-scale, 1))) !important;
+            max-width: var(--r4-play-btn-w, calc(40px * var(--r4-extra-scale, 1))) !important;
+            padding: 0 calc(2px * var(--r4-extra-scale, 1)) !important;
+            gap: 0 !important;
+            justify-content: space-between !important;
+        }
+
+        .r4-player-extra-panel .r4-extra-btn {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            flex: 0 0 auto !important;
+            height: calc(var(--r4-extra-bar-h, calc(35px * var(--r4-extra-scale, 1))) - 6px * var(--r4-extra-scale, 1)) !important;
+            min-width: calc(22px * var(--r4-extra-scale, 1)) !important;
+            margin: 0 !important;
+            padding: 0 calc(2px * var(--r4-extra-scale, 1)) !important;
+            background: transparent !important;
+            border: 0 !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
+            color: #ffffff !important;
+            cursor: pointer !important;
+            outline: none !important;
+            opacity: 0.92 !important;
+            transition: color 0.12s ease, opacity 0.12s ease, transform 0.12s ease !important;
+        }
+
+        .r4-player-extra-panel .r4-extra-block-duo .r4-extra-btn {
+            flex: 1 1 0% !important;
+            min-width: 0 !important;
+            width: auto !important;
+            padding: 0 !important;
+        }
+
+        .r4-player-extra-panel .r4-extra-btn svg {
+            display: block !important;
+            width: calc(17px * var(--r4-extra-scale, 1)) !important;
+            height: calc(17px * var(--r4-extra-scale, 1)) !important;
+            flex: none !important;
+            pointer-events: none !important;
+        }
+
+        .r4-player-extra-panel .r4-extra-block-duo .r4-extra-btn svg {
+            width: calc(16px * var(--r4-extra-scale, 1)) !important;
+            height: calc(16px * var(--r4-extra-scale, 1)) !important;
+        }
+
+        .r4-player-extra-panel .r4-extra-btn:hover {
+            color: #3c9ab5 !important;
+            opacity: 1 !important;
+            background: transparent !important;
+        }
+
+        .r4-player-extra-panel .r4-extra-btn.r4-extra-btn-active {
+            color: #3c9ab5 !important;
+            opacity: 1 !important;
+        }
+
+        .r4-player-extra-panel .r4-extra-btn.r4-extra-btn-unavailable {
+            opacity: 0.35 !important;
+            cursor: default !important;
+        }
+
+        .r4-player-extra-panel .r4-extra-btn.r4-extra-btn-unavailable:hover {
+            color: #ffffff !important;
+            opacity: 0.35 !important;
+        }
+
+        .r4-player-extra-panel .r4-extra-readout {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+            font-size: calc(11.5px * var(--r4-extra-scale, 1)) !important;
+            line-height: 1 !important;
+            font-variant-numeric: tabular-nums !important;
+            color: #d6dde4 !important;
+            padding: 0 calc(4px * var(--r4-extra-scale, 1)) 0 calc(2px * var(--r4-extra-scale, 1)) !important;
+            white-space: nowrap !important;
+            user-select: none !important;
+        }
+        /* === R4 EXTRA PANEL END === */
+
         /* !css */

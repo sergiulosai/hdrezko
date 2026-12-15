@@ -521,6 +521,7 @@
         }
 
         .r4-setting-subtitles-extra .r4-subtitles-delete-method-radios,
+        .r4-setting-subtitles-extra .r4-subtitles-delete-method-checkboxes,
         .r4-setting-subtitles-extra .r4-subtitles-display-radios,
         .r4-setting-subtitles-extra .r4-subtitles-auto-load-radios,
         .r4-setting-subtitles-extra .r4-subtitles-lang-sort-radios,
@@ -601,6 +602,7 @@
         }
 
         .r4-setting-subtitles-extra .r4-subtitles-delete-method-radios .r4-custom-radio-item,
+        .r4-setting-subtitles-extra .r4-subtitles-delete-method-checkboxes .r4-custom-checkbox-item,
         .r4-setting-subtitles-extra .r4-subtitles-display-radios .r4-custom-radio-item,
         .r4-setting-subtitles-extra .r4-subtitles-auto-load-radios .r4-custom-radio-item,
         .r4-setting-subtitles-extra .r4-subtitles-lang-sort-radios .r4-custom-radio-item,
@@ -1044,6 +1046,18 @@
         .r4-setting-subtitles-extra .r4-subtitles-cache-clear-btn.is-confirming:hover {
             background: #2e859e !important;
             color: #ddd !important;
+        }
+        .r4-setting-subtitles-extra .r4-subtitles-delete-method-checkboxes .r4-subtitles-delete-count {
+            font-size: 11px;
+            opacity: .72;
+            font-variant-numeric: tabular-nums;
+        }
+        .r4-setting-subtitles-extra .r4-subtitles-delete-method-checkboxes .r4-subtitles-delete-count.is-zero {
+            opacity: .45;
+        }
+        .r4-setting-subtitles-extra .r4-subtitles-cache-clear-btn:disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-cache-clear-btn.is-disabled {
+            cursor: default !important;
         }
         .r4-subs-search-button {
             position: relative;

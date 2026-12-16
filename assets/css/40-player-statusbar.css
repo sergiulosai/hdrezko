@@ -37,7 +37,7 @@
             margin: 6px auto 10px !important;
         }
 
-        body:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default).r4-player-statusbar-enabled #player {
+        body:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #player {
             display: flow-root;
         }
 
@@ -99,12 +99,10 @@
             box-sizing: border-box !important;
             margin-left: auto !important;
             margin-right: auto !important;
-            padding-left: 0 !important;
-            padding-right: 0 !important;
         }
 
-        html body.r4-player-statusbar-enabled:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #simple-seasons-tabs,
-        html body.r4-player-statusbar-enabled:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #player > .b-simple_seasons__list {
+        html body:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #simple-seasons-tabs,
+        html body:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #player > .b-simple_seasons__list {
             margin-top: 0 !important;
             padding-top: 0 !important;
         }

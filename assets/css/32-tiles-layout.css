@@ -1686,7 +1686,8 @@
         body:not(.b-theme__template__night):not(.r4-style-translators) .r4-tile-icon-censor-el.is-adult {
             color: #b91c1c !important;
         }
-        .r4-tile-icon-popularity-el {
+        .r4-tile-icon-el.r4-tile-icon-popularity-el,
+        .r4-tile-icon-el.r4-tile-icon-popularity-el[data-tile-icon="popularity"] {
             width: auto;
             min-width: 0;
             padding: 0;
@@ -1694,6 +1695,8 @@
             border: 0;
             border-radius: 0;
             background: transparent;
+            justify-content: flex-end;
+            text-align: right;
             font-size: 10px;
             font-weight: 400;
             font-variant-numeric: tabular-nums;
@@ -1701,9 +1704,10 @@
             opacity: .5;
             white-space: nowrap;
         }
-        .r4-tile-icon-popularity-el::before {
+        .r4-tile-icon-el.r4-tile-icon-popularity-el::before {
             content: attr(data-r4-badge);
             display: block;
+            text-align: right;
         }
 
         /* Compact width & layout for translator popularity tooltip ("Не можешь выбрать озвучку?") */

@@ -1705,13 +1705,14 @@
             content: attr(data-r4-badge);
             display: block;
         }
+
         /* Compact width & layout for translator popularity tooltip ("Не можешь выбрать озвучку?") */
         .r4-rgstats-tooltip,
         .b-rgstats__help_tooltip,
         .b-rgstats__tooltip,
         .b-rgstats__popup,
         :is(.tooltipster-base, .qtip, .tipsy, .ui-tooltip, .tooltip, .b-tooltip):has(.b-rgstats__list) {
-            width: min-content !important;
+            width: max-content !important;
             min-width: 0 !important;
             max-width: calc(100vw - 24px) !important;
             height: auto !important;
@@ -1770,6 +1771,8 @@
             font-variant-numeric: tabular-nums;
         }
         .r4-rgstats-tooltip .r4-rgstats-title,
+        .r4-rgstats-tooltip .b-rgstats__title,
+        .r4-rgstats-tooltip .b-rgstats__help_title,
         .r4-rgstats-tooltip .r4-rgstats-descr,
         .r4-rgstats-tooltip .b-rgstats__descr {
             width: auto !important;

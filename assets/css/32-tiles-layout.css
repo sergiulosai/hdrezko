@@ -451,9 +451,10 @@
             float: right;
             display: inline-flex;
             align-items: center;
-            justify-content: center;
-            width: 16px;
-            min-width: 16px;
+            justify-content: flex-end;
+            gap: 4px;
+            width: auto;
+            min-width: 0;
             height: 16px;
             padding: 8px 8px 0 0;
             box-sizing: content-box;
@@ -462,12 +463,13 @@
         .r4-subs-tiles .r4-subtitles-item-actions {
             float: none;
             margin-left: 0;
-            width: 16px;
-            min-width: 16px;
+            width: auto;
+            min-width: 0;
+            gap: 4px;
             padding: 0;
             height: 16px;
             box-sizing: border-box;
-            justify-content: center;
+            justify-content: flex-end;
             align-items: center;
         }
         .r4-subtitles-item-source-icon {
@@ -492,24 +494,24 @@
             width: 16px;
             height: 16px;
         }
-        .r4-subtitles-item .r4-subtitles-item-actions > *,
-        .r4-subtitles-item.is-saved .r4-subtitles-item-actions > *,
+        .r4-subtitles-item .r4-subtitles-item-actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"], .r4-subtitles-item-gen-btn),
+        .r4-subtitles-item.is-saved .r4-subtitles-item-actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"], .r4-subtitles-item-gen-btn),
         .r4-subtitles-item-actions > .is-saved {
             opacity: .4;
         }
-        .r4-subtitles-item.is-unsaved .r4-subtitles-item-actions > *,
+        .r4-subtitles-item.is-unsaved .r4-subtitles-item-actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"], .r4-subtitles-item-gen-btn),
         .r4-subtitles-item-actions > .is-unsaved {
             opacity: .1;
         }
-        .r4-subtitles-item.is-pinned .r4-subtitles-item-actions > * {
+        .r4-subtitles-item.is-pinned .r4-subtitles-item-actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"], .r4-subtitles-item-gen-btn) {
             opacity: .7;
         }
         .r4-subtitles-item.r4-subtitles-item-auto-gen .r4-subtitles-item-actions {
-            width: 16px;
-            min-width: 16px;
+            width: auto;
+            min-width: 0;
             flex: 0 0 auto;
-            justify-content: center;
-            gap: 0;
+            justify-content: flex-end;
+            gap: 4px;
         }
         .r4-subtitles-item-pct {
             display: inline-flex;
@@ -1196,6 +1198,7 @@
         }
         html body.r4-mark-watched-translators .b-translator__item.r4-watched:not(.active):not(.r4-toggle-translators-button) > img,
         html body.r4-mark-watched-translators .b-translator__item.r4-watched:not(.active):not(.r4-toggle-translators-button) > .r4-translator-flag,
+        html body.r4-mark-watched-translators .b-translator__item.r4-watched:not(.active):not(.r4-toggle-translators-button) > .r4-tile-icons,
         html body.r4-mark-watched-trailers .r4-trailers__list .r4-trailer__item.r4-watched:not(.active) > img.r4-trailer-flag,
         html body.r4-mark-watched-trailers .r4-trailers__list .r4-trailer__item.r4-watched:not(.active) > .r4-trailer-flag,
         html body.r4-mark-watched-trailers .r4-trailers__list .r4-trailer__item.r4-watched:not(.active) > .r4-trailer__actions,
@@ -1483,24 +1486,25 @@
         .r4-trailers__list .r4-trailer__actions {
             float: none !important;
             margin-left: 0 !important;
-            width: 16px !important;
-            min-width: 16px !important;
+            width: auto !important;
+            min-width: 0 !important;
             height: 16px !important;
+            gap: 4px !important;
             padding: 0 !important;
             box-sizing: border-box !important;
             display: inline-flex !important;
             align-items: center !important;
-            justify-content: center !important;
+            justify-content: flex-end !important;
             flex: none !important;
         }
-        .r4-trailer__item .r4-trailer__actions > *,
-        .r4-trailer__item.is-saved .r4-trailer__actions > * {
+        .r4-trailer__item .r4-trailer__actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"]),
+        .r4-trailer__item.is-saved .r4-trailer__actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"]) {
             opacity: .4;
         }
-        .r4-trailer__item.is-unsaved .r4-trailer__actions > * {
+        .r4-trailer__item.is-unsaved .r4-trailer__actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"]) {
             opacity: .1;
         }
-        .r4-trailer__item.is-pinned .r4-trailer__actions > * {
+        .r4-trailer__item.is-pinned .r4-trailer__actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"]) {
             opacity: .7;
         }
         .r4-trailers__list.is-picking-translate-source .r4-trailer__item.r4-eligible-translate-source input[type="checkbox"].r4-subtitles-source-checkbox,
@@ -1610,6 +1614,146 @@
         .r4-trailer-close:hover {
             background: #2e859e;
             color: #fff;
+        }
+
+        /* Tile right-side icons strip (right-to-left: watch, source, status, censor, popularity) */
+        .r4-tile-icons {
+            display: inline-flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 4px;
+            flex: none;
+            margin-left: auto;
+            height: 16px;
+            line-height: 1;
+            color: inherit;
+            vertical-align: middle;
+            pointer-events: auto;
+        }
+        body:not(.r4-style-translators):is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) .b-translator__item:not(.r4-toggle-translators-button) > .r4-tile-icons {
+            margin-left: 6px;
+        }
+        .r4-tile-icons.r4-tile-icons-inline {
+            margin-left: 5px;
+            vertical-align: -2px;
+        }
+        .r4-tile-icon-el[data-tile-icon] {
+            display: none !important;
+            align-items: center;
+            justify-content: center;
+            flex: none;
+            height: 16px;
+            line-height: 1;
+            color: inherit;
+            box-sizing: border-box;
+        }
+        .r4-tile-icon-el[data-tile-icon]:not(.r4-subtitles-item-source-icon) svg {
+            display: block;
+            width: 13px;
+            height: 13px;
+            flex: none;
+        }
+        .r4-tile-icon-el.r4-source-icon-builtin {
+            width: 14px;
+            min-width: 14px;
+            opacity: .42;
+        }
+        .r4-tile-icon-el.r4-source-icon-builtin svg {
+            width: 13px;
+            height: 13px;
+        }
+        body.r4-tile-icon-watch .r4-tile-icon-el[data-tile-icon="watch"] {
+            display: inline-flex !important;
+        }
+        body.r4-tile-icon-source .r4-tile-icon-el[data-tile-icon="source"] {
+            display: inline-flex !important;
+        }
+        body.r4-tile-icon-status .r4-tile-icon-el[data-tile-icon="status"] {
+            display: inline-flex !important;
+        }
+        body.r4-tile-icon-censor .r4-tile-icon-el[data-tile-icon="censor"] {
+            display: inline-flex !important;
+        }
+        body.r4-tile-icon-popularity .r4-tile-icon-el[data-tile-icon="popularity"] {
+            display: inline-flex !important;
+        }
+        body:not(.r4-tile-icon-watch):not(.r4-tile-icon-source):not(.r4-tile-icon-status):not(.r4-tile-icon-censor):not(.r4-tile-icon-popularity) .b-translator__item > .r4-tile-icons,
+        body:not(.r4-tile-icon-watch) .b-simple_season__item > .r4-tile-icons,
+        body:not(.r4-tile-icon-watch) .b-simple_episode__item > .r4-tile-icons,
+        body:not(.r4-tile-icon-watch):not(.r4-tile-icon-source):not(.r4-tile-icon-status):not(.r4-tile-icon-censor) .r4-trailers__list .r4-trailer__item > .r4-trailer__actions,
+        body:not(.r4-tile-icon-watch):not(.r4-tile-icon-source):not(.r4-tile-icon-status):not(.r4-tile-icon-censor) .r4-subtitles-list .r4-subtitles-item > .r4-subtitles-item-actions:not(:has(.r4-subtitles-item-gen-btn)) {
+            display: none !important;
+        }
+        body.r4-square-translators .b-translator__item:not(.r4-toggle-translators-button) > .r4-tile-icons,
+        body.r4-square-seasons .b-simple_season__item > .r4-tile-icons,
+        body.r4-square-episodes .b-simple_episode__item > .r4-tile-icons,
+        body.r4-square-trailers .r4-trailers__list .r4-trailer__item > .r4-tile-icons,
+        body.r4-square-subtitles .r4-subtitles-list .r4-subtitles-item > .r4-tile-icons {
+            display: none !important;
+        }
+        .r4-tile-icon-watch-el.is-unwatched {
+            opacity: .26;
+        }
+        .r4-tile-icon-watch-el.is-partial {
+            opacity: .76;
+        }
+        .r4-tile-icon-watch-el.is-watched {
+            opacity: .9;
+        }
+        .r4-tile-icon-status-el.is-unmarked {
+            opacity: .24;
+        }
+        .r4-tile-icon-status-el.is-saved {
+            opacity: .68;
+        }
+        .r4-tile-icon-status-el.is-pinned {
+            opacity: .92;
+        }
+        .r4-tile-icon-status-el.is-deleted {
+            opacity: .85;
+            color: #f87171 !important;
+        }
+        .r4-tile-icon-censor-el.is-minor {
+            opacity: .24;
+        }
+        .r4-tile-icon-censor-el.is-adult {
+            padding: 0 3px;
+            height: 15px;
+            border-radius: 3px;
+            border: 1px solid rgba(248, 113, 113, .72);
+            background: rgba(239, 68, 68, .18);
+            color: #fca5a5 !important;
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: -.02em;
+            line-height: 13px;
+            opacity: .95;
+            white-space: nowrap;
+        }
+        body:not(.b-theme__template__night):not(.r4-style-translators) .r4-tile-icon-censor-el.is-adult {
+            color: #b91c1c !important;
+            border-color: rgba(185, 28, 28, .65);
+            background: rgba(239, 68, 68, .12);
+        }
+        .r4-tile-icon-censor-el.is-adult::before {
+            content: attr(data-r4-badge);
+            display: block;
+        }
+        .r4-tile-icon-popularity-el {
+            padding: 0 3px;
+            height: 15px;
+            border-radius: 3px;
+            background: rgba(127, 127, 127, .2);
+            font-size: 10px;
+            font-weight: 600;
+            font-variant-numeric: tabular-nums;
+            line-height: 15px;
+            opacity: .78;
+            white-space: nowrap;
+        }
+        .r4-tile-icon-popularity-el::before {
+            content: attr(data-r4-badge);
+            display: block;
         }
         /* !css */
         

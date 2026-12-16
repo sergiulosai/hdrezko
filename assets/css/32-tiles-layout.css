@@ -422,7 +422,8 @@
             font-size: 14px;
             color: #fff;
             border-radius: 2.3px;
-            background: rgba(23, 35, 34, .7);
+            background: rgb(23, 35, 34);
+            opacity: 1;
             box-sizing: border-box !important;
             text-align: left !important;
         }
@@ -431,7 +432,7 @@
         }
         .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.active {
             color: #fff;
-            background: rgba(89, 105, 102, .7) !important;
+            background: rgb(89, 105, 102) !important;
         }
         .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item .r4-subtitles-item-lang,
         .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item .r4-subtitles-badge {
@@ -498,15 +499,11 @@
         }
         .r4-subtitles-item .r4-subtitles-item-actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"], .r4-subtitles-item-gen-btn),
         .r4-subtitles-item.is-saved .r4-subtitles-item-actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"], .r4-subtitles-item-gen-btn),
-        .r4-subtitles-item-actions > .is-saved {
-            opacity: .4;
-        }
         .r4-subtitles-item.is-unsaved .r4-subtitles-item-actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"], .r4-subtitles-item-gen-btn),
+        .r4-subtitles-item.is-pinned .r4-subtitles-item-actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"], .r4-subtitles-item-gen-btn),
+        .r4-subtitles-item-actions > .is-saved,
         .r4-subtitles-item-actions > .is-unsaved {
-            opacity: .1;
-        }
-        .r4-subtitles-item.is-pinned .r4-subtitles-item-actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"], .r4-subtitles-item-gen-btn) {
-            opacity: .7;
+            opacity: .5;
         }
         .r4-subtitles-item.r4-subtitles-item-auto-gen .r4-subtitles-item-actions {
             width: auto;
@@ -526,7 +523,7 @@
             font-variant-numeric: tabular-nums;
             letter-spacing: -0.01em;
             color: #d7e3e0;
-            opacity: .92 !important;
+            opacity: 1 !important;
             user-select: none;
         }
         .r4-subtitles-item-pct.is-running {
@@ -550,7 +547,7 @@
             line-height: 0;
             cursor: pointer;
             flex: none;
-            opacity: .4 !important;
+            opacity: .5 !important;
             outline: none !important;
             box-shadow: none !important;
         }
@@ -563,7 +560,7 @@
             opacity: 1 !important;
         }
         .r4-subtitles-item.r4-subtitles-item-auto-gen.active .r4-subtitles-item-gen-btn {
-            opacity: .4 !important;
+            opacity: .5 !important;
         }
         .r4-subtitles-item.r4-subtitles-item-auto-gen.active .r4-subtitles-item-gen-btn:hover {
             opacity: 1 !important;
@@ -634,7 +631,7 @@
             font-variant-numeric: tabular-nums;
         }
         .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item.r4-ineligible-translate-source:not(.r4-tile-translating) {
-            opacity: .35;
+            opacity: 1;
             cursor: default !important;
             pointer-events: auto;
         }
@@ -964,13 +961,13 @@
         body.r4-style-translators .r4-subtitles-list .r4-subtitles-item.r4-tile-translating,
         body.r4-style-translators .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.r4-tile-generating,
         body.r4-style-translators .r4-subtitles-list .r4-subtitles-item.r4-tile-generating {
-            background-color: rgba(23, 35, 34, .4) !important;
-            background-image: linear-gradient(90deg, rgba(23, 35, 34, .7) 0%, rgba(23, 35, 34, .7) var(--r4-tr-progress, 0%), transparent var(--r4-tr-progress, 0%), transparent 100%) !important;
+            background-color: rgb(23, 35, 34) !important;
+            background-image: linear-gradient(90deg, rgb(89, 105, 102) 0%, rgb(89, 105, 102) var(--r4-tr-progress, 0%), rgb(23, 35, 34) var(--r4-tr-progress, 0%), rgb(23, 35, 34) 100%) !important;
         }
         body.r4-style-translators .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.r4-tile-generating.active,
         body.r4-style-translators .r4-subtitles-list .r4-subtitles-item.r4-tile-generating.active {
-            background-color: rgba(23, 35, 34, .4) !important;
-            background-image: linear-gradient(90deg, rgba(89, 105, 102, .75) 0%, rgba(89, 105, 102, .75) var(--r4-tr-progress, 0%), rgba(23, 35, 34, .45) var(--r4-tr-progress, 0%), rgba(23, 35, 34, .45) 100%) !important;
+            background-color: rgb(45, 58, 57) !important;
+            background-image: linear-gradient(90deg, rgb(89, 105, 102) 0%, rgb(89, 105, 102) var(--r4-tr-progress, 0%), rgb(45, 58, 57) var(--r4-tr-progress, 0%), rgb(45, 58, 57) 100%) !important;
             color: #fff !important;
         }
         body.r4-style-translators .r4-subs-tiles .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.r4-tile-translating:hover,
@@ -978,21 +975,21 @@
         body.r4-style-translators .r4-subs-tiles .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.r4-tile-generating:hover,
         body.r4-style-translators .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.r4-tile-generating:hover,
         body.r4-style-translators .r4-subs-tiles .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.r4-tile-generating.active:hover {
-            background-color: rgba(23, 35, 34, .4) !important;
-            background-image: linear-gradient(90deg, rgba(46, 133, 158, .75) 0%, rgba(46, 133, 158, .75) var(--r4-tr-progress, 0%), rgba(46, 133, 158, .35) var(--r4-tr-progress, 0%), rgba(46, 133, 158, .35) 100%) !important;
+            background-color: rgb(31, 79, 93) !important;
+            background-image: linear-gradient(90deg, rgb(46, 133, 158) 0%, rgb(46, 133, 158) var(--r4-tr-progress, 0%), rgb(31, 79, 93) var(--r4-tr-progress, 0%), rgb(31, 79, 93) 100%) !important;
         }
         body:not(.r4-style-translators) .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.r4-tile-translating,
         body:not(.r4-style-translators) .r4-subtitles-list .r4-subtitles-item.r4-tile-translating,
         body:not(.r4-style-translators) .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.r4-tile-generating,
         body:not(.r4-style-translators) .r4-subtitles-list .r4-subtitles-item.r4-tile-generating {
-            background-color: rgba(23, 35, 34, 1) !important;
-            background-image: linear-gradient(90deg, rgba(45, 45, 45, .7) 0%, rgba(45, 45, 45, .7) var(--r4-tr-progress, 0%), transparent var(--r4-tr-progress, 0%), transparent 100%) !important;
+            background-color: rgb(23, 35, 34) !important;
+            background-image: linear-gradient(90deg, rgb(45, 45, 45) 0%, rgb(45, 45, 45) var(--r4-tr-progress, 0%), rgb(23, 35, 34) var(--r4-tr-progress, 0%), rgb(23, 35, 34) 100%) !important;
             color: #e6ecef !important;
         }
         body:not(.r4-style-translators) .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.r4-tile-generating.active,
         body:not(.r4-style-translators) .r4-subtitles-list .r4-subtitles-item.r4-tile-generating.active {
-            background-color: rgba(23, 35, 34, 1) !important;
-            background-image: linear-gradient(90deg, rgba(89, 105, 102, .75) 0%, rgba(89, 105, 102, .75) var(--r4-tr-progress, 0%), rgba(45, 45, 45, .4) var(--r4-tr-progress, 0%), rgba(45, 45, 45, .4) 100%) !important;
+            background-color: rgb(45, 45, 45) !important;
+            background-image: linear-gradient(90deg, rgb(89, 105, 102) 0%, rgb(89, 105, 102) var(--r4-tr-progress, 0%), rgb(45, 45, 45) var(--r4-tr-progress, 0%), rgb(45, 45, 45) 100%) !important;
             color: #ffffff !important;
         }
         body:not(.r4-style-translators) .r4-subs-tiles .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.r4-tile-translating:hover,
@@ -1000,15 +997,15 @@
         body:not(.r4-style-translators) .r4-subs-tiles .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.r4-tile-generating:hover,
         body:not(.r4-style-translators) .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.r4-tile-generating:hover,
         body:not(.r4-style-translators) .r4-subs-tiles .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.r4-tile-generating.active:hover {
-            background-color: rgba(23, 35, 34, 1) !important;
-            background-image: linear-gradient(90deg, rgba(68, 68, 68, .85) 0%, rgba(68, 68, 68, .85) var(--r4-tr-progress, 0%), rgba(45, 45, 45, .45) var(--r4-tr-progress, 0%), rgba(45, 45, 45, .45) 100%) !important;
+            background-color: rgb(45, 45, 45) !important;
+            background-image: linear-gradient(90deg, rgb(68, 68, 68) 0%, rgb(68, 68, 68) var(--r4-tr-progress, 0%), rgb(45, 45, 45) var(--r4-tr-progress, 0%), rgb(45, 45, 45) 100%) !important;
             color: #ffffff !important;
         }
         body.r4-style-translators .r4-subs-tiles .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item:not(.r4-tile-translating):not(.r4-tile-generating),
         body.r4-style-translators .r4-subs-tiles .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item:not(.r4-tile-translating):not(.r4-tile-generating):hover,
         body.r4-style-translators .r4-subs-tiles .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item.active:not(.r4-tile-translating):not(.r4-tile-generating),
         body.r4-style-translators .r4-subs-tiles .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item.active:hover:not(.r4-tile-translating):not(.r4-tile-generating) {
-            background: rgba(23, 35, 34, .7) !important;
+            background: rgb(23, 35, 34) !important;
             color: #fff !important;
             outline: none !important;
             box-shadow: none !important;
@@ -1172,49 +1169,29 @@
             display: none !important;
         }
 
-        html body.r4-mark-watched-seasons .b-simple_season__item.r4-watched:not(.active),
-        html body.r4-mark-watched-episodes .b-simple_episode__item.r4-watched:not(.active),
-        html body.r4-mark-watched-translators .b-translator__item.r4-watched:not(.active):not(.r4-toggle-translators-button),
-        html body.r4-mark-watched-translators .b-translator__item.r4-watched:not(.active):not(.r4-toggle-translators-button) > .r4-translator-label,
-        html body.r4-mark-watched-translators .b-translator__item.r4-watched:not(.active):not(.r4-toggle-translators-button) > a,
-        html body.r4-mark-watched-trailers .r4-trailers__list .r4-trailer__item.r4-watched:not(.active),
-        html body.r4-mark-watched-trailers .r4-trailers__list .r4-trailer__item.r4-watched:not(.active) > .r4-trailer__label,
-        html body.r4-mark-watched-subtitles .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.r4-watched:not(.active),
-        html body.r4-mark-watched-subtitles .r4-subtitles-list .r4-subtitles-item.r4-watched:not(.active) {
-            color: rgba(255, 255, 255, .35) !important;
+        /* Непрозрачные околоплеерные плитки (переопределение базы r4-style-translators) */
+        body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button),
+        body.r4-style-translators .b-simple_season__item,
+        body.r4-style-translators .b-simple_episode__item {
+            opacity: 1;
         }
-        html body.r4-mark-watched-seasons:not(.b-theme__template__night) .b-simple_season__item.r4-watched:not(.active),
-        html body.r4-mark-watched-episodes:not(.b-theme__template__night) .b-simple_episode__item.r4-watched:not(.active),
-        html body.r4-mark-watched-translators:not(.b-theme__template__night):not(.r4-style-translators) .b-translator__item.r4-watched:not(.active):not(.r4-toggle-translators-button),
-        html body.r4-mark-watched-translators:not(.b-theme__template__night):not(.r4-style-translators) .b-translator__item.r4-watched:not(.active):not(.r4-toggle-translators-button) > .r4-translator-label,
-        html body.r4-mark-watched-translators:not(.b-theme__template__night):not(.r4-style-translators) .b-translator__item.r4-watched:not(.active):not(.r4-toggle-translators-button) > a,
-        html body.r4-mark-watched-translators.r4-native-light-translators:not(.r4-style-translators) .b-translator__item.r4-watched:not(.active):not(.r4-toggle-translators-button),
-        html body.r4-mark-watched-trailers:not(.b-theme__template__night):not(.r4-style-translators) .r4-trailers__list .r4-trailer__item.r4-watched:not(.active),
-        html body.r4-mark-watched-trailers:not(.b-theme__template__night):not(.r4-style-translators) .r4-trailers__list .r4-trailer__item.r4-watched:not(.active) > .r4-trailer__label,
-        html body.r4-mark-watched-trailers.r4-native-light-translators:not(.r4-style-translators) .r4-trailers__list .r4-trailer__item.r4-watched:not(.active),
-        html body.r4-mark-watched-trailers.r4-native-light-translators:not(.r4-style-translators) .r4-trailers__list .r4-trailer__item.r4-watched:not(.active) > .r4-trailer__label,
-        html body.r4-mark-watched-subtitles:not(.b-theme__template__night):not(.r4-style-translators) .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.r4-watched:not(.active),
-        html body.r4-mark-watched-subtitles:not(.b-theme__template__night):not(.r4-style-translators) .r4-subtitles-list .r4-subtitles-item.r4-watched:not(.active),
-        html body.r4-mark-watched-subtitles.r4-native-light-translators:not(.r4-style-translators) .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.r4-watched:not(.active) {
-            color: rgba(0, 0, 0, .35) !important;
+        body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button):not(.active):not(:hover),
+        body.r4-style-translators .b-simple_season__item:not(.active):not(:hover),
+        body.r4-style-translators .b-simple_episode__item:not(.active):not(:hover) {
+            background: rgb(23, 35, 34) !important;
         }
-        html body.r4-mark-watched-translators .b-translator__item.r4-watched:not(.active):not(.r4-toggle-translators-button) > img,
-        html body.r4-mark-watched-translators .b-translator__item.r4-watched:not(.active):not(.r4-toggle-translators-button) > .r4-translator-flag,
-        html body.r4-mark-watched-translators .b-translator__item.r4-watched:not(.active):not(.r4-toggle-translators-button) > .r4-tile-icons,
-        html body.r4-mark-watched-trailers .r4-trailers__list .r4-trailer__item.r4-watched:not(.active) > img.r4-trailer-flag,
-        html body.r4-mark-watched-trailers .r4-trailers__list .r4-trailer__item.r4-watched:not(.active) > .r4-trailer-flag,
-        html body.r4-mark-watched-trailers .r4-trailers__list .r4-trailer__item.r4-watched:not(.active) > .r4-trailer__actions,
-        html body.r4-mark-watched-subtitles .r4-subtitles-list .r4-subtitles-item.r4-watched:not(.active) > img.r4-subtitles-item-flag,
-        html body.r4-mark-watched-subtitles .r4-subtitles-list .r4-subtitles-item.r4-watched:not(.active) > .r4-subtitles-item-flag,
-        html body.r4-mark-watched-subtitles .r4-subtitles-list .r4-subtitles-item.r4-watched:not(.active) > .r4-subtitles-item-lang,
-        html body.r4-mark-watched-subtitles .r4-subtitles-list .r4-subtitles-item.r4-watched:not(.active) > .r4-subtitles-item-actions {
-            opacity: .35 !important;
+        body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button).active,
+        body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button).active:hover,
+        body.r4-style-translators .b-simple_season__item.active,
+        body.r4-style-translators .b-simple_season__item.active:hover,
+        body.r4-style-translators .b-simple_episode__item.active,
+        body.r4-style-translators .b-simple_episode__item.active:hover {
+            background: rgb(89, 105, 102) !important;
         }
-        html body.r4-square-trailers.r4-mark-watched-trailers .r4-trailers__list .r4-trailer__item.r4-watched:not(.active) > :is(img.r4-trailer-flag, .r4-trailer-flag),
-        html body.r4-square-translators.r4-mark-watched-translators .b-translator__item.r4-watched:not(.active):not(.r4-toggle-translators-button) > :is(img, .r4-translator-flag),
-        html body.r4-square-subtitles.r4-mark-watched-subtitles .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.r4-watched:not(.active) > :is(img.r4-subtitles-item-flag, .r4-subtitles-item-flag) {
-            opacity: .25 !important;
-            filter: grayscale(45%);
+        .b-translator__item > :is(.r4-translator-label, a, img, .r4-translator-flag),
+        .r4-trailers__list .r4-trailer__item > :is(.r4-trailer__label, img.r4-trailer-flag, .r4-trailer-flag),
+        .r4-subtitles-list .r4-subtitles-item > :is(.r4-subtitles-item-title, img.r4-subtitles-item-flag, .r4-subtitles-item-flag, .r4-subtitles-item-lang) {
+            opacity: 1;
         }
 
         /* Trailers block (2 states only: native vs .r4-style-translators, always stays above translators/player) */
@@ -1419,7 +1396,8 @@
             color: #fff !important;
             border: 0 !important;
             border-radius: 2.3px !important;
-            background: rgba(23, 35, 34, .7) !important;
+            background: rgb(23, 35, 34) !important;
+            opacity: 1;
             transition: opacity 0.1s linear 0s, background 0.1s linear 0s, transform 0.1s linear 0s;
             box-sizing: border-box !important;
             text-align: left !important;
@@ -1434,7 +1412,7 @@
         }
         body.r4-style-translators .r4-trailers__list .r4-trailer__item.active,
         body.r4-style-translators .r4-trailers__list .r4-trailer__item.active:hover {
-            background: rgba(89, 105, 102, .7) !important;
+            background: rgb(89, 105, 102) !important;
             color: #fff !important;
         }
         .r4-trailer-flag {
@@ -1500,14 +1478,10 @@
             flex: none !important;
         }
         .r4-trailer__item .r4-trailer__actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"]),
-        .r4-trailer__item.is-saved .r4-trailer__actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"]) {
-            opacity: .4;
-        }
-        .r4-trailer__item.is-unsaved .r4-trailer__actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"]) {
-            opacity: .1;
-        }
+        .r4-trailer__item.is-saved .r4-trailer__actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"]),
+        .r4-trailer__item.is-unsaved .r4-trailer__actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"]),
         .r4-trailer__item.is-pinned .r4-trailer__actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"]) {
-            opacity: .7;
+            opacity: .5;
         }
         .r4-trailers__list.is-picking-translate-source .r4-trailer__item.r4-eligible-translate-source input[type="checkbox"].r4-subtitles-source-checkbox,
         .r4-trailers__list.is-picking-translate-source .r4-trailer__item.r4-eligible-translate-source .r4-subtitles-source-checkbox {
@@ -1516,7 +1490,7 @@
             justify-content: center;
         }
         .r4-trailers__list.is-picking-translate-source .r4-trailer__item.r4-ineligible-translate-source {
-            opacity: .35;
+            opacity: 1;
             cursor: default !important;
             pointer-events: auto;
         }
@@ -1524,7 +1498,7 @@
         body.r4-style-translators .r4-trailers__list.is-picking-translate-source .r4-trailer__item:hover,
         body.r4-style-translators .r4-trailers__list.is-picking-translate-source .r4-trailer__item.active,
         body.r4-style-translators .r4-trailers__list.is-picking-translate-source .r4-trailer__item.active:hover {
-            background: rgba(23, 35, 34, .7) !important;
+            background: rgb(23, 35, 34) !important;
             color: #fff !important;
             outline: none !important;
             box-shadow: none !important;
@@ -1649,6 +1623,7 @@
             height: 16px;
             line-height: 1;
             color: inherit;
+            opacity: .5;
             box-sizing: border-box;
         }
         .r4-tile-icon-el[data-tile-icon] svg {
@@ -1660,7 +1635,7 @@
         .r4-tile-icon-el.r4-source-icon-builtin {
             width: 16px;
             min-width: 16px;
-            opacity: .42;
+            opacity: .5;
         }
         body.r4-tile-icon-watch .r4-tile-icon-el[data-tile-icon="watch"] {
             display: inline-flex !important;
@@ -1691,50 +1666,39 @@
         body.r4-square-subtitles .r4-subtitles-list .r4-subtitles-item > .r4-tile-icons {
             display: none !important;
         }
-        .r4-tile-icon-watch-el.is-unwatched {
-            opacity: .26;
-        }
-        .r4-tile-icon-watch-el.is-partial {
-            opacity: .76;
-        }
-        .r4-tile-icon-watch-el.is-watched {
-            opacity: .9;
-        }
-        .r4-tile-icon-status-el.is-unmarked {
-            opacity: .24;
-        }
-        .r4-tile-icon-status-el.is-saved {
-            opacity: .68;
-        }
-        .r4-tile-icon-status-el.is-pinned {
-            opacity: .92;
+        .r4-tile-icon-watch-el.is-unwatched,
+        .r4-tile-icon-watch-el.is-partial,
+        .r4-tile-icon-watch-el.is-watched,
+        .r4-tile-icon-status-el.is-unmarked,
+        .r4-tile-icon-status-el.is-saved,
+        .r4-tile-icon-status-el.is-pinned,
+        .r4-tile-icon-status-el.is-deleted,
+        .r4-tile-icon-censor-el.is-minor,
+        .r4-tile-icon-censor-el.is-adult {
+            opacity: .5;
         }
         .r4-tile-icon-status-el.is-deleted {
-            opacity: .85;
             color: #f87171 !important;
-        }
-        .r4-tile-icon-censor-el.is-minor {
-            opacity: .24;
         }
         .r4-tile-icon-censor-el.is-adult {
             color: #fca5a5 !important;
-            opacity: .95;
         }
         body:not(.b-theme__template__night):not(.r4-style-translators) .r4-tile-icon-censor-el.is-adult {
             color: #b91c1c !important;
         }
         .r4-tile-icon-popularity-el {
             width: auto;
-            min-width: 16px;
-            padding: 0 3px;
+            min-width: 0;
+            padding: 0;
             height: 16px;
-            border-radius: 3px;
-            background: rgba(127, 127, 127, .2);
+            border: 0;
+            border-radius: 0;
+            background: transparent;
             font-size: 10px;
-            font-weight: 600;
+            font-weight: 400;
             font-variant-numeric: tabular-nums;
             line-height: 16px;
-            opacity: .78;
+            opacity: .5;
             white-space: nowrap;
         }
         .r4-tile-icon-popularity-el::before {

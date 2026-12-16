@@ -239,7 +239,7 @@
             min-height: 14px !important;
             flex: none !important;
             float: none !important;
-            position: static !important;
+            position: relative !important;
             top: auto !important;
             right: auto !important;
             bottom: auto !important;
@@ -264,8 +264,8 @@
 
         .r4-rgstats-help-icon {
             display: none;
-            width: 13px;
-            height: 13px;
+            width: 11.5px;
+            height: 11.5px;
             align-items: center;
             justify-content: center;
             flex: none;
@@ -273,8 +273,8 @@
         }
 
         .r4-rgstats-help-icon svg {
-            width: 13px;
-            height: 13px;
+            width: 11.5px;
+            height: 11.5px;
             display: block;
         }
 

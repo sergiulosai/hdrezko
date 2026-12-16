@@ -488,6 +488,8 @@
         }
         .r4-subtitles-item-source-icon svg {
             display: block;
+            width: 16px;
+            height: 16px;
             flex: none;
         }
         .r4-subtitles-item-source-icon.r4-source-icon-cc {
@@ -1642,25 +1644,23 @@
             align-items: center;
             justify-content: center;
             flex: none;
+            width: 16px;
+            min-width: 16px;
             height: 16px;
             line-height: 1;
             color: inherit;
             box-sizing: border-box;
         }
-        .r4-tile-icon-el[data-tile-icon]:not(.r4-subtitles-item-source-icon) svg {
+        .r4-tile-icon-el[data-tile-icon] svg {
             display: block;
-            width: 13px;
-            height: 13px;
+            width: 16px;
+            height: 16px;
             flex: none;
         }
         .r4-tile-icon-el.r4-source-icon-builtin {
-            width: 14px;
-            min-width: 14px;
+            width: 16px;
+            min-width: 16px;
             opacity: .42;
-        }
-        .r4-tile-icon-el.r4-source-icon-builtin svg {
-            width: 13px;
-            height: 13px;
         }
         body.r4-tile-icon-watch .r4-tile-icon-el[data-tile-icon="watch"] {
             display: inline-flex !important;
@@ -1717,37 +1717,23 @@
             opacity: .24;
         }
         .r4-tile-icon-censor-el.is-adult {
-            padding: 0 3px;
-            height: 15px;
-            border-radius: 3px;
-            border: 1px solid rgba(248, 113, 113, .72);
-            background: rgba(239, 68, 68, .18);
             color: #fca5a5 !important;
-            font-size: 9px;
-            font-weight: 700;
-            letter-spacing: -.02em;
-            line-height: 13px;
             opacity: .95;
-            white-space: nowrap;
         }
         body:not(.b-theme__template__night):not(.r4-style-translators) .r4-tile-icon-censor-el.is-adult {
             color: #b91c1c !important;
-            border-color: rgba(185, 28, 28, .65);
-            background: rgba(239, 68, 68, .12);
-        }
-        .r4-tile-icon-censor-el.is-adult::before {
-            content: attr(data-r4-badge);
-            display: block;
         }
         .r4-tile-icon-popularity-el {
+            width: auto;
+            min-width: 16px;
             padding: 0 3px;
-            height: 15px;
+            height: 16px;
             border-radius: 3px;
             background: rgba(127, 127, 127, .2);
             font-size: 10px;
             font-weight: 600;
             font-variant-numeric: tabular-nums;
-            line-height: 15px;
+            line-height: 16px;
             opacity: .78;
             white-space: nowrap;
         }

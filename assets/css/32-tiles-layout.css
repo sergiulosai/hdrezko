@@ -864,17 +864,15 @@
         body.r4-subs-column-off .r4-subtitles-list-wrapper.r4-subs-tiles {
             display: none !important;
         }
-        body:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) .r4-subtitles-list-wrapper.r4-subs-tiles,
-        body:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) .r4-subtitles-list-wrapper.r4-subs-tiles.hidden {
-            padding: var(--r4-styled-block-pad, 10px) !important;
-            margin: var(--r4-styled-block-mt, 0) var(--r4-styled-block-mr, 0) var(--r4-styled-block-mb, 0) var(--r4-styled-block-ml, 0) !important;
+        body:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) .r4-subtitles-list-wrapper.r4-subs-tiles {
+            padding: 10px !important;
             box-sizing: border-box;
         }
         body:not(.r4-style-translators):is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) .r4-subtitles-list-wrapper.r4-subs-tiles,
         body:not(.r4-style-translators):is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) .r4-subtitles-list-wrapper.r4-subs-tiles.hidden {
             background: var(--r4-native-block-bg, #1c1c1c) !important;
             padding: var(--r4-native-block-pad, 12px) !important;
-            margin: var(--r4-native-block-mt, 0) var(--r4-native-block-mr, 0) var(--r4-native-block-mb, 0) var(--r4-native-block-ml, 0) !important;
+            margin: var(--r4-native-block-mt, 0) 0 var(--r4-native-block-mb, 0) 0 !important;
             border-radius: var(--r4-native-block-radius, 0) !important;
             border: var(--r4-native-block-border, 0) !important;
             box-shadow: var(--r4-native-block-shadow, none) !important;

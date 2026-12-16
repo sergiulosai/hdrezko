@@ -1714,16 +1714,20 @@
             width: min-content !important;
             min-width: 0 !important;
             max-width: calc(100vw - 24px) !important;
+            height: auto !important;
             box-sizing: border-box !important;
         }
-        :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup, .tooltipster-base:has(.b-rgstats__list), .qtip:has(.b-rgstats__list), .tipsy:has(.b-rgstats__list), .ui-tooltip:has(.b-rgstats__list)) :is(.tooltipster-box, .tooltipster-content, .qtip-content, .tipsy-inner, .ui-tooltip-content, .tooltip-inner, .b-rgstats, .b-rgstats__list) {
+        :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup, .tooltipster-base:has(.b-rgstats__list), .qtip:has(.b-rgstats__list), .tipsy:has(.b-rgstats__list), .ui-tooltip:has(.b-rgstats__list), .tooltip:has(.b-rgstats__list), .b-tooltip:has(.b-rgstats__list)) :is(.tooltipster-box, .tooltipster-content, .qtip-content, .tipsy-inner, .ui-tooltip-content, .tooltip-inner, .b-rgstats, .b-rgstats__list) {
             width: auto !important;
             min-width: 0 !important;
             max-width: 100% !important;
+            height: auto !important;
             box-sizing: border-box !important;
         }
         .r4-rgstats-tooltip .b-rgstats__list,
         .b-rgstats__help_tooltip .b-rgstats__list {
+            width: max-content !important;
+            min-width: 100% !important;
             margin: 4px 0 !important;
             padding: 0 !important;
             list-style: none !important;
@@ -1736,7 +1740,7 @@
             justify-content: space-between !important;
             gap: 8px !important;
             width: 100% !important;
-            min-width: 0 !important;
+            min-width: max-content !important;
             margin: 0 !important;
             padding: 1px 0 !important;
             float: none !important;
@@ -1749,7 +1753,7 @@
             align-items: center !important;
             gap: 5px !important;
             width: auto !important;
-            min-width: 0 !important;
+            min-width: max-content !important;
             flex: 1 1 auto !important;
             white-space: nowrap !important;
         }

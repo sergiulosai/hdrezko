@@ -348,13 +348,13 @@
         }
 
         body.r4-style-translators .b-simple_seasons__list {
-            margin: -10px 0 0 0;
-            padding: 5px 0 10px 0;
+            margin: 0;
+            padding: 5px 10px 10px 10px;
         }
 
         body.r4-style-translators .b-simple_episodes__list {
             margin: 0;
-            padding: 5px 0 10px 0;
+            padding: 5px 10px 10px 10px;
         }
 
         body.r4-style-translators .b-translator__item,

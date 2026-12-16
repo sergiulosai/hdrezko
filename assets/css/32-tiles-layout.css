@@ -1738,7 +1738,8 @@
             box-sizing: border-box !important;
         }
         html body :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) :is(.r4-rgstats-row, .b-rgstats__list_item) {
-            position: static !important;
+            position: relative !important;
+            isolation: isolate !important;
             display: flex !important;
             align-items: center !important;
             justify-content: space-between !important;
@@ -1748,15 +1749,23 @@
             max-width: none !important;
             height: auto !important;
             margin: 0 !important;
-            padding: 2px 0 !important;
+            padding: 2px 4px !important;
             float: none !important;
             overflow: visible !important;
             text-overflow: clip !important;
             white-space: nowrap !important;
             box-sizing: border-box !important;
         }
+        html body :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) :is(.r4-rgstats-row, .b-rgstats__list_item) > :not(.r4-rgstats-left):not(.r4-rgstats-pct):not(.r4-rgstats-label):not(.r4-rgstats-flag):not(.b-rgstats__list_title):not(.b-rgstats__list_percent):not(.b-rgstats__percent),
+        html body :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) :is(.r4-rgstats-row, .b-rgstats__list_item) :is([class*="bar"], [class*="progress"], [class*="fill"], [class*="scale"], span[style*="width"], div[style*="width"]):not(.r4-rgstats-left):not(.r4-rgstats-label):not(.r4-rgstats-flag):not(.r4-rgstats-pct),
+        html body :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) :is(.r4-rgstats-row, .b-rgstats__list_item)::before,
+        html body :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) :is(.r4-rgstats-row, .b-rgstats__list_item)::after {
+            z-index: 0 !important;
+            pointer-events: none !important;
+        }
         html body :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) :is(.r4-rgstats-left, .b-rgstats__list_title) {
-            position: static !important;
+            position: relative !important;
+            z-index: 2 !important;
             display: inline-flex !important;
             align-items: center !important;
             gap: 5px !important;
@@ -1773,8 +1782,13 @@
             white-space: nowrap !important;
             box-sizing: border-box !important;
         }
+        html body :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) :is(.r4-rgstats-flag, .r4-rgstats-row img, .b-rgstats__list_item img) {
+            position: relative !important;
+            z-index: 3 !important;
+        }
         html body :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) .r4-rgstats-label {
-            position: static !important;
+            position: relative !important;
+            z-index: 3 !important;
             display: inline !important;
             flex: 0 1 auto !important;
             width: auto !important;
@@ -1788,7 +1802,8 @@
             white-space: nowrap !important;
         }
         html body :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) :is(.r4-rgstats-pct, .b-rgstats__list_percent, .b-rgstats__percent) {
-            position: static !important;
+            position: relative !important;
+            z-index: 2 !important;
             top: auto !important;
             right: auto !important;
             bottom: auto !important;

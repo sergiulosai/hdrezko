@@ -84,6 +84,50 @@
         body.r4-translator-flags .b-translator__item > img.r4-translator-flag {
             display: inline-block !important;
         }
+        .r4-rgstats-tooltip .r4-rgstats-flag,
+        .r4-rgstats-tooltip .r4-rgstats-flag.r4-flag-unknown {
+            display: none !important;
+            width: 16px !important;
+            height: 16px !important;
+            max-width: none !important;
+            flex: none !important;
+            margin: 0 !important;
+            vertical-align: middle;
+        }
+        .r4-rgstats-tooltip img.r4-rgstats-flag.r4-flag-fallback {
+            height: 11px !important;
+            margin: 2.5px 0 !important;
+            object-fit: cover;
+        }
+        .r4-rgstats-tooltip .r4-rgstats-flag.r4-flag-unknown {
+            min-width: 16px !important;
+            max-width: 16px !important;
+            height: 11px !important;
+            min-height: 11px !important;
+            max-height: 11px !important;
+            align-items: center;
+            justify-content: center;
+        }
+        body.r4-translator-flags .r4-rgstats-tooltip img.r4-rgstats-flag {
+            display: inline-block !important;
+        }
+        body.r4-translator-flags .r4-rgstats-tooltip .r4-rgstats-flag.r4-flag-unknown {
+            display: inline-flex !important;
+        }
+        body.r4-translator-flags .r4-rgstats-tooltip .r4-rgstats-row img,
+        body.r4-translator-flags .r4-rgstats-tooltip .b-rgstats__list_item img,
+        .r4-rgstats-tooltip .r4-rgstats-row img:not(.r4-rgstats-flag),
+        .r4-rgstats-tooltip .b-rgstats__list_item img:not(.r4-rgstats-flag) {
+            display: inline-block !important;
+            vertical-align: middle;
+            margin: 0 !important;
+            float: none !important;
+            flex: none;
+        }
+        body.r4-translator-flags-hidden .r4-rgstats-tooltip .r4-rgstats-row :is(img, .r4-rgstats-flag),
+        body.r4-translator-flags-hidden .r4-rgstats-tooltip .b-rgstats__list_item :is(img, .r4-rgstats-flag) {
+            display: none !important;
+        }
         body.r4-translators-block.r4-square-translators:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #translators-list.b-translators__list,
         body.r4-translators-block.r4-square-translators:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #translators-list:not(.b-translators__block),
         body.r4-translators-block.r4-square-translators:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) .b-translators__list {

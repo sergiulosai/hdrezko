@@ -87,45 +87,48 @@
         .r4-rgstats-tooltip .r4-rgstats-flag,
         .r4-rgstats-tooltip .r4-rgstats-flag.r4-flag-unknown {
             display: none !important;
-            width: 16px !important;
-            height: 16px !important;
-            max-width: none !important;
+        }
+        body.r4-style-translators .r4-rgstats-tooltip .r4-rgstats-flag,
+        body.r4-style-translators .r4-rgstats-tooltip .r4-rgstats-flag.r4-flag-unknown {
+            width: var(--r4-rgstats-flag-w, 16px) !important;
+            min-width: var(--r4-rgstats-flag-w, 16px) !important;
+            max-width: var(--r4-rgstats-flag-w, 16px) !important;
+            height: var(--r4-rgstats-flag-h, 11px) !important;
+            min-height: var(--r4-rgstats-flag-h, 11px) !important;
+            max-height: var(--r4-rgstats-flag-h, 11px) !important;
+            object-fit: cover !important;
             flex: none !important;
             margin: 0 !important;
             vertical-align: middle;
         }
-        .r4-rgstats-tooltip img.r4-rgstats-flag.r4-flag-fallback {
-            height: 11px !important;
-            margin: 2.5px 0 !important;
-            object-fit: cover;
+        body.r4-style-translators .r4-rgstats-tooltip img.r4-rgstats-flag.r4-flag-fallback {
+            width: var(--r4-rgstats-flag-w, 16px) !important;
+            height: var(--r4-rgstats-flag-h, 11px) !important;
+            margin: 0 !important;
+            object-fit: cover !important;
         }
-        .r4-rgstats-tooltip .r4-rgstats-flag.r4-flag-unknown {
-            min-width: 16px !important;
-            max-width: 16px !important;
-            height: 11px !important;
-            min-height: 11px !important;
-            max-height: 11px !important;
+        body.r4-style-translators .r4-rgstats-tooltip .r4-rgstats-flag.r4-flag-unknown {
             align-items: center;
             justify-content: center;
         }
-        body.r4-translator-flags .r4-rgstats-tooltip img.r4-rgstats-flag {
+        body.r4-style-translators.r4-translator-flags .r4-rgstats-tooltip img.r4-rgstats-flag {
             display: inline-block !important;
         }
-        body.r4-translator-flags .r4-rgstats-tooltip .r4-rgstats-flag.r4-flag-unknown {
+        body.r4-style-translators.r4-translator-flags .r4-rgstats-tooltip .r4-rgstats-flag.r4-flag-unknown {
             display: inline-flex !important;
         }
-        body.r4-translator-flags .r4-rgstats-tooltip .r4-rgstats-row img,
-        body.r4-translator-flags .r4-rgstats-tooltip .b-rgstats__list_item img,
-        .r4-rgstats-tooltip .r4-rgstats-row img:not(.r4-rgstats-flag),
-        .r4-rgstats-tooltip .b-rgstats__list_item img:not(.r4-rgstats-flag) {
+        body.r4-style-translators.r4-translator-flags .r4-rgstats-tooltip .r4-rgstats-row img,
+        body.r4-style-translators.r4-translator-flags .r4-rgstats-tooltip .b-rgstats__list_item img,
+        body.r4-style-translators .r4-rgstats-tooltip .r4-rgstats-row img:not(.r4-rgstats-flag),
+        body.r4-style-translators .r4-rgstats-tooltip .b-rgstats__list_item img:not(.r4-rgstats-flag) {
             display: inline-block !important;
             vertical-align: middle;
             margin: 0 !important;
             float: none !important;
             flex: none;
         }
-        body.r4-translator-flags-hidden .r4-rgstats-tooltip .r4-rgstats-row :is(img, .r4-rgstats-flag),
-        body.r4-translator-flags-hidden .r4-rgstats-tooltip .b-rgstats__list_item :is(img, .r4-rgstats-flag) {
+        body.r4-style-translators.r4-translator-flags-hidden .r4-rgstats-tooltip .r4-rgstats-row :is(img, .r4-rgstats-flag),
+        body.r4-style-translators.r4-translator-flags-hidden .r4-rgstats-tooltip .b-rgstats__list_item :is(img, .r4-rgstats-flag) {
             display: none !important;
         }
         body.r4-translators-block.r4-square-translators:is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default) #translators-list.b-translators__list,

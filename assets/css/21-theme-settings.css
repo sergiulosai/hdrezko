@@ -262,5 +262,238 @@
                 display: none !important;
             }
         }
+
+        html body #top-head .b-tophead-right .r4-tophead-mood,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-mood,
+        html body .b-tophead .b-tophead-right .r4-tophead-mood {
+            display: inline-flex !important;
+            flex-direction: row !important;
+            flex-wrap: nowrap !important;
+            flex: 0 0 auto !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: auto !important;
+            min-width: max-content !important;
+            max-width: none !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            gap: 0 !important;
+            line-height: 1 !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            top: 0 !important;
+            bottom: auto !important;
+            transform: none !important;
+            border: 0 !important;
+            background: transparent !important;
+            background-color: transparent !important;
+            background-image: none !important;
+            box-shadow: none !important;
+            outline: none !important;
+            appearance: none !important;
+            -webkit-appearance: none !important;
+            color: #3c9ab5 !important;
+            text-decoration: none !important;
+            text-transform: none !important;
+            text-indent: 0 !important;
+            overflow: visible !important;
+            font-family: var(--r4-site-font, Arial, Helvetica, sans-serif) !important;
+            font-size: 13px !important;
+            font-weight: 500 !important;
+            font-style: normal !important;
+            letter-spacing: normal !important;
+            vertical-align: middle !important;
+            cursor: pointer !important;
+            white-space: nowrap !important;
+            transition: color .15s ease !important;
+        }
+
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-tumblers) #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-tumblers) .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-tumblers) .b-tophead .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            flex: 0 0 auto !important;
+            width: 24px !important;
+            height: 24px !important;
+            min-width: 24px !important;
+            min-height: 24px !important;
+            border-radius: 50% !important;
+            margin: 0 6px 0 0 !important;
+            padding: 0 !important;
+            color: #3c9ab5 !important;
+            transition: color .15s ease !important;
+        }
+
+        html body.r4-header-buttons-labels:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body.r4-header-buttons-labels:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body.r4-header-buttons-labels:not(.r4-content-size-mobile) .b-tophead .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body.r4-header-buttons-tumblers:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body.r4-header-buttons-tumblers:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body.r4-header-buttons-tumblers:not(.r4-content-size-mobile) .b-tophead .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body.r4-header-buttons-both:not(.r4-content-size-mobile) #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body.r4-header-buttons-both:not(.r4-content-size-mobile) .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body.r4-header-buttons-both:not(.r4-content-size-mobile) .b-tophead .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon {
+            display: none !important;
+        }
+
+        html body.r4-header-buttons-icons #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body.r4-header-buttons-icons .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both):not(.r4-header-buttons-tumblers) #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body:not(.r4-header-buttons-labels):not(.r4-header-buttons-both):not(.r4-header-buttons-tumblers) .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon {
+            margin: 0 !important;
+        }
+
+        html body #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-circle-svg,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-circle-svg,
+        html body .b-tophead .b-tophead-right .r4-tophead-mood .r4-tophead-circle-svg {
+            display: block !important;
+            width: 100% !important;
+            height: 100% !important;
+            pointer-events: none !important;
+        }
+
+        html body #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-action-label,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-action-label,
+        html body .b-tophead .b-tophead-right .r4-tophead-mood .r4-tophead-action-label {
+            display: inline-flex !important;
+            align-items: center !important;
+            flex: 0 0 auto !important;
+            position: static !important;
+            float: none !important;
+            width: auto !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            top: 0 !important;
+            left: auto !important;
+            right: auto !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            color: #3c9ab5 !important;
+            text-decoration: none !important;
+            text-transform: none !important;
+            font-family: var(--r4-site-font, Arial, Helvetica, sans-serif) !important;
+            font-size: 13px !important;
+            font-weight: 500 !important;
+            font-style: normal !important;
+            letter-spacing: normal !important;
+            line-height: 1 !important;
+            white-space: nowrap !important;
+            transition: color .15s ease !important;
+        }
+
+        html body #top-head .b-tophead-right .r4-tophead-mood:hover,
+        html body #top-head .b-tophead-right .r4-tophead-mood:hover .r4-tophead-circle-icon,
+        html body #top-head .b-tophead-right .r4-tophead-mood:hover .r4-tophead-action-label,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-mood:hover,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-mood:hover .r4-tophead-circle-icon,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-mood:hover .r4-tophead-action-label,
+        html body #top-head .b-tophead-right .r4-tophead-mood:focus-visible,
+        html body #top-head .b-tophead-right .r4-tophead-mood:focus-visible .r4-tophead-circle-icon,
+        html body #top-head .b-tophead-right .r4-tophead-mood:focus-visible .r4-tophead-action-label,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-mood:focus-visible,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-mood:focus-visible .r4-tophead-circle-icon,
+        html body .b-tophead_wrapper .b-tophead-right .r4-tophead-mood:focus-visible .r4-tophead-action-label,
+        html body #top-head .b-tophead-right .r4-tophead-mood.active,
+        html body #top-head .b-tophead-right .r4-tophead-mood.active .r4-tophead-circle-icon,
+        html body #top-head .b-tophead-right .r4-tophead-mood.active .r4-tophead-action-label,
+        html body #top-head .b-tophead-right .r4-tophead-mood.r4-tophead-active,
+        html body #top-head .b-tophead-right .r4-tophead-mood.r4-tophead-active .r4-tophead-circle-icon,
+        html body #top-head .b-tophead-right .r4-tophead-mood.r4-tophead-active .r4-tophead-action-label {
+            color: #ddd !important;
+        }
+
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-tophead-mood,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-mood,
+        html body.r4-content-size-mobile.r4-header-buttons-tumblers #top-head .b-tophead-right .r4-tophead-mood,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-mood,
+        html body.r4-content-size-mobile .b-tophead_wrapper .b-tophead-right .r4-tophead-mood,
+        html body.r4-content-size-mobile.r4-header-buttons-labels .b-tophead_wrapper .b-tophead-right .r4-tophead-mood,
+        html body.r4-content-size-mobile.r4-header-buttons-tumblers .b-tophead_wrapper .b-tophead-right .r4-tophead-mood,
+        html body.r4-content-size-mobile.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-tophead-mood {
+            width: 24px !important;
+            min-width: 24px !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            max-height: 24px !important;
+            gap: 0 !important;
+        }
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body.r4-content-size-mobile.r4-header-buttons-tumblers #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body.r4-content-size-mobile .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body.r4-content-size-mobile.r4-header-buttons-labels .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body.r4-content-size-mobile.r4-header-buttons-tumblers .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+        html body.r4-content-size-mobile.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon {
+            display: inline-flex !important;
+            width: 24px !important;
+            min-width: 24px !important;
+            height: 24px !important;
+            min-height: 24px !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-tophead-mood .r4-hdr-tumbler,
+        html body.r4-content-size-mobile #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-action-label,
+        html body.r4-content-size-mobile.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-action-label,
+        html body.r4-content-size-mobile.r4-header-buttons-tumblers #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-action-label,
+        html body.r4-content-size-mobile.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-action-label,
+        html body.r4-content-size-mobile .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-hdr-tumbler,
+        html body.r4-content-size-mobile .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-action-label,
+        html body.r4-content-size-mobile.r4-header-buttons-labels .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-action-label,
+        html body.r4-content-size-mobile.r4-header-buttons-tumblers .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-action-label,
+        html body.r4-content-size-mobile.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-action-label {
+            display: none !important;
+        }
+
+        @media screen and (max-width: 590px) {
+            html body #top-head .b-tophead-right .r4-tophead-mood,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-mood,
+            html body.r4-header-buttons-tumblers #top-head .b-tophead-right .r4-tophead-mood,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-mood,
+            html body .b-tophead_wrapper .b-tophead-right .r4-tophead-mood,
+            html body.r4-header-buttons-labels .b-tophead_wrapper .b-tophead-right .r4-tophead-mood,
+            html body.r4-header-buttons-tumblers .b-tophead_wrapper .b-tophead-right .r4-tophead-mood,
+            html body.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-tophead-mood {
+                width: 24px !important;
+                min-width: 24px !important;
+                height: 24px !important;
+                min-height: 24px !important;
+                max-height: 24px !important;
+                gap: 0 !important;
+            }
+            html body #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+            html body.r4-header-buttons-tumblers #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+            html body .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+            html body.r4-header-buttons-labels .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+            html body.r4-header-buttons-tumblers .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon,
+            html body.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-circle-icon {
+                display: inline-flex !important;
+                width: 24px !important;
+                min-width: 24px !important;
+                height: 24px !important;
+                min-height: 24px !important;
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+            html body #top-head .b-tophead-right .r4-tophead-mood .r4-hdr-tumbler,
+            html body #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-action-label,
+            html body.r4-header-buttons-labels #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-action-label,
+            html body.r4-header-buttons-tumblers #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-action-label,
+            html body.r4-header-buttons-both #top-head .b-tophead-right .r4-tophead-mood .r4-tophead-action-label,
+            html body .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-hdr-tumbler,
+            html body .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-action-label,
+            html body.r4-header-buttons-labels .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-action-label,
+            html body.r4-header-buttons-tumblers .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-action-label,
+            html body.r4-header-buttons-both .b-tophead_wrapper .b-tophead-right .r4-tophead-mood .r4-tophead-action-label {
+                display: none !important;
+            }
+        }
         /* !css */
         

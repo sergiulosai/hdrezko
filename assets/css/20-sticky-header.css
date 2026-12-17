@@ -1042,9 +1042,9 @@
             line-height: 1 !important;
         }
 
-        html body.r4-sticky-header #top-head .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme),
-        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme),
-        html body.r4-sticky-header .b-tophead .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme) {
+        html body.r4-sticky-header #top-head .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme):not(.r4-tophead-mood),
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme):not(.r4-tophead-mood),
+        html body.r4-sticky-header .b-tophead .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme):not(.r4-tophead-mood) {
             display: inline-flex !important;
             align-items: center !important;
             justify-content: center !important;
@@ -1605,7 +1605,7 @@
             visibility: hidden !important;
         }
 
-        /* Circle header action icons (Досмотреть, Закладки, Вход, Регистрация, Поддержка, Правонарушения, Тема) */
+        /* Circle header action icons (Досмотреть, Закладки, Вход, Регистрация, Поддержка, Правонарушения, Настроение, Тема) */
         html body.r4-sticky-header #top-head .r4-tophead-circle-target,
         html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-circle-target,
         html body.r4-sticky-header .b-tophead .r4-tophead-circle-target {
@@ -1656,7 +1656,9 @@
         html body.r4-sticky-header #top-head .b-tophead-right .b-tophead-favorites,
         html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-support,
         html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-abuse,
-        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-search {
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-search,
+        html body.r4-sticky-header #top-head .b-tophead-right .r4-tophead-mood,
+        html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right .r4-tophead-mood {
             font-family: var(--r4-site-font, Arial, Helvetica, sans-serif) !important;
             font-size: 13px !important;
             font-weight: 500 !important;
@@ -1959,8 +1961,8 @@
         html body.r4-sticky-header.r4-content-size-mobile .b-tophead .b-tophead-right {
             gap: 8px !important;
         }
-        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme),
-        html body.r4-sticky-header.r4-content-size-mobile .b-tophead_wrapper .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme),
+        html body.r4-sticky-header.r4-content-size-mobile #top-head .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme):not(.r4-tophead-mood),
+        html body.r4-sticky-header.r4-content-size-mobile .b-tophead_wrapper .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme):not(.r4-tophead-mood),
         html body.r4-sticky-header.r4-content-size-mobile #top-head .r4-tophead-circle-target,
         html body.r4-sticky-header.r4-content-size-mobile .b-tophead_wrapper .r4-tophead-circle-target,
         html body.r4-sticky-header.r4-content-size-mobile .b-tophead .r4-tophead-circle-target,
@@ -2112,8 +2114,8 @@
             html body.r4-sticky-header .b-tophead .b-tophead-right {
                 gap: 8px !important;
             }
-            html body.r4-sticky-header #top-head .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme),
-            html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme),
+            html body.r4-sticky-header #top-head .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme):not(.r4-tophead-mood),
+            html body.r4-sticky-header .b-tophead_wrapper .b-tophead-right > *:not(ul):not(ol):not([class*="dropdown-list"]):not(.b-theme__switcher):not(.r4-tophead-theme):not(.r4-tophead-mood),
             html body.r4-sticky-header #top-head .r4-tophead-circle-target,
             html body.r4-sticky-header .b-tophead_wrapper .r4-tophead-circle-target,
             html body.r4-sticky-header .b-tophead .r4-tophead-circle-target,

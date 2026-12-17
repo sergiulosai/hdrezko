@@ -1720,24 +1720,6 @@
             max-height: none !important;
             box-sizing: border-box !important;
         }
-        html body.r4-style-translators :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup, .tooltipster-base:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .qtip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .tipsy:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .ui-tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .b-tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row))::before,
-        html body.r4-style-translators :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup, .tooltipster-base:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .qtip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .tipsy:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .ui-tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .b-tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row))::after,
-        html body.r4-style-translators :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup, .tooltipster-base:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .qtip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .tipsy:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .ui-tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .b-tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row)) :is(.tooltipster-box, .tooltipster-content, .qtip-content, .tipsy-inner, .ui-tooltip-content, .tooltip-inner, .b-rgstats, .b-rgstats__inner, .b-rgstats__content, .b-rgstats__help_tooltip, .b-rgstats__help_content, .b-rgstats__tooltip, .b-rgstats__popup)::before,
-        html body.r4-style-translators :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup, .tooltipster-base:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .qtip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .tipsy:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .ui-tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .b-tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row)) :is(.tooltipster-box, .tooltipster-content, .qtip-content, .tipsy-inner, .ui-tooltip-content, .tooltip-inner, .b-rgstats, .b-rgstats__inner, .b-rgstats__content, .b-rgstats__help_tooltip, .b-rgstats__help_content, .b-rgstats__tooltip, .b-rgstats__popup)::after {
-            display: none !important;
-            content: none !important;
-            border: 0 !important;
-        }
-        html body.r4-style-translators :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup, .tooltipster-base:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .qtip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .tipsy:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .ui-tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .b-tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row)) :is(.tooltipster-arrow, [class*="tooltipster-arrow"], .qtip-tip, .tipsy-arrow, .ui-tooltip-tip, .tooltip-arrow, .b-tooltip-arrow),
-        html body.r4-style-translators :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup, .tooltipster-base:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .qtip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .tipsy:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .ui-tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .b-tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row)) :is(.tooltipster-arrow, [class*="tooltipster-arrow"], .qtip-tip, .tipsy-arrow, .ui-tooltip-tip, .tooltip-arrow, .b-tooltip-arrow) * {
-            display: none !important;
-            width: 0 !important;
-            height: 0 !important;
-            border: 0 !important;
-            opacity: 0 !important;
-            visibility: hidden !important;
-            pointer-events: none !important;
-        }
         html body.r4-style-translators :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup, .tooltipster-base:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .qtip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .tipsy:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .ui-tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row), .b-tooltip:has(.b-rgstats__list, .b-rgstats__list_item, .r4-rgstats-tooltip, .r4-rgstats-row)) :is(.tooltipster-box, .tooltipster-content, .qtip-content, .tipsy-inner, .ui-tooltip-content, .tooltip-inner, .b-rgstats, .b-rgstats__inner, .b-rgstats__content, .b-rgstats__help_tooltip, .b-rgstats__help_content, .b-rgstats__tooltip, .b-rgstats__popup, table) {
             width: 100% !important;
             min-width: 0 !important;
@@ -1774,8 +1756,6 @@
             height: auto !important;
             margin: 0 !important;
             padding: 2px 8px !important;
-            padding-left: 8px !important;
-            padding-right: 8px !important;
             float: none !important;
             overflow: hidden !important;
             text-overflow: clip !important;
@@ -1784,8 +1764,8 @@
             font-size: 11px !important;
             line-height: 1.3 !important;
         }
-        html body.r4-style-translators :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) :is(.r4-rgstats-row, .b-rgstats__list_item) > :not(.r4-rgstats-left):not(.r4-rgstats-pct):not(.r4-rgstats-label):not(.r4-rgstats-flag):not(.b-rgstats__list_title):not(.b-rgstats__list_percent):not(.b-rgstats__percent):not(:has(.r4-rgstats-left, .r4-rgstats-label, .r4-rgstats-pct, .b-rgstats__list_title, .b-rgstats__list_percent, .b-rgstats__percent)),
-        html body.r4-style-translators :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) :is(.r4-rgstats-row, .b-rgstats__list_item) :is(.r4-rgstats-bar, [class*="bar"], [class*="progress"], [class*="fill"], [class*="scale"], [class*="bg"], span[style*="width"], div[style*="width"]):not(.r4-rgstats-left):not(.r4-rgstats-label):not(.r4-rgstats-flag):not(.r4-rgstats-pct):not(.b-rgstats__list_title):not(.b-rgstats__list_percent):not(.b-rgstats__percent):not(:has(.r4-rgstats-left, .r4-rgstats-label, .r4-rgstats-pct, .b-rgstats__list_title, .b-rgstats__list_percent, .b-rgstats__percent)) {
+        html body.r4-style-translators :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) :is(.r4-rgstats-row, .b-rgstats__list_item) > :not(.r4-rgstats-left):not(.r4-rgstats-pct):not(.r4-rgstats-label):not(.r4-rgstats-flag):not(.b-rgstats__list_title):not(.b-rgstats__list_percent):not(.b-rgstats__percent),
+        html body.r4-style-translators :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) :is(.r4-rgstats-row, .b-rgstats__list_item) :is(.r4-rgstats-bar, [class*="bar"], [class*="progress"], [class*="fill"], [class*="scale"], [class*="bg"], span[style*="width"], div[style*="width"]):not(.r4-rgstats-left):not(.r4-rgstats-label):not(.r4-rgstats-flag):not(.r4-rgstats-pct):not(.b-rgstats__list_title):not(.b-rgstats__list_percent):not(.b-rgstats__percent) {
             position: absolute !important;
             top: 0 !important;
             bottom: 0 !important;
@@ -1798,13 +1778,13 @@
             z-index: 0 !important;
             pointer-events: none !important;
         }
-        html body.r4-style-translators :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) :is(.r4-rgstats-row, .b-rgstats__list_item) > :not(.r4-rgstats-left):not(.r4-rgstats-pct):not(.r4-rgstats-label):not(.r4-rgstats-flag):not(.b-rgstats__list_title):not(.b-rgstats__list_percent):not(.b-rgstats__percent):not([style*="width"]):not(:has([style*="width"])):not(:has(.r4-rgstats-left, .r4-rgstats-label, .r4-rgstats-pct, .b-rgstats__list_title, .b-rgstats__list_percent, .b-rgstats__percent)),
-        html body.r4-style-translators :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) :is(.r4-rgstats-row, .b-rgstats__list_item) > :is(.r4-rgstats-bar, [class*="bar"], [class*="progress"], [class*="fill"], [class*="scale"], [class*="bg"]):not(.r4-rgstats-left):not(.r4-rgstats-label):not(.r4-rgstats-flag):not(.r4-rgstats-pct):not(.b-rgstats__list_title):not(.b-rgstats__list_percent):not(.b-rgstats__percent):not([style*="width"]):not(:has(.r4-rgstats-left, .r4-rgstats-label, .r4-rgstats-pct, .b-rgstats__list_title, .b-rgstats__list_percent, .b-rgstats__percent)) {
+        html body.r4-style-translators :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) :is(.r4-rgstats-row, .b-rgstats__list_item) > :not(.r4-rgstats-left):not(.r4-rgstats-pct):not(.r4-rgstats-label):not(.r4-rgstats-flag):not(.b-rgstats__list_title):not(.b-rgstats__list_percent):not(.b-rgstats__percent):not([style*="width"]):not(:has([style*="width"])),
+        html body.r4-style-translators :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) :is(.r4-rgstats-row, .b-rgstats__list_item) > :is(.r4-rgstats-bar, [class*="bar"], [class*="progress"], [class*="fill"], [class*="scale"], [class*="bg"]):not(.r4-rgstats-left):not(.r4-rgstats-label):not(.r4-rgstats-flag):not(.r4-rgstats-pct):not(.b-rgstats__list_title):not(.b-rgstats__list_percent):not(.b-rgstats__percent):not([style*="width"]) {
             right: 0 !important;
             width: 100% !important;
             max-width: none !important;
         }
-        html body.r4-style-translators :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) :is(.r4-rgstats-row, .b-rgstats__list_item) [style*="width"]:not(.r4-rgstats-left):not(.r4-rgstats-label):not(.r4-rgstats-flag):not(.r4-rgstats-pct):not(.b-rgstats__list_title):not(.b-rgstats__list_percent):not(.b-rgstats__percent):not(:has(.r4-rgstats-left, .r4-rgstats-label, .r4-rgstats-pct, .b-rgstats__list_title, .b-rgstats__list_percent, .b-rgstats__percent)) {
+        html body.r4-style-translators :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) :is(.r4-rgstats-row, .b-rgstats__list_item) [style*="width"]:not(.r4-rgstats-left):not(.r4-rgstats-label):not(.r4-rgstats-flag):not(.r4-rgstats-pct):not(.b-rgstats__list_title):not(.b-rgstats__list_percent):not(.b-rgstats__percent) {
             right: auto !important;
         }
         html body.r4-style-translators :is(.r4-rgstats-tooltip, .b-rgstats__help_tooltip, .b-rgstats__tooltip, .b-rgstats__popup) :is(.r4-rgstats-row, .b-rgstats__list_item)::before,
@@ -1830,7 +1810,6 @@
             text-overflow: ellipsis !important;
             white-space: nowrap !important;
             box-sizing: border-box !important;
-            background: none !important;
             font-size: 11px !important;
             line-height: 1.3 !important;
             font-weight: 400 !important;
@@ -1856,7 +1835,6 @@
             overflow: hidden !important;
             text-overflow: ellipsis !important;
             white-space: nowrap !important;
-            background: none !important;
             font-size: 11px !important;
             line-height: 1.3 !important;
             font-weight: 400 !important;

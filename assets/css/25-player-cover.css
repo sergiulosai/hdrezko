@@ -40,6 +40,22 @@
                 z-index: 1;
             }
 
+
+            /* Размывающий слой поверх видео при паузе */
+            body.r4-player-cover.r4-paused:not(.r4-playing) #cdnplayer:not(.r4-trailer-active) #oframecdnplayer::before {
+                content: '' !important;
+                position: absolute !important;
+                top: 0 !important;
+                left: 0 !important;
+                right: 0 !important;
+                bottom: 0 !important;
+                background: rgba(34, 45, 51, .72) !important;
+                -webkit-backdrop-filter: blur(14px) saturate(140%) !important;
+                backdrop-filter: blur(14px) saturate(140%) !important;
+                pointer-events: none !important;
+                z-index: 1 !important;
+            }
+
             /* !css */
 
             

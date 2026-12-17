@@ -34,8 +34,8 @@
                 background: radial-gradient(
                     circle at center,
                     transparent 20%,
-                    rgba(0, 0, 0, 0.6) 60%,
-                    rgba(0, 0, 0, 0.8) 100%
+                    rgba(0, 0, 0, 0.3) 60%,
+                    rgba(0, 0, 0, 0.6) 100%
                 );
                 z-index: 1;
             }
@@ -49,9 +49,13 @@
                 left: 0 !important;
                 right: 0 !important;
                 bottom: 0 !important;
-                background: rgba(34, 45, 51, .72) !important;
-                -webkit-backdrop-filter: blur(14px) saturate(140%) !important;
-                backdrop-filter: blur(14px) saturate(140%) !important;
+                background: radial-gradient(
+                    circle at center,
+                    transparent 20%,
+                    rgba(0, 0, 0, 0.3) 60%,
+                    rgba(0, 0, 0, 0.6) 100%
+                -webkit-backdrop-filter: blur(10px) !important;
+                backdrop-filter: blur(10px) !important;
                 pointer-events: none !important;
                 z-index: 1 !important;
             }

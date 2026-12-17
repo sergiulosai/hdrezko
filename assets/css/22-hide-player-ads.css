@@ -3,5 +3,8 @@
         body.r4-hide-prem-holder #b-post__prem_holder {
             display: none !important;
         }
+        body.r4-hide-network-issues #user-network-issues,
+        body.r4-hide-network-issues .b-player__network_issues_holder {
+            display: none !important;
+        }
         /* !css */
-        

@@ -54,6 +54,7 @@
                     transparent 20%,
                     rgba(0, 0, 0, 0.3) 60%,
                     rgba(0, 0, 0, 0.6) 100%
+                ) !important;
                 -webkit-backdrop-filter: blur(10px) !important;
                 backdrop-filter: blur(10px) !important;
                 pointer-events: none !important;

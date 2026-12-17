@@ -7,10 +7,12 @@
             float: none !important;
             flex: none;
         }
+        body.r4-translator-flags:not(.r4-square-translators) .b-translator__item:not(.r4-toggle-translators-button) > img,
         body.r4-style-translators.r4-translator-flags .b-translator__item > img,
         body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-translator-flags .b-translator__item > img {
             margin: 0 !important;
         }
+        body:not(.r4-square-translators):not(.r4-translator-flags) .b-translator__item:not(.r4-toggle-translators-button) > img:not(.r4-translator-flag),
         body.r4-style-translators:not(.r4-translator-flags) .b-translator__item > img:not(.r4-translator-flag),
         body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default):not(.r4-translator-flags) .b-translator__item > img:not(.r4-translator-flag) {
             flex: none;
@@ -60,6 +62,7 @@
             margin: 0 5px 0 0 !important;
             flex: none;
         }
+        body.r4-translator-flags:not(.r4-square-translators) .b-translator__item:not(.r4-toggle-translators-button) > .r4-translator-flag.r4-flag-unknown,
         body.r4-style-translators.r4-translator-flags .b-translator__item > .r4-translator-flag.r4-flag-unknown,
         body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-translator-flags .b-translator__item > .r4-translator-flag.r4-flag-unknown {
             margin: 0 !important;
@@ -78,8 +81,8 @@
             margin: 2.5px 0 !important;
             object-fit: cover;
         }
-        body:not(.r4-style-translators):is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default).r4-translator-flags .b-translator__item > img.r4-translator-flag.r4-flag-fallback {
-            margin: 2.5px 5px 2.5px 0 !important;
+        body:not(.r4-style-translators):is(:not(.r4-tiles-layout), .r4-content-size-mobile, .r4-content-size-default).r4-translator-flags:not(.r4-square-translators) .b-translator__item:not(.r4-toggle-translators-button) > img.r4-translator-flag.r4-flag-fallback {
+            margin: 2.5px 0 !important;
         }
         body.r4-translator-flags .b-translator__item > img.r4-translator-flag {
             display: inline-block !important;

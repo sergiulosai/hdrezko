@@ -190,6 +190,15 @@
             color: #ddd;
         }
 
+        .r4-superpanel > ul .r4-tooltip .tooltiptext,
+        .r4-superpanel > ul .r4-tooltip .tooltiptext small,
+        .r4-superpanel > ul .r4-feed-sort-notice,
+        .r4-superpanel > ul .r4-custom-radio-item,
+        .r4-superpanel > ul .r4-check,
+        .r4-superpanel > ul .r4-check > span {
+            font-size: 12px !important;
+        }
+
         .r4-superpanel > ul > li:first-child {
             position: sticky;
             top: 0;

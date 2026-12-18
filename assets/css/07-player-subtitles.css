@@ -1197,6 +1197,7 @@
 
         /* r4-sync-tool-css */
         .r4-setting-subtitles-extra .r4-subtitles-sync-method-radios,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-neuro-mode-radios,
         .r4-setting-subtitles-extra .r4-subtitles-sync-ai-provider-radios,
         .r4-setting-subtitles-extra .r4-subtitles-sync-segments-radios,
         .r4-setting-subtitles-extra .r4-subtitles-sync-segment-sec-radios,
@@ -1209,6 +1210,7 @@
             margin-top: 2px;
         }
         .r4-setting-subtitles-extra .r4-subtitles-sync-method-radios .r4-custom-radio-item,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-neuro-mode-radios .r4-custom-radio-item,
         .r4-setting-subtitles-extra .r4-subtitles-sync-ai-provider-radios .r4-custom-radio-item,
         .r4-setting-subtitles-extra .r4-subtitles-sync-segments-radios .r4-custom-radio-item,
         .r4-setting-subtitles-extra .r4-subtitles-sync-segment-sec-radios .r4-custom-radio-item,
@@ -1224,6 +1226,7 @@
         }
         .r4-setting-subtitles-extra .r4-subtitles-sync-method-block.is-disabled,
         .r4-setting-subtitles-extra .r4-subtitles-sync-options.is-disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-neuro-mode-block.is-disabled,
         .r4-setting-subtitles-extra .r4-subtitles-sync-ai-provider-block.is-disabled,
         .r4-setting-subtitles-extra .r4-subtitles-sync-segments-block.is-disabled,
         .r4-setting-subtitles-extra .r4-subtitles-sync-segment-sec-block.is-disabled,

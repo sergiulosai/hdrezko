@@ -1926,5 +1926,57 @@
         /* !r4-hotkey-arrow-glyphs */
         /* !r4-hotkey-checkboxes */
 
+        /* r4-settings-sync-css */
+        .r4-settings > ul .r4-subtitles-sync-fps-row {
+            display: grid !important;
+            grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+            gap: 6px !important;
+            margin-top: 6px !important;
+        }
+        .r4-settings > ul .r4-subtitles-sync-fps-row.is-hidden,
+        .r4-settings > ul .r4-subtitles-sync-anchors-grid.is-hidden {
+            display: none !important;
+        }
+        .r4-settings > ul .r4-subtitles-sync-fps-row select {
+            width: 100% !important;
+            min-width: 0 !important;
+            margin: 0 !important;
+        }
+        .r4-settings > ul .r4-subtitles-sync-anchors-grid {
+            display: grid !important;
+            grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+            gap: 6px 8px !important;
+            margin-top: 6px !important;
+        }
+        .r4-settings > ul .r4-subtitles-sync-anchors-grid > label {
+            display: flex !important;
+            flex-direction: column !important;
+            align-items: stretch !important;
+            gap: 3px !important;
+            font-size: 11px !important;
+            color: #bbb !important;
+            cursor: default !important;
+            min-width: 0 !important;
+        }
+        .r4-settings > ul .r4-subtitles-sync-anchor-input {
+            height: 26px !important;
+            margin: 0 !important;
+            padding: 3px 6px !important;
+            font-size: 11px !important;
+            font-variant-numeric: tabular-nums;
+        }
+        .r4-settings > ul button.r4-subtitles-sync-cache-clear-btn:disabled,
+        .r4-settings > ul button.r4-subtitles-sync-cache-clear-btn.is-disabled {
+            opacity: .42 !important;
+            pointer-events: none !important;
+            cursor: default !important;
+        }
+        .r4-settings > ul .r4-subtitles-sync-anchor-input:disabled {
+            opacity: .42 !important;
+            pointer-events: none !important;
+            cursor: default !important;
+        }
+        /* !r4-settings-sync-css */
+
         /* !css */
         

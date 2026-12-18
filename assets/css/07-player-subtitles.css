@@ -1202,7 +1202,6 @@
         .r4-setting-subtitles-extra .r4-subtitles-sync-segment-sec-radios,
         .r4-setting-subtitles-extra .r4-subtitles-sync-vad-radios,
         .r4-setting-subtitles-extra .r4-subtitles-sync-max-offset-radios,
-        .r4-setting-subtitles-extra .r4-subtitles-sync-reference-radios,
         .r4-setting-subtitles-extra .r4-subtitles-sync-linear-mode-radios {
             display: flex;
             flex-wrap: wrap;
@@ -1215,7 +1214,6 @@
         .r4-setting-subtitles-extra .r4-subtitles-sync-segment-sec-radios .r4-custom-radio-item,
         .r4-setting-subtitles-extra .r4-subtitles-sync-vad-radios .r4-custom-radio-item,
         .r4-setting-subtitles-extra .r4-subtitles-sync-max-offset-radios .r4-custom-radio-item,
-        .r4-setting-subtitles-extra .r4-subtitles-sync-reference-radios .r4-custom-radio-item,
         .r4-setting-subtitles-extra .r4-subtitles-sync-linear-mode-radios .r4-custom-radio-item {
             display: inline-flex;
             align-items: center;
@@ -1231,7 +1229,6 @@
         .r4-setting-subtitles-extra .r4-subtitles-sync-segment-sec-block.is-disabled,
         .r4-setting-subtitles-extra .r4-subtitles-sync-vad-sensitivity-block.is-disabled,
         .r4-setting-subtitles-extra .r4-subtitles-sync-max-offset-block.is-disabled,
-        .r4-setting-subtitles-extra .r4-subtitles-sync-reference-block.is-disabled,
         .r4-setting-subtitles-extra .r4-subtitles-sync-linear-block.is-disabled,
         .r4-setting-subtitles-extra .r4-subtitles-sync-piecewise-block.is-disabled,
         .r4-setting-subtitles-extra .r4-subtitles-sync-neuro-cache-block.is-disabled {

@@ -111,10 +111,12 @@
         body.r4-translators-collapse-manual .r4-translators-collapsed .r4-toggle-translators-button {
             transform: rotate(180deg);
         }
-        body.r4-translators-hide-enabled .b-translators__block:not(.r4-show-translators) .b-translator__item:not(.active):not(.r4-toggle-translators-button) {
+        body.r4-translators-hide-enabled .b-translators__block:not(.r4-show-translators) .b-translator__item:not(.active):not(.r4-toggle-translators-button),
+        body.r4-translators-hide-enabled .b-translators__block:not(.r4-show-translators) .b-translators__list > li:not(.b-translator__item):not(:has(.b-translator__item.active)) {
             display: none !important;
         }
-        body.r4-translators-collapse-manual .b-translators__block.r4-translators-collapsed .b-translator__item:not(.active):not(.r4-toggle-translators-button) {
+        body.r4-translators-collapse-manual .b-translators__block.r4-translators-collapsed .b-translator__item:not(.active):not(.r4-toggle-translators-button),
+        body.r4-translators-collapse-manual .b-translators__block.r4-translators-collapsed .b-translators__list > li:not(.b-translator__item):not(:has(.b-translator__item.active)) {
             display: none !important;
         }
 

@@ -663,6 +663,23 @@
             font-family: inherit;
             font-variant-numeric: tabular-nums;
         }
+        .r4-subtitles-list.is-picking-translate-source[data-pick-mode="sync"] .r4-subtitles-item.r4-eligible-translate-source .r4-subtitles-source-checkbox[data-sync-reference]:checked {
+            border: 1px solid #5bc0de !important;
+            position: relative;
+        }
+        .r4-subtitles-list.is-picking-translate-source[data-pick-mode="sync"] .r4-subtitles-item.r4-eligible-translate-source .r4-subtitles-source-checkbox[data-sync-reference]:checked::after {
+            content: "Э";
+            width: auto !important;
+            height: auto !important;
+            border: 0 !important;
+            transform: none !important;
+            margin: 0 !important;
+            color: #ffffff;
+            font-size: 10px;
+            font-weight: 700;
+            line-height: 1;
+            font-family: inherit;
+        }
         .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item.r4-ineligible-translate-source:not(.r4-tile-translating) {
             opacity: 1;
             cursor: default !important;
@@ -686,6 +703,10 @@
         }
         .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item.is-translate-selected {
             outline: none !important;
+        }
+        .r4-subs-bulk-master-checkbox:disabled {
+            opacity: .45;
+            cursor: default !important;
         }
         .r4-subs-bulk-action-tile {
             display: flex !important;

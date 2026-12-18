@@ -324,8 +324,20 @@
             display: none !important;
         }
 
-        body.r4-style-translators:not(.r4-tiles-layout) .b-translator__item,
-        body.r4-style-translators:is(.r4-content-size-mobile, .r4-content-size-default) .b-translator__item {
+        /* r4-hide-empty-translator-li-v1 */
+        :is(#translators-list.b-translators__list, .b-translators__list) > li:empty,
+        :is(#translators-list.b-translators__list, .b-translators__list) > li:not(.b-translator__item):not(:has(.b-translator__item)),
+        :is(#translators-list.b-translators__list, .b-translators__list) > li.r4-empty-translator-li,
+        :is(#translators-list.b-translators__list, .b-translators__list) > .b-translator__item.r4-empty-translator-li,
+        :is(#translators-list.b-translators__list, .b-translators__list) > .b-translator__item:is(.hidden, [hidden], [style*="display: none"], [style*="display:none"]) {
+            display: none !important;
+        }
+        :is(#translators-list.b-translators__list, .b-translators__list) > li:not(.b-translator__item):has(> .b-translator__item) {
+            display: contents !important;
+        }
+
+        body.r4-style-translators:not(.r4-tiles-layout) .b-translator__item:not(.hidden):not([hidden]):not([style*="display: none"]):not([style*="display:none"]):not(.r4-empty-translator-li),
+        body.r4-style-translators:is(.r4-content-size-mobile, .r4-content-size-default) .b-translator__item:not(.hidden):not([hidden]):not([style*="display: none"]):not([style*="display:none"]):not(.r4-empty-translator-li) {
             float: none !important;
             display: flex !important;
             align-items: center !important;
@@ -358,6 +370,14 @@
             padding: 5px 10px 10px 10px;
         }
 
+        /* r4-premium-seasons-episodes-padding-left-v1 */
+        body.r4-style-translators.b-premium_user__body .b-simple_seasons__list,
+        body.r4-style-translators.b-premium_user__body .b-simple_episodes__list,
+        body.r4-style-translators .b-premium_user__body .b-simple_seasons__list,
+        body.r4-style-translators .b-premium_user__body .b-simple_episodes__list {
+            padding-left: 10px !important;
+        }
+
         body.r4-style-translators .b-translator__item,
         body.r4-style-translators .b-simple_episode__item,
         body.r4-style-translators .b-simple_season__item {
@@ -374,6 +394,38 @@
         body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button):not(.active):not(:hover):not(.b-prem_translator):not(:has(.b-prem_translator)),
         body.r4-style-translators #translators-list .b-translator__item:not(.r4-toggle-translators-button):not(.active):not(:hover):not(.b-prem_translator):not(:has(.b-prem_translator)) > :is(.r4-translator-label, a),
         body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button):not(.active):not(:hover):not(.b-prem_translator):not(:has(.b-prem_translator)) > :is(.r4-translator-label, a) {
+            color: rgba(255, 255, 255, .75) !important;
+        }
+
+        /* r4-season-episode-tile-color-v1 */
+        body.r4-style-translators:not(.r4-premium-translator) #simple-seasons-tabs .b-simple_season__item:not(.active):not(:hover):not(.r4-watched),
+        body.r4-style-translators:not(.r4-premium-translator) .b-simple_seasons__list .b-simple_season__item:not(.active):not(:hover):not(.r4-watched),
+        body.r4-style-translators:not(.r4-premium-translator) .b-simple_season__item:not(.active):not(:hover):not(.r4-watched),
+        body.r4-style-translators:not(.r4-premium-translator) #simple-seasons-tabs .b-simple_season__item:not(.active):not(:hover):not(.r4-watched)::after,
+        body.r4-style-translators:not(.r4-premium-translator) .b-simple_season__item:not(.active):not(:hover):not(.r4-watched)::after,
+        body.r4-style-translators:not(.r4-premium-translator) #simple-seasons-tabs .b-simple_season__item:not(.active):not(:hover):not(.r4-watched) > :is(a, span):not(.r4-tile-icons):not(.r4-tile-icon-el),
+        body.r4-style-translators:not(.r4-premium-translator) .b-simple_season__item:not(.active):not(:hover):not(.r4-watched) > :is(a, span):not(.r4-tile-icons):not(.r4-tile-icon-el),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-seasons) #simple-seasons-tabs .b-simple_season__item.r4-watched:not(.active):not(:hover),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-seasons) .b-simple_seasons__list .b-simple_season__item.r4-watched:not(.active):not(:hover),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-seasons) .b-simple_season__item.r4-watched:not(.active):not(:hover),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-seasons) #simple-seasons-tabs .b-simple_season__item.r4-watched:not(.active):not(:hover)::after,
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-seasons) .b-simple_season__item.r4-watched:not(.active):not(:hover)::after,
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-seasons) #simple-seasons-tabs .b-simple_season__item.r4-watched:not(.active):not(:hover) > :is(a, span):not(.r4-tile-icons):not(.r4-tile-icon-el),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-seasons) .b-simple_season__item.r4-watched:not(.active):not(:hover) > :is(a, span):not(.r4-tile-icons):not(.r4-tile-icon-el),
+        body.r4-style-translators:not(.r4-premium-translator) #simple-episodes-tabs .b-simple_episode__item:not(.active):not(:hover):not(.r4-watched),
+        body.r4-style-translators:not(.r4-premium-translator) .b-simple_episodes__list .b-simple_episode__item:not(.active):not(:hover):not(.r4-watched),
+        body.r4-style-translators:not(.r4-premium-translator) .b-simple_episode__item:not(.active):not(:hover):not(.r4-watched),
+        body.r4-style-translators:not(.r4-premium-translator) #simple-episodes-tabs .b-simple_episode__item:not(.active):not(:hover):not(.r4-watched)::after,
+        body.r4-style-translators:not(.r4-premium-translator) .b-simple_episode__item:not(.active):not(:hover):not(.r4-watched)::after,
+        body.r4-style-translators:not(.r4-premium-translator) #simple-episodes-tabs .b-simple_episode__item:not(.active):not(:hover):not(.r4-watched) > :is(a, span):not(.r4-tile-icons):not(.r4-tile-icon-el),
+        body.r4-style-translators:not(.r4-premium-translator) .b-simple_episode__item:not(.active):not(:hover):not(.r4-watched) > :is(a, span):not(.r4-tile-icons):not(.r4-tile-icon-el),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-episodes) #simple-episodes-tabs .b-simple_episode__item.r4-watched:not(.active):not(:hover),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-episodes) .b-simple_episodes__list .b-simple_episode__item.r4-watched:not(.active):not(:hover),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-episodes) .b-simple_episode__item.r4-watched:not(.active):not(:hover),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-episodes) #simple-episodes-tabs .b-simple_episode__item.r4-watched:not(.active):not(:hover)::after,
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-episodes) .b-simple_episode__item.r4-watched:not(.active):not(:hover)::after,
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-episodes) #simple-episodes-tabs .b-simple_episode__item.r4-watched:not(.active):not(:hover) > :is(a, span):not(.r4-tile-icons):not(.r4-tile-icon-el),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-episodes) .b-simple_episode__item.r4-watched:not(.active):not(:hover) > :is(a, span):not(.r4-tile-icons):not(.r4-tile-icon-el) {
             color: rgba(255, 255, 255, .75) !important;
         }
 

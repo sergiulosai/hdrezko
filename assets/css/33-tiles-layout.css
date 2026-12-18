@@ -418,5 +418,19 @@
             padding: 0 !important;
             flex: none !important;
         }
+        /* r4-square-sync-css */
+        html body.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles.r4-square-subtitles .r4-subs-tiles .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item.r4-ineligible-translate-source:not(.r4-tile-translating):not(.r4-tile-syncing) {
+            cursor: default !important;
+        }
+        body.r4-square-subtitles .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.r4-tile-syncing > .r4-subtitles-item-actions {
+            display: inline-flex !important;
+            position: relative;
+            z-index: 2;
+        }
+        body.r4-square-subtitles .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.r4-tile-syncing > :is(img.r4-subtitles-item-flag, .r4-subtitles-item-flag, .r4-subtitles-item-flag.r4-flag-unknown) {
+            display: none !important;
+        }
+        /* !r4-square-sync-css */
+
         /* !css */
         

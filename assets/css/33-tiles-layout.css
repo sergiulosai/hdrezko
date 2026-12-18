@@ -35,14 +35,14 @@
         }
         body.r4-premium-translator .b-simple_season__item,
         body.r4-premium-translator .b-simple_season__item::after,
-        body.r4-premium-translator .b-simple_season__item *,
+        body.r4-premium-translator .b-simple_season__item *:not(.r4-tile-icons):not(.r4-tile-icons *):not(.r4-tile-icon-el),
         body.r4-premium-translator .b-simple_season__item.active,
         body.r4-premium-translator .b-simple_season__item:hover,
         body.r4-premium-translator.r4-mark-watched-seasons .b-simple_season__item.r4-watched:not(.active),
         body.r4-premium-translator.r4-mark-watched-seasons:not(.b-theme__template__night) .b-simple_season__item.r4-watched:not(.active),
         body.r4-premium-translator .b-simple_episode__item,
         body.r4-premium-translator .b-simple_episode__item::after,
-        body.r4-premium-translator .b-simple_episode__item *,
+        body.r4-premium-translator .b-simple_episode__item *:not(.r4-tile-icons):not(.r4-tile-icons *):not(.r4-tile-icon-el),
         body.r4-premium-translator .b-simple_episode__item.active,
         body.r4-premium-translator .b-simple_episode__item:hover,
         body.r4-premium-translator.r4-mark-watched-episodes .b-simple_episode__item.r4-watched:not(.active),
@@ -50,7 +50,7 @@
         body.r4-premium-translator .r4-subtitles-list .r4-subtitles-item,
         body.r4-premium-translator .r4-subtitles-list .r4-subtitles-item.active,
         body.r4-premium-translator .r4-subtitles-list .r4-subtitles-item:hover,
-        body.r4-premium-translator .r4-subtitles-list .r4-subtitles-item *:not(.r4-flag-unknown) {
+        body.r4-premium-translator .r4-subtitles-list .r4-subtitles-item *:not(.r4-flag-unknown):not(.r4-tile-icons):not(.r4-tile-icons *):not(.r4-subtitles-item-actions):not(.r4-subtitles-item-actions *):not(.r4-tile-icon-el) {
             color: #eebaff !important;
         }
         .b-translator__item > .r4-translator-flag.r4-flag-unknown {

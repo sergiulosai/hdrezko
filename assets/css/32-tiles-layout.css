@@ -451,15 +451,21 @@
             background: #243a40;
             color: #fff;
         }
-        .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.active {
-            color: #15adeb;
+        body.r4-style-translators .r4-subs-tiles .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.active,
+        .r4-subs-tiles .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.active {
+            color: #15adeb !important;
             background: rgb(23, 35, 34) !important;
             border: 1px solid #2e859e !important;
         }
-        .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.active:hover {
-            color: #15adeb;
+        body.r4-style-translators .r4-subs-tiles .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.active:hover,
+        .r4-subs-tiles .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.active:hover {
+            color: #15adeb !important;
             background: #243a40 !important;
             border: 1px solid #2e859e !important;
+        }
+        body.r4-style-translators .r4-subs-tiles .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.active .r4-subtitles-item-title,
+        body.r4-style-translators .r4-subs-tiles .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.active:hover .r4-subtitles-item-title {
+            color: #15adeb !important;
         }
         .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item .r4-subtitles-item-lang,
         .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item .r4-subtitles-badge {
@@ -1243,14 +1249,28 @@
         body.r4-style-translators .b-simple_episode__item.active {
             background: rgb(23, 35, 34) !important;
             border: 1px solid #2e859e !important;
-            color: #15adeb;
+            color: #15adeb !important;
         }
         body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button).active:hover,
         body.r4-style-translators .b-simple_season__item.active:hover,
         body.r4-style-translators .b-simple_episode__item.active:hover {
             background: #243a40 !important;
             border: 1px solid #2e859e !important;
-            color: #15adeb;
+            color: #15adeb !important;
+        }
+        body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button).active::after,
+        body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button).active:hover::after,
+        body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button).active *:not(.r4-flag-unknown):not(.r4-tile-icons):not(.r4-tile-icons *):not(.r4-tile-icon-el),
+        body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button).active:hover *:not(.r4-flag-unknown):not(.r4-tile-icons):not(.r4-tile-icons *):not(.r4-tile-icon-el),
+        body.r4-style-translators .b-simple_season__item.active::after,
+        body.r4-style-translators .b-simple_season__item.active:hover::after,
+        body.r4-style-translators .b-simple_season__item.active *:not(.r4-tile-icons):not(.r4-tile-icons *):not(.r4-tile-icon-el),
+        body.r4-style-translators .b-simple_season__item.active:hover *:not(.r4-tile-icons):not(.r4-tile-icons *):not(.r4-tile-icon-el),
+        body.r4-style-translators .b-simple_episode__item.active::after,
+        body.r4-style-translators .b-simple_episode__item.active:hover::after,
+        body.r4-style-translators .b-simple_episode__item.active *:not(.r4-tile-icons):not(.r4-tile-icons *):not(.r4-tile-icon-el),
+        body.r4-style-translators .b-simple_episode__item.active:hover *:not(.r4-tile-icons):not(.r4-tile-icons *):not(.r4-tile-icon-el) {
+            color: #15adeb !important;
         }
         .b-translator__item > :is(.r4-translator-label, a, img, .r4-translator-flag),
         .r4-trailers__list .r4-trailer__item > :is(.r4-trailer__label, img.r4-trailer-flag, .r4-trailer-flag),

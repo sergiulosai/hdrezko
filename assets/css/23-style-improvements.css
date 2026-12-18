@@ -370,6 +370,13 @@
             margin: 5px 5px 0 0;
         }
 
+        body.r4-style-translators #translators-list .b-translator__item:not(.r4-toggle-translators-button):not(.active):not(:hover):not(.b-prem_translator):not(:has(.b-prem_translator)),
+        body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button):not(.active):not(:hover):not(.b-prem_translator):not(:has(.b-prem_translator)),
+        body.r4-style-translators #translators-list .b-translator__item:not(.r4-toggle-translators-button):not(.active):not(:hover):not(.b-prem_translator):not(:has(.b-prem_translator)) > :is(.r4-translator-label, a),
+        body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button):not(.active):not(:hover):not(.b-prem_translator):not(:has(.b-prem_translator)) > :is(.r4-translator-label, a) {
+            color: rgba(255, 255, 255, .75) !important;
+        }
+
         body.r4-style-translators .b-translator__item:hover,
         body.r4-style-translators .b-simple_episode__item:hover,
         body.r4-style-translators .b-simple_season__item:hover {
@@ -381,6 +388,14 @@
         body.r4-style-translators .b-simple_episode__item.active,
         body.r4-style-translators .b-simple_season__item.active {
             background: rgb(23, 35, 34) !important;
+            border: 1px solid #2e859e !important;
+            color: #15adeb;
+        }
+
+        body.r4-style-translators .b-translator__item.active:hover,
+        body.r4-style-translators .b-simple_episode__item.active:hover,
+        body.r4-style-translators .b-simple_season__item.active:hover {
+            background: #243a40 !important;
             border: 1px solid #2e859e !important;
             color: #15adeb;
         }

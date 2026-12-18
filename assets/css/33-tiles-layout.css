@@ -215,11 +215,11 @@
             align-content: flex-start !important;
             width: 100% !important;
         }
-        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators .b-translators__block #translators-list li.b-translator__item:not(.r4-toggle-translators-button),
-        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators .b-translators__block .b-translator__item:not(.r4-toggle-translators-button),
-        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators #translators-list .b-translator__item:not(.r4-toggle-translators-button),
-        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators .b-translators__list .b-translator__item:not(.r4-toggle-translators-button),
-        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators .b-translator__item:not(.r4-toggle-translators-button) {
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators .b-translators__block #translators-list li.b-translator__item:not(.r4-toggle-translators-button):not(.hidden):not([hidden]):not([style*="display: none"]):not([style*="display:none"]):not(.r4-empty-translator-li),
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators .b-translators__block .b-translator__item:not(.r4-toggle-translators-button):not(.hidden):not([hidden]):not([style*="display: none"]):not([style*="display:none"]):not(.r4-empty-translator-li),
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators #translators-list .b-translator__item:not(.r4-toggle-translators-button):not(.hidden):not([hidden]):not([style*="display: none"]):not([style*="display:none"]):not(.r4-empty-translator-li),
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators .b-translators__list .b-translator__item:not(.r4-toggle-translators-button):not(.hidden):not([hidden]):not([style*="display: none"]):not([style*="display:none"]):not(.r4-empty-translator-li),
+        html body.r4-square-translators.r4-square-translators.r4-square-translators.r4-square-translators .b-translator__item:not(.r4-toggle-translators-button):not(.hidden):not([hidden]):not([style*="display: none"]):not([style*="display:none"]):not(.r4-empty-translator-li) {
             position: relative !important;
             float: none !important;
             flex: 0 0 auto !important;

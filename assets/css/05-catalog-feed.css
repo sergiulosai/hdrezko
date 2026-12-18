@@ -8,7 +8,7 @@
             margin-top: 6px;
             padding-top: 6px;
             border-top: 1px solid rgba(255, 255, 255, 0.08);
-            font-size: 11px;
+            font-size: 12px;
             color: #8a979d;
         }
         .r4-feed-setting-meta-stat {
@@ -21,7 +21,7 @@
             min-width: 96px !important;
             margin: 0 !important;
             padding: 2px 6px !important;
-            font-size: 11px !important;
+            font-size: 12px !important;
             background: #1a262d !important;
             color: #ddd !important;
             border: 1px solid #354750 !important;
@@ -31,7 +31,7 @@
             display: inline-block !important;
             margin: 0 0 0 auto !important;
             padding: 2px 8px !important;
-            font-size: 11px !important;
+            font-size: 12px !important;
             background: transparent !important;
             color: #ddd !important;
             border: 1px solid #2e859e !important;
@@ -306,8 +306,11 @@
             margin-bottom: 6px;
         }
         .r4-sp-feed-label {
-            font-size: 11px;
+            font-size: 12px;
             color: #8a979d;
+        }
+        .r4-superpanel .r4-feed-sort-notice {
+            font-size: 12px !important;
         }
         .r4-sp-feed-actions {
             display: flex;
@@ -322,7 +325,7 @@
             align-items: center;
             justify-content: space-between;
             gap: 8px;
-            font-size: 11px;
+            font-size: 12px;
             color: #8a979d;
             margin-top: 4px;
         }

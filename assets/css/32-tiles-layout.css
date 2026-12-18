@@ -2072,5 +2072,95 @@
             text-decoration: none !important;
             border-bottom: 0 !important;
         }
+        /* r4-tile-sync-css */
+        .r4-subs-sync-head-button:not(.is-disabled):not(:disabled):hover {
+            background-color: transparent !important;
+            box-shadow: none !important;
+            color: #ffffff;
+        }
+        .r4-subs-sync-head-button.is-disabled,
+        .r4-subs-sync-head-button:disabled {
+            opacity: .38;
+            cursor: default !important;
+        }
+        .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item.r4-ineligible-translate-source:not(.r4-tile-translating):not(.r4-tile-syncing) {
+            opacity: 1;
+            cursor: default !important;
+            pointer-events: auto;
+        }
+        .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item.r4-tile-syncing {
+            opacity: 1 !important;
+            cursor: pointer;
+        }
+        .r4-subtitles-item.r4-tile-syncing {
+            position: relative;
+            transition: --r4-tr-progress 0.25s linear;
+        }
+        body.r4-style-translators .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.r4-tile-syncing,
+        body.r4-style-translators .r4-subtitles-list .r4-subtitles-item.r4-tile-syncing {
+            background-color: rgb(23, 35, 34) !important;
+            background-image: linear-gradient(90deg, rgb(89, 105, 102) 0%, rgb(89, 105, 102) var(--r4-tr-progress, 0%), rgb(23, 35, 34) var(--r4-tr-progress, 0%), rgb(23, 35, 34) 100%) !important;
+        }
+        body.r4-style-translators .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.r4-tile-syncing.active,
+        body.r4-style-translators .r4-subtitles-list .r4-subtitles-item.r4-tile-syncing.active {
+            background-color: rgb(23, 35, 34) !important;
+            background-image: linear-gradient(90deg, rgb(45, 66, 65) 0%, rgb(45, 66, 65) var(--r4-tr-progress, 0%), rgb(23, 35, 34) var(--r4-tr-progress, 0%), rgb(23, 35, 34) 100%) !important;
+            border: 1px solid #2e859e !important;
+            color: #15adeb !important;
+        }
+        body.r4-style-translators .r4-subs-tiles .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.r4-tile-syncing:hover,
+        body.r4-style-translators .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.r4-tile-syncing:hover,
+        body.r4-style-translators .r4-subs-tiles .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.r4-tile-syncing.active:hover {
+            background-color: rgb(31, 79, 93) !important;
+            background-image: linear-gradient(90deg, rgb(46, 133, 158) 0%, rgb(46, 133, 158) var(--r4-tr-progress, 0%), rgb(31, 79, 93) var(--r4-tr-progress, 0%), rgb(31, 79, 93) 100%) !important;
+        }
+        body:not(.r4-style-translators) .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.r4-tile-syncing,
+        body:not(.r4-style-translators) .r4-subtitles-list .r4-subtitles-item.r4-tile-syncing {
+            background-color: rgb(23, 35, 34) !important;
+            background-image: linear-gradient(90deg, rgb(45, 45, 45) 0%, rgb(45, 45, 45) var(--r4-tr-progress, 0%), rgb(23, 35, 34) var(--r4-tr-progress, 0%), rgb(23, 35, 34) 100%) !important;
+            color: #e6ecef !important;
+        }
+        body:not(.r4-style-translators) .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.r4-tile-syncing.active,
+        body:not(.r4-style-translators) .r4-subtitles-list .r4-subtitles-item.r4-tile-syncing.active {
+            background-color: rgb(45, 45, 45) !important;
+            background-image: linear-gradient(90deg, rgb(89, 105, 102) 0%, rgb(89, 105, 102) var(--r4-tr-progress, 0%), rgb(45, 45, 45) var(--r4-tr-progress, 0%), rgb(45, 45, 45) 100%) !important;
+            color: #ffffff !important;
+        }
+        body:not(.r4-style-translators) .r4-subs-tiles .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.r4-tile-syncing:hover,
+        body:not(.r4-style-translators) .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.r4-tile-syncing:hover,
+        body:not(.r4-style-translators) .r4-subs-tiles .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.r4-tile-syncing.active:hover {
+            background-color: rgb(45, 45, 45) !important;
+            background-image: linear-gradient(90deg, rgb(68, 68, 68) 0%, rgb(68, 68, 68) var(--r4-tr-progress, 0%), rgb(45, 45, 45) var(--r4-tr-progress, 0%), rgb(45, 45, 45) 100%) !important;
+            color: #ffffff !important;
+        }
+        body.r4-style-translators .r4-subs-tiles .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item:not(.r4-tile-translating):not(.r4-tile-generating):not(.r4-tile-syncing),
+        body.r4-style-translators .r4-subs-tiles .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item:not(.r4-tile-translating):not(.r4-tile-generating):not(.r4-tile-syncing):hover,
+        body.r4-style-translators .r4-subs-tiles .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item.active:not(.r4-tile-translating):not(.r4-tile-generating):not(.r4-tile-syncing),
+        body.r4-style-translators .r4-subs-tiles .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item.active:hover:not(.r4-tile-translating):not(.r4-tile-generating):not(.r4-tile-syncing) {
+            background: rgb(23, 35, 34) !important;
+            color: rgba(255, 255, 255, .75) !important;
+            border: 1px solid transparent !important;
+            outline: none !important;
+            box-shadow: none !important;
+        }
+        body:not(.r4-style-translators) .r4-subs-tiles .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item:not(.r4-tile-translating):not(.r4-tile-generating):not(.r4-tile-syncing),
+        body:not(.r4-style-translators) .r4-subs-tiles .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item:not(.r4-tile-translating):not(.r4-tile-generating):not(.r4-tile-syncing):hover,
+        body:not(.r4-style-translators) .r4-subs-tiles .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item.active:not(.r4-tile-translating):not(.r4-tile-generating):not(.r4-tile-syncing),
+        body:not(.r4-style-translators) .r4-subs-tiles .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item.active:hover:not(.r4-tile-translating):not(.r4-tile-generating):not(.r4-tile-syncing) {
+            background: var(--r4-native-tile-bg, #2b2b2b) !important;
+            color: var(--r4-native-tile-color, #ddd) !important;
+            border: var(--r4-native-tile-border, 0) !important;
+            outline: none !important;
+            box-shadow: none !important;
+        }
+        .r4-subtitles-item.r4-tile-syncing .r4-subtitles-item-actions {
+            width: auto;
+            min-width: 14px;
+            flex: 0 0 auto;
+            justify-content: flex-end;
+            gap: 4px;
+        }
+        /* !r4-tile-sync-css */
+
         /* !css */
         

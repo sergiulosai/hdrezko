@@ -1195,6 +1195,118 @@
             overflow-wrap: anywhere;
         }
 
+        /* r4-sync-tool-css */
+        .r4-setting-subtitles-extra .r4-subtitles-sync-method-radios,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-ai-provider-radios,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-segments-radios,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-segment-sec-radios,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-vad-radios,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-max-offset-radios,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-reference-radios,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-linear-mode-radios {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px 10px;
+            margin-top: 2px;
+        }
+        .r4-setting-subtitles-extra .r4-subtitles-sync-method-radios .r4-custom-radio-item,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-ai-provider-radios .r4-custom-radio-item,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-segments-radios .r4-custom-radio-item,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-segment-sec-radios .r4-custom-radio-item,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-vad-radios .r4-custom-radio-item,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-max-offset-radios .r4-custom-radio-item,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-reference-radios .r4-custom-radio-item,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-linear-mode-radios .r4-custom-radio-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            margin: 0;
+            padding: 3px 0;
+            cursor: pointer;
+        }
+        .r4-setting-subtitles-extra .r4-subtitles-sync-method-block.is-disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-options.is-disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-ai-provider-block.is-disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-segments-block.is-disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-segment-sec-block.is-disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-vad-sensitivity-block.is-disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-max-offset-block.is-disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-reference-block.is-disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-linear-block.is-disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-piecewise-block.is-disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-neuro-cache-block.is-disabled {
+            opacity: .42;
+            pointer-events: none;
+        }
+        .r4-setting-subtitles-extra .r4-subtitles-sync-options.is-disabled .r4-subtitles-setting-block.is-disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-options.is-disabled .r4-subtitles-sync-piecewise-label.is-disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-options.is-disabled .r4-subtitles-sync-neuro-cache-label.is-disabled {
+            opacity: 1;
+        }
+        .r4-setting-subtitles-extra .r4-subtitles-sync-piecewise-label,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-neuro-cache-label {
+            transition: opacity .15s ease;
+            white-space: normal;
+            line-height: 1.35;
+        }
+        .r4-setting-subtitles-extra .r4-subtitles-sync-piecewise-label.is-disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-neuro-cache-label.is-disabled {
+            opacity: .42;
+            pointer-events: none;
+            cursor: default !important;
+        }
+        .r4-setting-subtitles-extra .r4-subtitles-sync-options select:disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-anchor-input:disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-cache-clear-btn:disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-cache-clear-btn.is-disabled {
+            opacity: .42;
+            pointer-events: none;
+            cursor: default !important;
+        }
+        .r4-setting-subtitles-extra .r4-subtitles-sync-fps-row {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 6px;
+            margin-top: 6px;
+        }
+        .r4-setting-subtitles-extra .r4-subtitles-sync-fps-row.is-hidden,
+        .r4-setting-subtitles-extra .r4-subtitles-sync-anchors-grid.is-hidden {
+            display: none !important;
+        }
+        .r4-setting-subtitles-extra .r4-subtitles-sync-fps-row select {
+            width: 100%;
+            min-width: 0;
+            margin: 0;
+        }
+        .r4-setting-subtitles-extra .r4-subtitles-sync-anchors-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 6px 8px;
+            margin-top: 6px;
+        }
+        .r4-setting-subtitles-extra .r4-subtitles-sync-anchors-grid > label {
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            gap: 3px;
+            font-size: 11px;
+            color: #bbb;
+            cursor: default;
+            min-width: 0;
+        }
+        .r4-setting-subtitles-extra .r4-subtitles-sync-anchor-input {
+            height: 26px !important;
+            margin: 0 !important;
+            padding: 3px 6px !important;
+            font-size: 11px !important;
+            font-variant-numeric: tabular-nums;
+        }
+        .r4-setting-subtitles-extra .r4-subtitles-sync-cache-clear-btn {
+            margin-top: 6px !important;
+            width: 100% !important;
+        }
+        /* !r4-sync-tool-css */
+
         /* !css */
 
         

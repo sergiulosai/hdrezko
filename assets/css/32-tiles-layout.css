@@ -439,7 +439,8 @@
             padding: 0 10px;
             height: 33px;
             font-size: 14px;
-            color: #fff;
+            color: rgba(255, 255, 255, .75);
+            border: 1px solid transparent;
             border-radius: 2.3px;
             background: rgb(23, 35, 34);
             opacity: 1;
@@ -447,11 +448,14 @@
             text-align: left !important;
         }
         .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item:hover {
-            background: #2e859e;
-        }
-        .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.active {
+            background: #243a40;
             color: #fff;
-            background: rgb(89, 105, 102) !important;
+        }
+        .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.active,
+        .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.active:hover {
+            color: #15adeb;
+            background: rgb(23, 35, 34) !important;
+            border: 1px solid #2e859e !important;
         }
         .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item .r4-subtitles-item-lang,
         .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item .r4-subtitles-badge {
@@ -522,7 +526,7 @@
         .r4-subtitles-item.is-pinned .r4-subtitles-item-actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"], .r4-subtitles-item-gen-btn),
         .r4-subtitles-item-actions > .is-saved,
         .r4-subtitles-item-actions > .is-unsaved {
-            opacity: .5;
+            opacity: .25;
         }
         .r4-subtitles-item.r4-subtitles-item-auto-gen .r4-subtitles-item-actions {
             width: auto;
@@ -566,7 +570,7 @@
             line-height: 0;
             cursor: pointer;
             flex: none;
-            opacity: .5 !important;
+            opacity: .25 !important;
             outline: none !important;
             box-shadow: none !important;
         }
@@ -579,7 +583,7 @@
             opacity: 1 !important;
         }
         .r4-subtitles-item.r4-subtitles-item-auto-gen.active .r4-subtitles-item-gen-btn {
-            opacity: .5 !important;
+            opacity: .25 !important;
         }
         .r4-subtitles-item.r4-subtitles-item-auto-gen.active .r4-subtitles-item-gen-btn:hover {
             opacity: 1 !important;
@@ -985,9 +989,10 @@
         }
         body.r4-style-translators .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.r4-tile-generating.active,
         body.r4-style-translators .r4-subtitles-list .r4-subtitles-item.r4-tile-generating.active {
-            background-color: rgb(45, 58, 57) !important;
-            background-image: linear-gradient(90deg, rgb(89, 105, 102) 0%, rgb(89, 105, 102) var(--r4-tr-progress, 0%), rgb(45, 58, 57) var(--r4-tr-progress, 0%), rgb(45, 58, 57) 100%) !important;
-            color: #fff !important;
+            background-color: rgb(23, 35, 34) !important;
+            background-image: linear-gradient(90deg, rgb(45, 66, 65) 0%, rgb(45, 66, 65) var(--r4-tr-progress, 0%), rgb(23, 35, 34) var(--r4-tr-progress, 0%), rgb(23, 35, 34) 100%) !important;
+            border: 1px solid #2e859e !important;
+            color: #15adeb !important;
         }
         body.r4-style-translators .r4-subs-tiles .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.r4-tile-translating:hover,
         body.r4-style-translators .r4-subtitles-list:not(.is-picking-translate-source) .r4-subtitles-item.r4-tile-translating:hover,
@@ -1025,7 +1030,8 @@
         body.r4-style-translators .r4-subs-tiles .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item.active:not(.r4-tile-translating):not(.r4-tile-generating),
         body.r4-style-translators .r4-subs-tiles .r4-subtitles-list.is-picking-translate-source .r4-subtitles-item.active:hover:not(.r4-tile-translating):not(.r4-tile-generating) {
             background: rgb(23, 35, 34) !important;
-            color: #fff !important;
+            color: rgba(255, 255, 255, .75) !important;
+            border: 1px solid transparent !important;
             outline: none !important;
             box-shadow: none !important;
         }
@@ -1207,11 +1213,20 @@
         body.r4-style-translators .b-simple_season__item,
         body.r4-style-translators .b-simple_episode__item {
             opacity: 1;
+            box-sizing: border-box;
+            border: 1px solid transparent;
+            color: rgba(255, 255, 255, .75);
         }
         body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button):not(.active):not(:hover),
         body.r4-style-translators .b-simple_season__item:not(.active):not(:hover),
         body.r4-style-translators .b-simple_episode__item:not(.active):not(:hover) {
             background: rgb(23, 35, 34) !important;
+        }
+        body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button):not(.active):hover,
+        body.r4-style-translators .b-simple_season__item:not(.active):hover,
+        body.r4-style-translators .b-simple_episode__item:not(.active):hover {
+            background: #243a40 !important;
+            color: #fff;
         }
         body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button).active,
         body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button).active:hover,
@@ -1219,7 +1234,9 @@
         body.r4-style-translators .b-simple_season__item.active:hover,
         body.r4-style-translators .b-simple_episode__item.active,
         body.r4-style-translators .b-simple_episode__item.active:hover {
-            background: rgb(89, 105, 102) !important;
+            background: rgb(23, 35, 34) !important;
+            border: 1px solid #2e859e !important;
+            color: #15adeb;
         }
         .b-translator__item > :is(.r4-translator-label, a, img, .r4-translator-flag),
         .r4-trailers__list .r4-trailer__item > :is(.r4-trailer__label, img.r4-trailer-flag, .r4-trailer-flag),
@@ -1428,8 +1445,8 @@
             margin: 0 !important;
             font-size: 14px !important;
             line-height: 20px !important;
-            color: #fff !important;
-            border: 0 !important;
+            color: rgba(255, 255, 255, .75) !important;
+            border: 1px solid transparent !important;
             border-radius: 2.3px !important;
             background: rgb(23, 35, 34) !important;
             opacity: 1;
@@ -1442,13 +1459,14 @@
             cursor: pointer;
         }
         body.r4-style-translators .r4-trailers__list .r4-trailer__item:hover {
-            background: #2e859e !important;
+            background: #243a40 !important;
             color: #fff !important;
         }
         body.r4-style-translators .r4-trailers__list .r4-trailer__item.active,
         body.r4-style-translators .r4-trailers__list .r4-trailer__item.active:hover {
-            background: rgb(89, 105, 102) !important;
-            color: #fff !important;
+            background: rgb(23, 35, 34) !important;
+            border: 1px solid #2e859e !important;
+            color: #15adeb !important;
         }
         .r4-trailer-flag {
             display: none;
@@ -1516,7 +1534,7 @@
         .r4-trailer__item.is-saved .r4-trailer__actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"]),
         .r4-trailer__item.is-unsaved .r4-trailer__actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"]),
         .r4-trailer__item.is-pinned .r4-trailer__actions > :is(.r4-subtitles-item-source-icon, [data-tile-icon="source"]) {
-            opacity: .5;
+            opacity: .25;
         }
         .r4-trailers__list.is-picking-translate-source .r4-trailer__item.r4-eligible-translate-source input[type="checkbox"].r4-subtitles-source-checkbox,
         .r4-trailers__list.is-picking-translate-source .r4-trailer__item.r4-eligible-translate-source .r4-subtitles-source-checkbox {
@@ -1534,7 +1552,8 @@
         body.r4-style-translators .r4-trailers__list.is-picking-translate-source .r4-trailer__item.active,
         body.r4-style-translators .r4-trailers__list.is-picking-translate-source .r4-trailer__item.active:hover {
             background: rgb(23, 35, 34) !important;
-            color: #fff !important;
+            color: rgba(255, 255, 255, .75) !important;
+            border: 1px solid transparent !important;
             outline: none !important;
             box-shadow: none !important;
         }
@@ -1628,6 +1647,9 @@
         }
 
         /* Tile right-side icons strip (right-to-left: watch, source, status, censor, popularity) */
+        body.r4-style-translators :is(.r4-tile-icons, .r4-subtitles-item-actions, .r4-trailer__actions) {
+            color: #fff !important;
+        }
         .r4-tile-icons {
             display: inline-flex;
             align-items: center;
@@ -1668,7 +1690,7 @@
             height: 14px;
             line-height: 1;
             color: inherit;
-            opacity: .5;
+            opacity: .25;
             box-sizing: border-box;
         }
         .r4-tile-icon-el[data-tile-icon] svg {
@@ -1680,7 +1702,7 @@
         .r4-tile-icon-el.r4-source-icon-builtin {
             width: 14px;
             min-width: 14px;
-            opacity: .5;
+            opacity: .25;
         }
         body.r4-tile-icon-watch .r4-tile-icon-el[data-tile-icon="watch"] {
             display: inline-flex !important;
@@ -1720,13 +1742,13 @@
         .r4-tile-icon-status-el.is-deleted,
         .r4-tile-icon-censor-el.is-minor,
         .r4-tile-icon-censor-el.is-adult {
-            opacity: .5;
+            opacity: .25;
         }
         .r4-tile-icon-status-el.is-deleted {
             color: #f87171 !important;
         }
         .r4-tile-icon-censor-el.is-adult {
-            color: #fca5a5 !important;
+            color: #ff7777 !important;
         }
         body:not(.b-theme__template__night):not(.r4-style-translators) .r4-tile-icon-censor-el.is-adult {
             color: #b91c1c !important;
@@ -1746,8 +1768,15 @@
             font-weight: 400;
             font-variant-numeric: tabular-nums;
             line-height: 14px;
-            opacity: .5;
+            opacity: .25;
             white-space: nowrap;
+        }
+        .r4-tile-icon-el.r4-tile-icon-popularity-el.is-top,
+        .r4-tile-icon-el.r4-tile-icon-popularity-el[data-tile-icon="popularity"].is-top {
+            color: #4ade80 !important;
+        }
+        body:not(.b-theme__template__night):not(.r4-style-translators) .r4-tile-icon-el.r4-tile-icon-popularity-el.is-top {
+            color: #16a34a !important;
         }
         .r4-tile-icon-el.r4-tile-icon-popularity-el::before {
             content: attr(data-r4-badge);

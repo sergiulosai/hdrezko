@@ -451,10 +451,14 @@
             background: #243a40;
             color: #fff;
         }
-        .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.active,
-        .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.active:hover {
+        .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.active {
             color: #15adeb;
             background: rgb(23, 35, 34) !important;
+            border: 1px solid #2e859e !important;
+        }
+        .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item.active:hover {
+            color: #15adeb;
+            background: #243a40 !important;
             border: 1px solid #2e859e !important;
         }
         .r4-subs-tiles .r4-subtitles-list .r4-subtitles-item .r4-subtitles-item-lang,
@@ -1217,6 +1221,12 @@
             border: 1px solid transparent;
             color: rgba(255, 255, 255, .75);
         }
+        body.r4-style-translators #translators-list .b-translator__item:not(.r4-toggle-translators-button):not(.active):not(:hover):not(.b-prem_translator):not(:has(.b-prem_translator)),
+        body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button):not(.active):not(:hover):not(.b-prem_translator):not(:has(.b-prem_translator)),
+        body.r4-style-translators #translators-list .b-translator__item:not(.r4-toggle-translators-button):not(.active):not(:hover):not(.b-prem_translator):not(:has(.b-prem_translator)) > :is(.r4-translator-label, a),
+        body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button):not(.active):not(:hover):not(.b-prem_translator):not(:has(.b-prem_translator)) > :is(.r4-translator-label, a) {
+            color: rgba(255, 255, 255, .75) !important;
+        }
         body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button):not(.active):not(:hover),
         body.r4-style-translators .b-simple_season__item:not(.active):not(:hover),
         body.r4-style-translators .b-simple_episode__item:not(.active):not(:hover) {
@@ -1229,12 +1239,16 @@
             color: #fff;
         }
         body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button).active,
-        body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button).active:hover,
         body.r4-style-translators .b-simple_season__item.active,
-        body.r4-style-translators .b-simple_season__item.active:hover,
-        body.r4-style-translators .b-simple_episode__item.active,
-        body.r4-style-translators .b-simple_episode__item.active:hover {
+        body.r4-style-translators .b-simple_episode__item.active {
             background: rgb(23, 35, 34) !important;
+            border: 1px solid #2e859e !important;
+            color: #15adeb;
+        }
+        body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button).active:hover,
+        body.r4-style-translators .b-simple_season__item.active:hover,
+        body.r4-style-translators .b-simple_episode__item.active:hover {
+            background: #243a40 !important;
             border: 1px solid #2e859e !important;
             color: #15adeb;
         }
@@ -1462,9 +1476,13 @@
             background: #243a40 !important;
             color: #fff !important;
         }
-        body.r4-style-translators .r4-trailers__list .r4-trailer__item.active,
-        body.r4-style-translators .r4-trailers__list .r4-trailer__item.active:hover {
+        body.r4-style-translators .r4-trailers__list .r4-trailer__item.active {
             background: rgb(23, 35, 34) !important;
+            border: 1px solid #2e859e !important;
+            color: #15adeb !important;
+        }
+        body.r4-style-translators .r4-trailers__list .r4-trailer__item.active:hover {
+            background: #243a40 !important;
             border: 1px solid #2e859e !important;
             color: #15adeb !important;
         }
@@ -1748,7 +1766,7 @@
             color: #f87171 !important;
         }
         .r4-tile-icon-censor-el.is-adult {
-            color: #ff7777 !important;
+            color: #ff5555 !important;
         }
         body:not(.b-theme__template__night):not(.r4-style-translators) .r4-tile-icon-censor-el.is-adult {
             color: #b91c1c !important;
@@ -1773,7 +1791,7 @@
         }
         .r4-tile-icon-el.r4-tile-icon-popularity-el.is-top,
         .r4-tile-icon-el.r4-tile-icon-popularity-el[data-tile-icon="popularity"].is-top {
-            color: #4ade80 !important;
+            color: #00ff00 !important;
         }
         body:not(.b-theme__template__night):not(.r4-style-translators) .r4-tile-icon-el.r4-tile-icon-popularity-el.is-top {
             color: #16a34a !important;

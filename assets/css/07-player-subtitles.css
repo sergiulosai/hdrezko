@@ -825,6 +825,8 @@
         .r4-setting-subtitles-extra .r4-subtitles-setting-block.is-disabled .r4-subtitles-autodelete-label.is-disabled,
         .r4-setting-subtitles-extra .r4-subtitles-setting-block.is-disabled .r4-subtitles-cache-clear-btn:disabled,
         .r4-setting-subtitles-extra .r4-subtitles-setting-block.is-disabled .r4-subtitles-cache-clear-btn.is-disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-setting-block.is-disabled .r4-trailers-cache-clear-btn:disabled,
+        .r4-setting-subtitles-extra .r4-subtitles-setting-block.is-disabled .r4-trailers-cache-clear-btn.is-disabled,
         .r4-setting-subtitles-extra .r4-subtitles-autogen-options.is-disabled .r4-subtitles-setting-block.is-disabled,
         .r4-setting-subtitles-extra .r4-subtitles-autogen-options.is-disabled .r4-subtitles-buffer-pause-label.is-disabled,
         .r4-setting-subtitles-extra .r4-subtitles-autogen-options.is-disabled .r4-subtitles-auto-post-review-label.is-disabled,
@@ -861,6 +863,8 @@
         .r4-setting-subtitles-extra .r4-subtitles-autodelete-label.is-disabled,
         .r4-setting-subtitles-extra .r4-subtitles-cache-clear-btn:disabled,
         .r4-setting-subtitles-extra .r4-subtitles-cache-clear-btn.is-disabled,
+        .r4-setting-subtitles-extra .r4-trailers-cache-clear-btn:disabled,
+        .r4-setting-subtitles-extra .r4-trailers-cache-clear-btn.is-disabled,
         .r4-setting-subtitles-extra .r4-subtitles-search-options.is-disabled .r4-subtitles-langs {
             opacity: .42;
             pointer-events: none;
@@ -1038,12 +1042,14 @@
             overflow-wrap: normal !important;
         }
 
-        .r4-setting-subtitles-extra .r4-subtitles-cache-clear-btn.is-confirming {
+        .r4-setting-subtitles-extra .r4-subtitles-cache-clear-btn.is-confirming,
+        .r4-setting-subtitles-extra .r4-trailers-cache-clear-btn.is-confirming {
             border-color: #4dc0e0 !important;
             background: rgba(77, 192, 224, .18) !important;
             color: #ddd !important;
         }
-        .r4-setting-subtitles-extra .r4-subtitles-cache-clear-btn.is-confirming:hover {
+        .r4-setting-subtitles-extra .r4-subtitles-cache-clear-btn.is-confirming:hover,
+        .r4-setting-subtitles-extra .r4-trailers-cache-clear-btn.is-confirming:hover {
             background: #2e859e !important;
             color: #ddd !important;
         }
@@ -1056,7 +1062,9 @@
             opacity: .45;
         }
         .r4-setting-subtitles-extra .r4-subtitles-cache-clear-btn:disabled,
-        .r4-setting-subtitles-extra .r4-subtitles-cache-clear-btn.is-disabled {
+        .r4-setting-subtitles-extra .r4-subtitles-cache-clear-btn.is-disabled,
+        .r4-setting-subtitles-extra .r4-trailers-cache-clear-btn:disabled,
+        .r4-setting-subtitles-extra .r4-trailers-cache-clear-btn.is-disabled {
             cursor: default !important;
         }
         .r4-subs-search-button {

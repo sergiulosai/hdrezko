@@ -772,8 +772,8 @@
             outline: 1px solid #38a3c4 !important;
             outline-offset: -1px;
         }
-        body.r4-subs-pick-clone .b-translators__block .b-translator__item:not(.r4-toggle-translators-button),
-        body.r4-subs-pick-clone .b-translators__list .b-translator__item:not(.r4-toggle-translators-button) {
+        body.r4-subs-pick-clone .b-translators__block .b-translator__item:not(.r4-toggle-translators-button):not(.hidden):not([hidden]):not([style*="display: none"]):not([style*="display:none"]):not(.r4-empty-translator-li),
+        body.r4-subs-pick-clone .b-translators__list .b-translator__item:not(.r4-toggle-translators-button):not(.hidden):not([hidden]):not([style*="display: none"]):not([style*="display:none"]):not(.r4-empty-translator-li) {
             display: inline-flex !important;
             align-items: center !important;
             gap: 5px;
@@ -782,8 +782,8 @@
         body.r4-subs-pick-clone.r4-translator-flags .b-translators__block .b-translator__item > .r4-translator-flag {
             margin: 0 !important;
         }
-        body.r4-subs-pick-clone:is(.r4-style-translators, .r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default)) .b-translators__block .b-translator__item:not(.r4-toggle-translators-button),
-        body.r4-subs-pick-clone:is(.r4-style-translators, .r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default)) .b-translators__list .b-translator__item:not(.r4-toggle-translators-button) {
+        body.r4-subs-pick-clone:is(.r4-style-translators, .r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default)) .b-translators__block .b-translator__item:not(.r4-toggle-translators-button):not(.hidden):not([hidden]):not([style*="display: none"]):not([style*="display:none"]):not(.r4-empty-translator-li),
+        body.r4-subs-pick-clone:is(.r4-style-translators, .r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default)) .b-translators__list .b-translator__item:not(.r4-toggle-translators-button):not(.hidden):not([hidden]):not([style*="display: none"]):not([style*="display:none"]):not(.r4-empty-translator-li) {
             display: flex !important;
         }
         .r4-subs-head-button.is-disabled {
@@ -1083,6 +1083,17 @@
         body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default) .b-translators__list > br {
             display: none !important;
         }
+        /* r4-hide-empty-translator-li-v1 */
+        :is(#translators-list.b-translators__list, .b-translators__list) > li:empty,
+        :is(#translators-list.b-translators__list, .b-translators__list) > li:not(.b-translator__item):not(:has(.b-translator__item)),
+        :is(#translators-list.b-translators__list, .b-translators__list) > li.r4-empty-translator-li,
+        :is(#translators-list.b-translators__list, .b-translators__list) > .b-translator__item.r4-empty-translator-li,
+        :is(#translators-list.b-translators__list, .b-translators__list) > .b-translator__item:is(.hidden, [hidden], [style*="display: none"], [style*="display:none"]) {
+            display: none !important;
+        }
+        :is(#translators-list.b-translators__list, .b-translators__list) > li:not(.b-translator__item):has(> .b-translator__item) {
+            display: contents !important;
+        }
         body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default) .b-translator__item,
         body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default) .r4-subs-tiles .r4-subtitles-item {
             flex-shrink: 0 !important;
@@ -1167,10 +1178,10 @@
             margin: 0 !important;
             padding: 6px 10px !important;
         }
-        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default) .b-translators__block #translators-list li.b-translator__item,
-        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default) #translators-list .b-translator__item,
-        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default) .b-translators__list .b-translator__item,
-        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default) .b-translator__item {
+        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default) .b-translators__block #translators-list li.b-translator__item:not(.hidden):not([hidden]):not([style*="display: none"]):not([style*="display:none"]):not(.r4-empty-translator-li),
+        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default) #translators-list .b-translator__item:not(.hidden):not([hidden]):not([style*="display: none"]):not([style*="display:none"]):not(.r4-empty-translator-li),
+        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default) .b-translators__list .b-translator__item:not(.hidden):not([hidden]):not([style*="display: none"]):not([style*="display:none"]):not(.r4-empty-translator-li),
+        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default) .b-translator__item:not(.hidden):not([hidden]):not([style*="display: none"]):not([style*="display:none"]):not(.r4-empty-translator-li) {
             float: none !important;
             display: flex !important;
             align-items: center;
@@ -1186,7 +1197,7 @@
             text-overflow: ellipsis;
             cursor: pointer;
         }
-        body:not(.r4-square-translators) .b-translator__item:not(.r4-toggle-translators-button):not(.hidden):not([hidden]):not([style*="display: none"]):not([style*="display:none"]) {
+        body:not(.r4-square-translators) .b-translator__item:not(.r4-toggle-translators-button):not(.hidden):not([hidden]):not([style*="display: none"]):not([style*="display:none"]):not(.r4-empty-translator-li) {
             display: inline-flex;
             align-items: center;
             justify-content: flex-start;
@@ -1212,9 +1223,11 @@
         body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-translators-hide-enabled .b-translators__block:not(.r4-show-translators) #translators-list li.b-translator__item:not(.active):not(.r4-toggle-translators-button),
         body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-translators-hide-enabled .b-translators__block:not(.r4-show-translators) .b-translator__item:not(.active):not(.r4-toggle-translators-button),
         body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-translators-hide-enabled #translators-list.b-translators__block:not(.r4-show-translators) .b-translator__item:not(.active):not(.r4-toggle-translators-button),
+        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-translators-hide-enabled .b-translators__block:not(.r4-show-translators) .b-translators__list > li:not(.b-translator__item):not(:has(.b-translator__item.active)),
         body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-translators-collapse-manual .b-translators__block.r4-translators-collapsed #translators-list li.b-translator__item:not(.active):not(.r4-toggle-translators-button),
         body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-translators-collapse-manual .b-translators__block.r4-translators-collapsed .b-translator__item:not(.active):not(.r4-toggle-translators-button),
-        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-translators-collapse-manual #translators-list.b-translators__block.r4-translators-collapsed .b-translator__item:not(.active):not(.r4-toggle-translators-button) {
+        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-translators-collapse-manual #translators-list.b-translators__block.r4-translators-collapsed .b-translator__item:not(.active):not(.r4-toggle-translators-button),
+        body.r4-tiles-layout:not(.r4-content-size-mobile):not(.r4-content-size-default).r4-translators-collapse-manual .b-translators__block.r4-translators-collapsed .b-translators__list > li:not(.b-translator__item):not(:has(.b-translator__item.active)) {
             display: none !important;
         }
 
@@ -1231,6 +1244,37 @@
         body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button):not(.active):not(:hover):not(.b-prem_translator):not(:has(.b-prem_translator)),
         body.r4-style-translators #translators-list .b-translator__item:not(.r4-toggle-translators-button):not(.active):not(:hover):not(.b-prem_translator):not(:has(.b-prem_translator)) > :is(.r4-translator-label, a),
         body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button):not(.active):not(:hover):not(.b-prem_translator):not(:has(.b-prem_translator)) > :is(.r4-translator-label, a) {
+            color: rgba(255, 255, 255, .75) !important;
+        }
+        /* r4-season-episode-tile-color-v1 */
+        body.r4-style-translators:not(.r4-premium-translator) #simple-seasons-tabs .b-simple_season__item:not(.active):not(:hover):not(.r4-watched),
+        body.r4-style-translators:not(.r4-premium-translator) .b-simple_seasons__list .b-simple_season__item:not(.active):not(:hover):not(.r4-watched),
+        body.r4-style-translators:not(.r4-premium-translator) .b-simple_season__item:not(.active):not(:hover):not(.r4-watched),
+        body.r4-style-translators:not(.r4-premium-translator) #simple-seasons-tabs .b-simple_season__item:not(.active):not(:hover):not(.r4-watched)::after,
+        body.r4-style-translators:not(.r4-premium-translator) .b-simple_season__item:not(.active):not(:hover):not(.r4-watched)::after,
+        body.r4-style-translators:not(.r4-premium-translator) #simple-seasons-tabs .b-simple_season__item:not(.active):not(:hover):not(.r4-watched) > :is(a, span):not(.r4-tile-icons):not(.r4-tile-icon-el),
+        body.r4-style-translators:not(.r4-premium-translator) .b-simple_season__item:not(.active):not(:hover):not(.r4-watched) > :is(a, span):not(.r4-tile-icons):not(.r4-tile-icon-el),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-seasons) #simple-seasons-tabs .b-simple_season__item.r4-watched:not(.active):not(:hover),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-seasons) .b-simple_seasons__list .b-simple_season__item.r4-watched:not(.active):not(:hover),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-seasons) .b-simple_season__item.r4-watched:not(.active):not(:hover),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-seasons) #simple-seasons-tabs .b-simple_season__item.r4-watched:not(.active):not(:hover)::after,
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-seasons) .b-simple_season__item.r4-watched:not(.active):not(:hover)::after,
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-seasons) #simple-seasons-tabs .b-simple_season__item.r4-watched:not(.active):not(:hover) > :is(a, span):not(.r4-tile-icons):not(.r4-tile-icon-el),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-seasons) .b-simple_season__item.r4-watched:not(.active):not(:hover) > :is(a, span):not(.r4-tile-icons):not(.r4-tile-icon-el),
+        body.r4-style-translators:not(.r4-premium-translator) #simple-episodes-tabs .b-simple_episode__item:not(.active):not(:hover):not(.r4-watched),
+        body.r4-style-translators:not(.r4-premium-translator) .b-simple_episodes__list .b-simple_episode__item:not(.active):not(:hover):not(.r4-watched),
+        body.r4-style-translators:not(.r4-premium-translator) .b-simple_episode__item:not(.active):not(:hover):not(.r4-watched),
+        body.r4-style-translators:not(.r4-premium-translator) #simple-episodes-tabs .b-simple_episode__item:not(.active):not(:hover):not(.r4-watched)::after,
+        body.r4-style-translators:not(.r4-premium-translator) .b-simple_episode__item:not(.active):not(:hover):not(.r4-watched)::after,
+        body.r4-style-translators:not(.r4-premium-translator) #simple-episodes-tabs .b-simple_episode__item:not(.active):not(:hover):not(.r4-watched) > :is(a, span):not(.r4-tile-icons):not(.r4-tile-icon-el),
+        body.r4-style-translators:not(.r4-premium-translator) .b-simple_episode__item:not(.active):not(:hover):not(.r4-watched) > :is(a, span):not(.r4-tile-icons):not(.r4-tile-icon-el),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-episodes) #simple-episodes-tabs .b-simple_episode__item.r4-watched:not(.active):not(:hover),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-episodes) .b-simple_episodes__list .b-simple_episode__item.r4-watched:not(.active):not(:hover),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-episodes) .b-simple_episode__item.r4-watched:not(.active):not(:hover),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-episodes) #simple-episodes-tabs .b-simple_episode__item.r4-watched:not(.active):not(:hover)::after,
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-episodes) .b-simple_episode__item.r4-watched:not(.active):not(:hover)::after,
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-episodes) #simple-episodes-tabs .b-simple_episode__item.r4-watched:not(.active):not(:hover) > :is(a, span):not(.r4-tile-icons):not(.r4-tile-icon-el),
+        body.r4-style-translators:not(.r4-premium-translator):not(.r4-mark-watched-episodes) .b-simple_episode__item.r4-watched:not(.active):not(:hover) > :is(a, span):not(.r4-tile-icons):not(.r4-tile-icon-el) {
             color: rgba(255, 255, 255, .75) !important;
         }
         body.r4-style-translators .b-translator__item:not(.r4-toggle-translators-button):not(.active):not(:hover),

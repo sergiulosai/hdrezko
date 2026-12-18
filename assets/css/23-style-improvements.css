@@ -339,7 +339,7 @@
             margin: 0 !important;
             font-size: 14px !important;
             line-height: 20px !important;
-            color: #fff;
+            color: rgba(255, 255, 255, .75);
             text-align: left !important;
             box-sizing: border-box !important;
             white-space: nowrap !important;
@@ -363,6 +363,9 @@
         body.r4-style-translators .b-simple_season__item {
             border-radius: 2.3px;
             background: rgba(23, 35, 34, .7);
+            color: rgba(255, 255, 255, .75);
+            box-sizing: border-box;
+            border: 1px solid transparent;
             transition: opacity 0.1s linear 0s, background 0.1s linear 0s, transform 0.1s linear 0s;
             margin: 5px 5px 0 0;
         }
@@ -370,15 +373,16 @@
         body.r4-style-translators .b-translator__item:hover,
         body.r4-style-translators .b-simple_episode__item:hover,
         body.r4-style-translators .b-simple_season__item:hover {
-            background: #2e859e;
+            background: #243a40;
             color: #fff;
         }
 
         body.r4-style-translators .b-translator__item.active,
         body.r4-style-translators .b-simple_episode__item.active,
         body.r4-style-translators .b-simple_season__item.active {
-            background: rgba(89, 105, 102, .7) !important;
-            color: #fff;
+            background: rgb(23, 35, 34) !important;
+            border: 1px solid #2e859e !important;
+            color: #15adeb;
         }
 
         body.r4-style-translators .r4-toggle-translators-button {

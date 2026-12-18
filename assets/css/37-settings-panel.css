@@ -720,7 +720,7 @@
         .r4-settings .r4-enhanced-checkbox-group .r4-checkbox-group.r4-checkbox-group-grid-3 .r4-check.r4-checkbox-group-item > span {
             flex: 1 1 auto !important;
             min-width: 0 !important;
-            font-size: 11px !important;
+            font-size: 12px !important;
             line-height: 1.25 !important;
             overflow: hidden !important;
             text-overflow: ellipsis !important;
@@ -810,6 +810,11 @@
 
         .r4-settings > ul .r4-tooltip:hover .r4-tooltip-icon {
             opacity: 1;
+        }
+        .r4-settings > ul .r4-tooltip .tooltiptext,
+        .r4-settings > ul .r4-tooltip .tooltiptext small,
+        .r4-settings > ul .r4-flag-grid-hint {
+            font-size: 12px !important;
         }
 
         .r4-panel-reset,
@@ -1950,20 +1955,32 @@
         }
         .r4-settings > ul .r4-subtitles-sync-anchors-grid > label {
             display: flex !important;
-            flex-direction: column !important;
-            align-items: stretch !important;
-            gap: 3px !important;
-            font-size: 11px !important;
+            flex-direction: row !important;
+            align-items: center !important;
+            justify-content: space-between !important;
+            gap: 4px !important;
+            font-size: 12px !important;
             color: #bbb !important;
             cursor: default !important;
             min-width: 0 !important;
         }
-        .r4-settings > ul .r4-subtitles-sync-anchor-input {
+        .r4-settings > ul .r4-subtitles-sync-anchors-grid > label > span {
+            flex: 1 1 auto !important;
+            min-width: 0 !important;
+            white-space: nowrap !important;
+            overflow: hidden !important;
+            text-overflow: ellipsis !important;
+        }
+        .r4-settings > ul .r4-subtitles-sync-anchors-grid .r4-subtitles-sync-anchor-input {
+            flex: 0 0 76px !important;
+            width: 76px !important;
+            max-width: 76px !important;
             height: 26px !important;
             margin: 0 !important;
-            padding: 3px 6px !important;
-            font-size: 11px !important;
+            padding: 3px 5px !important;
+            font-size: 12px !important;
             font-variant-numeric: tabular-nums;
+            text-align: center !important;
         }
         .r4-settings > ul button.r4-subtitles-sync-cache-clear-btn:disabled,
         .r4-settings > ul button.r4-subtitles-sync-cache-clear-btn.is-disabled {
@@ -1975,6 +1992,10 @@
             opacity: .42 !important;
             pointer-events: none !important;
             cursor: default !important;
+        }
+        .r4-settings > ul .r4-subtitles-sync-linear-block.is-disabled .r4-subtitles-sync-anchor-input:disabled,
+        .r4-settings > ul .r4-subtitles-sync-neuro-cache-block.is-disabled button.r4-subtitles-sync-cache-clear-btn:disabled {
+            opacity: 1 !important;
         }
         /* !r4-settings-sync-css */
 

@@ -1326,9 +1326,9 @@
             text-overflow: ellipsis;
         }
         .r4-setting-subtitles-extra .r4-subtitles-sync-anchor-input {
-            flex: 0 0 76px !important;
-            width: 76px !important;
-            max-width: 76px !important;
+            flex: 0 0 60px !important;
+            width: 60px !important;
+            max-width: 60px !important;
             height: 26px !important;
             margin: 0 !important;
             padding: 3px 5px !important;

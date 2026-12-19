@@ -558,6 +558,7 @@
         .r4-setting-subtitles-extra .r4-subtitles-lang-coverage-checkboxes,
         .r4-setting-subtitles-extra .r4-subtitles-search-specific-checkboxes,
         .r4-setting-subtitles-extra .r4-subtitles-timing-save-checkboxes,
+        .r4-setting-subtitles-extra .r4-subtitles-auto-load-checkboxes,
         .r4-setting-subtitles-extra .r4-subtitles-auto-method-checkboxes,
         .r4-setting-subtitles-extra .r4-subtitles-autogen-specific-checkboxes {
             display: flex;
@@ -639,6 +640,7 @@
         .r4-setting-subtitles-extra .r4-subtitles-lang-coverage-checkboxes .r4-custom-checkbox-item,
         .r4-setting-subtitles-extra .r4-subtitles-search-specific-checkboxes .r4-custom-checkbox-item,
         .r4-setting-subtitles-extra .r4-subtitles-timing-save-checkboxes .r4-custom-checkbox-item,
+        .r4-setting-subtitles-extra .r4-subtitles-auto-load-checkboxes .r4-custom-checkbox-item,
         .r4-setting-subtitles-extra .r4-subtitles-auto-method-checkboxes .r4-custom-checkbox-item,
         .r4-setting-subtitles-extra .r4-subtitles-autogen-specific-checkboxes .r4-custom-checkbox-item {
             display: inline-flex;
@@ -872,6 +874,23 @@
 
         .r4-setting-subtitles-extra .r4-subtitles-search-options.is-disabled > .r4-subtitles-setting-label {
             opacity: .42;
+        }
+
+        .r4-setting-subtitles-extra .r4-subtitles-search-options.is-disabled .r4-subtitles-langs .r4-subtitles-auto-search-label.is-disabled {
+            opacity: 1;
+        }
+
+        .r4-setting-subtitles-extra .r4-subtitles-auto-load-checkboxes .r4-custom-checkbox-item,
+        .r4-setting-subtitles-extra .r4-subtitles-auto-load-checkboxes .r4-custom-checkbox-item input[type="checkbox"]:disabled {
+            cursor: default !important;
+        }
+
+        .r4-setting-subtitles-extra .r4-subtitles-auto-load-checkboxes .r4-custom-checkbox-item {
+            opacity: 1;
+        }
+
+        .r4-setting-subtitles-extra .r4-subtitles-auto-load-checkboxes .r4-custom-checkbox-item input[type="checkbox"]:disabled {
+            opacity: .65;
         }
 
         .r4-settings > ul .r4-setting-subtitles-extra .r4-subtitles-overlay-options,

@@ -1955,25 +1955,29 @@
         }
         .r4-settings > ul .r4-subtitles-sync-anchors-grid > label {
             display: flex !important;
-            flex-direction: column !important;
-            align-items: stretch !important;
-            gap: 3px !important;
+            flex-direction: row !important;
+            align-items: center !important;
+            justify-content: space-between !important;
+            gap: 4px !important;
             font-size: 12px !important;
             color: #bbb !important;
             cursor: default !important;
             min-width: 0 !important;
         }
         .r4-settings > ul .r4-subtitles-sync-anchors-grid > label > span {
+            flex: 1 1 auto !important;
+            min-width: 0 !important;
             white-space: nowrap !important;
             overflow: hidden !important;
             text-overflow: ellipsis !important;
         }
         .r4-settings > ul .r4-subtitles-sync-anchors-grid .r4-subtitles-sync-anchor-input {
-            width: 100% !important;
-            max-width: none !important;
+            flex: 0 0 76px !important;
+            width: 76px !important;
+            max-width: 76px !important;
             height: 26px !important;
             margin: 0 !important;
-            padding: 3px 6px !important;
+            padding: 3px 5px !important;
             font-size: 12px !important;
             font-variant-numeric: tabular-nums;
             text-align: center !important;

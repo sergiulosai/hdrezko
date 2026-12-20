@@ -569,9 +569,8 @@
 
         .r4-setting-subtitles-extra .r4-subtitles-translate-context-checkboxes {
             display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-            gap: 2px;
+            flex-wrap: wrap;
+            gap: 4px 10px;
             margin-top: 2px;
         }
 
@@ -672,7 +671,7 @@
 
         .r4-setting-subtitles-extra .r4-subtitles-translate-context-checkboxes .r4-custom-checkbox-item {
             display: inline-flex;
-            align-items: flex-start;
+            align-items: center;
             gap: 4px;
             margin: 0;
             padding: 3px 0;
@@ -686,9 +685,6 @@
             margin-top: 2px;
         }
 
-        .r4-setting-subtitles-extra .r4-subtitles-translate-context-checkboxes .r4-custom-checkbox-item input[type="checkbox"] {
-            margin-top: 2px !important;
-        }
 
         .r4-setting-subtitles-extra .r4-subtitles-tools-list,
         .r4-setting-subtitles-extra .r4-subtitles-deactivate-list {

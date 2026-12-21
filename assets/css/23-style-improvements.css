@@ -481,13 +481,18 @@
         /* r4-style-slider-rezko:start */
 /* Слайдер новинок и рекомендации в стиле "Резко" (маленькие карточки 100px) */
 html body.r4-style-slider .b-newest_slider_wrapper {
-	padding-left: 0 !important;
-	padding-right: 0 !important;
+	padding-left: 30px !important;
+	padding-right: 30px !important;
 	height: auto !important;
 	min-height: 0 !important;
 	max-height: none !important;
 	overflow: visible !important;
 	box-sizing: border-box !important;
+}
+
+html body.r4-style-slider .b-wrapper .b-newest_slider_wrapper {
+	padding-left: 0 !important;
+	padding-right: 0 !important;
 }
 
 html body.r4-style-slider .b-newest_slider,

@@ -111,20 +111,13 @@
 
         html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-wrapper,
         html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .glory,
-        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider_wrapper,
+        html body.r4-style-slider:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider_wrapper,
         html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] #top-head .b-tophead,
         html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] #top-nav .b-topnav {
             min-width: 0 !important;
             box-sizing: border-box !important;
         }
 
-        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider,
-        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] #newest-slider,
-        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider__wrapper,
-        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider__inner,
-        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] #newest-slider-holder,
-        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider__holder,
-        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider__container,
         html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-content__columns,
         html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-content__main,
         html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-content__main > div,
@@ -135,6 +128,34 @@
         html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-footer__left {
             max-width: 100% !important;
             min-width: 0 !important;
+            box-sizing: border-box !important;
+        }
+
+        /* r4-native-slider-pinned-unpinned-width */
+        html body.r4-style-slider:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider,
+        html body.r4-style-slider:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] #newest-slider,
+        html body.r4-style-slider:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider__wrapper,
+        html body.r4-style-slider:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider__inner,
+        html body.r4-style-slider:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] #newest-slider-holder,
+        html body.r4-style-slider:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider__holder,
+        html body.r4-style-slider:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider__container {
+            max-width: 100% !important;
+            min-width: 0 !important;
+            box-sizing: border-box !important;
+        }
+
+        html body:not(.r4-style-slider):not(.r4-style-slider-hidden):is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider_wrapper {
+            min-width: 0 !important;
+            overflow-x: auto !important;
+            overflow-y: hidden !important;
+            scrollbar-width: thin;
+            box-sizing: border-box !important;
+        }
+
+        html body:not(.r4-style-slider):not(.r4-style-slider-hidden):is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider_wrapper .b-newest_slider {
+            width: var(--r4-slider-unpinned-w, auto) !important;
+            min-width: var(--r4-slider-unpinned-w, 0) !important;
+            max-width: none !important;
             box-sizing: border-box !important;
         }
 

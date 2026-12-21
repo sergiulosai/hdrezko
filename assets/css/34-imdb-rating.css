@@ -10,7 +10,7 @@
     display: none;
 }
 
-body:is(.r4-card-ratings-on, .r4-imdb):not(.r4-hide-card-ratings) .b-content__inline_item-link > .r4-card-ratings {
+body:is(.r4-card-ratings-on, .r4-imdb) .b-content__inline_item-link > .r4-card-ratings {
     display: flex;
     flex-wrap: nowrap;
     align-items: center;
@@ -24,7 +24,7 @@ body:is(.r4-card-ratings-on, .r4-imdb):not(.r4-hide-card-ratings) .b-content__in
     line-height: 1;
 }
 
-body.r4-style-cards:is(.r4-card-ratings-on, .r4-imdb):not(.r4-hide-card-ratings) .b-content__inline_item-link > .r4-card-ratings {
+body.r4-style-cards:is(.r4-card-ratings-on, .r4-imdb) .b-content__inline_item-link > .r4-card-ratings {
     justify-content: center;
 }
 
@@ -33,7 +33,7 @@ body.r4-style-cards:is(.r4-card-ratings-on, .r4-imdb):not(.r4-hide-card-ratings)
     flex: 0 0 auto;
     align-items: center;
     gap: 2px;
-    font-size: 10px;
+    font-size: 9.5px;
     font-weight: 600;
     line-height: 1;
     white-space: nowrap;
@@ -60,7 +60,7 @@ body.r4-style-cards:is(.r4-card-ratings-on, .r4-imdb):not(.r4-hide-card-ratings)
 .b-content__inline_item-link > .r4-card-ratings .r4-rating-icon {
     display: inline-block;
     flex: 0 0 auto;
-    height: 10px;
+    height: 9.5px;
     background-color: currentColor;
     -webkit-mask-position: center;
     mask-position: center;
@@ -83,34 +83,34 @@ body.r4-style-cards:is(.r4-card-ratings-on, .r4-imdb):not(.r4-hide-card-ratings)
 }
 
 .b-content__inline_item-link > .r4-card-ratings .r4-rating-icon--rezka {
-    aspect-ratio: 47 / 16;
-    -webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2047%2016%22%3E%3Cpath%20fill=%22%23000%22%20fill-rule=%22evenodd%22%20d=%22M2.5%200h42A2.5%202.5%200%200%201%2047%202.5v11A2.5%202.5%200%200%201%2044.5%2016h-42A2.5%202.5%200%200%201%200%2013.5v-11A2.5%202.5%200%200%201%202.5%200zM3%203h3.5c1.7%200%202.7.9%202.7%202.5%200%201.2-.6%202.1-1.6%202.4L9.5%2013H7.2L5.6%208.3H5V13H3V3zM5%204.8v2h1.3c.7%200%201-.4%201-1s-.3-1-1-1H5zM10.5%203h5.6v1.9h-3.6v2.1h3.2v1.8h-3.2v2.3h3.7V13h-5.7V3zM17.5%203h6.1v1.7l-3.8%206.4h3.9V13h-6.3v-1.7l3.8-6.4h-3.7V3zM25%203h2v4.1L29.7%203h2.3l-3.2%204.8L32.1%2013h-2.4L27%208.5V13h-2V3zM38.37%203.00L44.12%2012.99L32.60%2013.00zM38.62%207.51L40.71%2011.02L36.63%2010.96z%22/%3E%3C/svg%3E");
-    mask-image: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2047%2016%22%3E%3Cpath%20fill=%22%23000%22%20fill-rule=%22evenodd%22%20d=%22M2.5%200h42A2.5%202.5%200%200%201%2047%202.5v11A2.5%202.5%200%200%201%2044.5%2016h-42A2.5%202.5%200%200%201%200%2013.5v-11A2.5%202.5%200%200%201%202.5%200zM3%203h3.5c1.7%200%202.7.9%202.7%202.5%200%201.2-.6%202.1-1.6%202.4L9.5%2013H7.2L5.6%208.3H5V13H3V3zM5%204.8v2h1.3c.7%200%201-.4%201-1s-.3-1-1-1H5zM10.5%203h5.6v1.9h-3.6v2.1h3.2v1.8h-3.2v2.3h3.7V13h-5.7V3zM17.5%203h6.1v1.7l-3.8%206.4h3.9V13h-6.3v-1.7l3.8-6.4h-3.7V3zM25%203h2v4.1L29.7%203h2.3l-3.2%204.8L32.1%2013h-2.4L27%208.5V13h-2V3zM38.37%203.00L44.12%2012.99L32.60%2013.00zM38.62%207.51L40.71%2011.02L36.63%2010.96z%22/%3E%3C/svg%3E");
+    aspect-ratio: 111 / 31;
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20111%2031%22%3E%3Cdefs%3E%3Cmask%20id=%22m%22%3E%3Crect%20width=%22111%22%20height=%2231%22%20rx=%224.84%22%20fill=%22%23fff%22/%3E%3Ctext%20x=%2285%22%20y=%2226.25%22%20text-anchor=%22end%22%20font-family=%22Arial,Helvetica,sans-serif%22%20font-size=%2228%22%20font-weight=%22800%22%20letter-spacing=%220.02em%22%20fill=%22%23000%22%3EREZK%3C/text%3E%3Cpath%20fill=%22%23000%22%20fill-rule=%22evenodd%22%20d=%22M92.74%204.74L105.11%2026.24L80.31%2026.27ZM93.27%2014.44L97.78%2022.00L88.98%2021.88Z%22/%3E%3C/mask%3E%3C/defs%3E%3Crect%20width=%22111%22%20height=%2231%22%20rx=%224.84%22%20fill=%22%23000%22%20mask=%22url(%23m)%22/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20111%2031%22%3E%3Cdefs%3E%3Cmask%20id=%22m%22%3E%3Crect%20width=%22111%22%20height=%2231%22%20rx=%224.84%22%20fill=%22%23fff%22/%3E%3Ctext%20x=%2285%22%20y=%2226.25%22%20text-anchor=%22end%22%20font-family=%22Arial,Helvetica,sans-serif%22%20font-size=%2228%22%20font-weight=%22800%22%20letter-spacing=%220.02em%22%20fill=%22%23000%22%3EREZK%3C/text%3E%3Cpath%20fill=%22%23000%22%20fill-rule=%22evenodd%22%20d=%22M92.74%204.74L105.11%2026.24L80.31%2026.27ZM93.27%2014.44L97.78%2022.00L88.98%2021.88Z%22/%3E%3C/mask%3E%3C/defs%3E%3Crect%20width=%22111%22%20height=%2231%22%20rx=%224.84%22%20fill=%22%23000%22%20mask=%22url(%23m)%22/%3E%3C/svg%3E");
 }
 
 .b-content__inline_item-link > .r4-card-ratings .r4-rating-text {
-    display: inline-flex;
-    align-items: baseline;
+    display: inline;
+    white-space: nowrap;
     line-height: 1;
 }
 
-/* Обычные карточки: [icon] 6.7 */
+/* Обычные карточки: [icon] 6.3 */
 .b-content__inline_item-link > .r4-card-ratings .r4-rating-sep,
 .b-content__inline_item-link > .r4-card-ratings .r4-rating-votes {
     display: none;
 }
 
-/* Большие карточки: [icon] 6.7/1к */
-body.r4-cards-large:is(.r4-card-ratings-on, .r4-imdb):not(.r4-hide-card-ratings) .b-content__inline_item-link > .r4-card-ratings {
-    gap: 5px;
+/* Большие карточки: [icon] 6.3 / 0k */
+body.r4-cards-large:is(.r4-card-ratings-on, .r4-imdb) .b-content__inline_item-link > .r4-card-ratings {
+    gap: 4px;
 }
 
 body.r4-cards-large .b-content__inline_item-link > .r4-card-ratings .r4-card-rating-badge {
-    font-size: 9.5px;
+    font-size: 9px;
 }
 
 body.r4-cards-large .b-content__inline_item-link > .r4-card-ratings .r4-rating-icon {
-    height: 11px;
+    height: 10px;
 }
 
 body.r4-cards-large .b-content__inline_item-link > .r4-card-ratings .r4-rating-sep,
@@ -121,9 +121,9 @@ body.r4-cards-large .b-content__inline_item-link > .r4-card-ratings .r4-rating-v
     opacity: 0.9;
 }
 
-/* Огромные карточки: [icon] 6.7/1к */
-body.r4-cards-huge:is(.r4-card-ratings-on, .r4-imdb):not(.r4-hide-card-ratings) .b-content__inline_item-link > .r4-card-ratings {
-    gap: 8px;
+/* Огромные карточки: [icon] 6.3 / 0k */
+body.r4-cards-huge:is(.r4-card-ratings-on, .r4-imdb) .b-content__inline_item-link > .r4-card-ratings {
+    gap: 7px;
 }
 
 body.r4-cards-huge .b-content__inline_item-link > .r4-card-ratings .r4-card-rating-badge {
@@ -132,7 +132,7 @@ body.r4-cards-huge .b-content__inline_item-link > .r4-card-ratings .r4-card-rati
 }
 
 body.r4-cards-huge .b-content__inline_item-link > .r4-card-ratings .r4-rating-icon {
-    height: 13px;
+    height: 12.5px;
 }
 
 body.r4-cards-huge .b-content__inline_item-link > .r4-card-ratings .r4-rating-sep,
@@ -144,12 +144,12 @@ body.r4-cards-huge .b-content__inline_item-link > .r4-card-ratings .r4-rating-vo
 }
 
 /* Маленькие карточки: [icon] */
-body.r4-cards-small:is(.r4-card-ratings-on, .r4-imdb):not(.r4-hide-card-ratings) .b-content__inline_item-link > .r4-card-ratings {
+body.r4-cards-small:is(.r4-card-ratings-on, .r4-imdb) .b-content__inline_item-link > .r4-card-ratings {
     gap: 4px;
 }
 
 body.r4-cards-small .b-content__inline_item-link > .r4-card-ratings .r4-rating-icon {
-    height: 11px;
+    height: 10px;
 }
 
 body.r4-cards-small .b-content__inline_item-link > .r4-card-ratings .r4-rating-text {
@@ -157,13 +157,13 @@ body.r4-cards-small .b-content__inline_item-link > .r4-card-ratings .r4-rating-t
 }
 
 /* Крохотные карточки: [icon] (все 3 иконки помещаются в 50px в один ряд) */
-body.r4-cards-tiny:is(.r4-card-ratings-on, .r4-imdb):not(.r4-hide-card-ratings) .b-content__inline_item-link > .r4-card-ratings {
+body.r4-cards-tiny:is(.r4-card-ratings-on, .r4-imdb) .b-content__inline_item-link > .r4-card-ratings {
     gap: 2px;
     margin: 2px 0 1px;
 }
 
 body.r4-cards-tiny .b-content__inline_item-link > .r4-card-ratings .r4-rating-icon {
-    height: 6.5px;
+    height: 6px;
 }
 
 body.r4-cards-tiny .b-content__inline_item-link > .r4-card-ratings .r4-rating-text {

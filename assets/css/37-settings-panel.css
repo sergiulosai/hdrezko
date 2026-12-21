@@ -2008,5 +2008,25 @@
         }
         /* !r4-settings-sync-css */
 
+        /* r4-custom-radio-disabled:start */
+.r4-custom-radio-row.is-disabled {
+    opacity: .45;
+    pointer-events: none;
+    cursor: default !important;
+}
+.r4-custom-radio-row.is-disabled *,
+.r4-custom-radio-item.is-disabled,
+.r4-custom-radio-item.is-disabled *,
+.r4-custom-radio-item input:disabled {
+    cursor: default !important;
+}
+.r4-custom-radio-item.is-disabled {
+    pointer-events: none;
+}
+.r4-custom-radio-row:not(.is-disabled) .r4-custom-radio-item.is-disabled {
+    opacity: .45;
+}
+/* r4-custom-radio-disabled:end */
+
         /* !css */
         

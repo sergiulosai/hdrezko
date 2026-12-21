@@ -24,8 +24,8 @@ body:is(.r4-card-ratings-on, .r4-imdb) .b-content__inline_item-link > .r4-card-r
     line-height: 1;
 }
 
-body.r4-style-cards:is(.r4-card-ratings-on, .r4-imdb) .b-content__inline_item-link > .r4-card-ratings {
-    justify-content: space-between;
+body.r4-style-cards .b-content__inline_item-link > .r4-card-ratings {
+    display: none !important;
 }
 
 /* Цвет уровня применяется только к иконке и самой оценке, а не к слешу и количеству голосов */

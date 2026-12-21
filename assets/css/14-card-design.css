@@ -227,8 +227,8 @@
         body.r4-hide-card-titles .b-content__inline_item-link > a {
             display: none !important;
         }
-        body.r4-hide-card-titles.r4-hide-card-elements:is(.r4-hide-card-ratings, :not(.r4-imdb):not(.r4-card-ratings-on)) .b-content__inline_item-link,
-        body.r4-hide-card-titles.r4-style-cards:is(.r4-hide-card-ratings, :not(.r4-imdb):not(.r4-card-ratings-on)) .b-content__inline_item-link {
+        body.r4-hide-card-titles.r4-hide-card-elements:not(.r4-imdb):not(.r4-card-ratings-on) .b-content__inline_item-link,
+        body.r4-hide-card-titles.r4-style-cards:not(.r4-imdb):not(.r4-card-ratings-on) .b-content__inline_item-link {
             display: none !important;
         }
 

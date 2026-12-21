@@ -219,16 +219,11 @@
             visibility: hidden !important;
             pointer-events: none !important;
         }
-        html body.r4-style-card-tooltips-hidden .r4-card-info {
-            visibility: hidden !important;
-            pointer-events: none !important;
-        }
-
-        body.r4-hide-card-titles .b-content__inline_item-link > a {
+body.r4-hide-card-titles .b-content__inline_item-link > a {
             display: none !important;
         }
         body.r4-hide-card-titles.r4-hide-card-elements:not(.r4-imdb):not(.r4-card-ratings-on) .b-content__inline_item-link,
-        body.r4-hide-card-titles.r4-style-cards:not(.r4-imdb):not(.r4-card-ratings-on) .b-content__inline_item-link {
+        body.r4-hide-card-titles.r4-style-cards .b-content__inline_item-link {
             display: none !important;
         }
 
@@ -242,5 +237,57 @@
         body.r4-hide-card-elements .b-content__inline_item-link > div {
             display: none !important;
         }
+        /* r4-card-rating-pill:start */
+body.r4-style-cards:not(.r4-style-card-tooltips-hidden) .r4-card-top {
+    cursor: pointer;
+}
+
+body.r4-style-cards .r4-card-rating-pill {
+    flex: none;
+    width: 21px;
+    height: 14px;
+    box-sizing: border-box;
+    border-radius: 2px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #9a9a9a;
+    color: #060f13;
+    font-size: 9.5px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    font-variant-numeric: tabular-nums;
+    user-select: none;
+    white-space: nowrap;
+}
+
+body.r4-style-cards .r4-card-rating-pill:empty {
+    visibility: hidden;
+}
+
+body.r4-style-cards .r4-card-rating-pill.level-neutral {
+    background-color: #9a9a9a;
+}
+
+body.r4-style-cards .r4-card-rating-pill.level-low {
+    background-color: #e23e36;
+}
+
+body.r4-style-cards .r4-card-rating-pill.level-medium {
+    background-color: #f19b1f;
+}
+
+body.r4-style-cards .r4-card-rating-pill.level-high {
+    background-color: #01bf3b;
+}
+
+body.r4-style-cards.r4-cards-tiny .r4-card-rating-pill {
+    width: 17px;
+    height: 11px;
+    font-size: 7.5px;
+}
+/* r4-card-rating-pill:end */
+
         /* !css */
         

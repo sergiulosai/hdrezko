@@ -92,8 +92,8 @@ body.r4-style-cards:is(.r4-card-ratings-on, .r4-imdb) .b-content__inline_item-li
 
 .b-content__inline_item-link > .r4-card-ratings .r4-rating-icon--rezko {
     aspect-ratio: 124 / 31;
-    -webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20124%2031%22%3E%3Cdefs%3E%3Cmask%20id=%22m%22%3E%3Crect%20width=%22124%22%20height=%2231%22%20rx=%222.9%22%20fill=%22%23fff%22/%3E%3Ctext%20x=%2262%22%20y=%2226.25%22%20text-anchor=%22middle%22%20font-family=%22Arial,Helvetica,sans-serif%22%20font-size=%2228%22%20font-weight=%22800%22%20letter-spacing=%220.02em%22%20fill=%22%23000%22%3EREZKO%3C/text%3E%3C/mask%3E%3C/defs%3E%3Crect%20width=%22124%22%20height=%2231%22%20rx=%222.9%22%20fill=%22%23000%22%20mask=%22url(%23m)%22/%3E%3C/svg%3E");
-    mask-image: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20124%2031%22%3E%3Cdefs%3E%3Cmask%20id=%22m%22%3E%3Crect%20width=%22124%22%20height=%2231%22%20rx=%222.9%22%20fill=%22%23fff%22/%3E%3Ctext%20x=%2262%22%20y=%2226.25%22%20text-anchor=%22middle%22%20font-family=%22Arial,Helvetica,sans-serif%22%20font-size=%2228%22%20font-weight=%22800%22%20letter-spacing=%220.02em%22%20fill=%22%23000%22%3EREZKO%3C/text%3E%3C/mask%3E%3C/defs%3E%3Crect%20width=%22124%22%20height=%2231%22%20rx=%222.9%22%20fill=%22%23000%22%20mask=%22url(%23m)%22/%3E%3C/svg%3E");
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20124%2031%22%3E%3Cdefs%3E%3Cmask%20id=%22m%22%3E%3Crect%20width=%22124%22%20height=%2231%22%20rx=%222.9%22%20fill=%22%23fff%22/%3E%3Ctext%20x=%2294%22%20y=%2224.74%22%20text-anchor=%22end%22%20font-family=%22Arial,Helvetica,sans-serif%22%20font-size=%2228%22%20font-weight=%22800%22%20letter-spacing=%220.02em%22%20fill=%22%23000%22%3EREZK%3C/text%3E%3Cpath%20fill=%22%23000%22%20fill-rule=%22evenodd%22%20transform=%22translate(91.67,2.28)%20scale(0.9444)%22%20d=%22M14%202.5a11.5%2011.5%200%201%200%200%2023a11.5%2011.5%200%201%200%200-23zM10.6%207.6L21.1%2014L10.6%2020.4Z%22/%3E%3C/mask%3E%3C/defs%3E%3Crect%20width=%22124%22%20height=%2231%22%20rx=%222.9%22%20fill=%22%23000%22%20mask=%22url(%23m)%22/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20124%2031%22%3E%3Cdefs%3E%3Cmask%20id=%22m%22%3E%3Crect%20width=%22124%22%20height=%2231%22%20rx=%222.9%22%20fill=%22%23fff%22/%3E%3Ctext%20x=%2294%22%20y=%2224.74%22%20text-anchor=%22end%22%20font-family=%22Arial,Helvetica,sans-serif%22%20font-size=%2228%22%20font-weight=%22800%22%20letter-spacing=%220.02em%22%20fill=%22%23000%22%3EREZK%3C/text%3E%3Cpath%20fill=%22%23000%22%20fill-rule=%22evenodd%22%20transform=%22translate(91.67,2.28)%20scale(0.9444)%22%20d=%22M14%202.5a11.5%2011.5%200%201%200%200%2023a11.5%2011.5%200%201%200%200-23zM10.6%207.6L21.1%2014L10.6%2020.4Z%22/%3E%3C/mask%3E%3C/defs%3E%3Crect%20width=%22124%22%20height=%2231%22%20rx=%222.9%22%20fill=%22%23000%22%20mask=%22url(%23m)%22/%3E%3C/svg%3E");
 }
 
 .b-content__inline_item-link > .r4-card-ratings .r4-rating-text {
@@ -105,10 +105,15 @@ body.r4-style-cards:is(.r4-card-ratings-on, .r4-imdb) .b-content__inline_item-li
 }
 
 .b-content__inline_item-link > .r4-card-ratings .r4-rating-score,
-.b-content__inline_item-link > .r4-card-ratings .r4-rating-sep,
-.b-content__inline_item-link > .r4-card-ratings .r4-rating-votes {
+.b-content__inline_item-link > .r4-card-ratings .r4-rating-sep {
     font-size: inherit;
     font-weight: inherit;
+    opacity: 1;
+}
+
+.b-content__inline_item-link > .r4-card-ratings .r4-rating-votes {
+    font-size: inherit;
+    font-weight: 400;
     opacity: 1;
 }
 

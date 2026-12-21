@@ -119,6 +119,12 @@
         }
 
         html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] #newest-slider,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider__wrapper,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider__inner,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] #newest-slider-holder,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider__holder,
+        html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-newest_slider__container,
         html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-content__columns,
         html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-content__main,
         html body:is(.r4-settings-active.r4-settings-pinned, .r4-superpanel-enabled.r4-superpanel-active.r4-superpanel-pinned)[class] .b-content__main > div,

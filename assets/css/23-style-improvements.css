@@ -481,18 +481,8 @@
         /* r4-style-slider-rezko:start */
 /* Слайдер новинок и рекомендации в стиле "Резко" (маленькие карточки 100px) */
 html body.r4-style-slider .b-newest_slider_wrapper {
-	height: auto !important;
-	min-height: 0 !important;
-	max-height: none !important;
-	overflow: visible !important;
-}
-
-html body.r4-style-slider .b-newest_slider,
-html body.r4-style-slider .b-newest_slider__wrapper,
-html body.r4-style-slider .b-newest_slider__inner,
-html body.r4-style-slider #newest-slider-holder {
-	width: 100% !important;
-	max-width: 100% !important;
+	padding-left: 0 !important;
+	padding-right: 0 !important;
 	height: auto !important;
 	min-height: 0 !important;
 	max-height: none !important;
@@ -500,12 +490,56 @@ html body.r4-style-slider #newest-slider-holder {
 	box-sizing: border-box !important;
 }
 
+html body.r4-style-slider .b-newest_slider,
+html body.r4-style-slider #newest-slider,
+html body.r4-style-slider .b-newest_slider__wrapper,
+html body.r4-style-slider .b-newest_slider__inner,
+html body.r4-style-slider #newest-slider-holder,
+html body.r4-style-slider .b-newest_slider__container,
+html body.r4-style-slider .b-newest_slider__holder,
+html body.r4-style-slider .b-newest_slider__title,
+html body.r4-style-slider .b-newest_slider__filters {
+	width: 100% !important;
+	min-width: 0 !important;
+	max-width: 100% !important;
+	margin-left: 0 !important;
+	margin-right: 0 !important;
+	padding-left: 0 !important;
+	padding-right: 0 !important;
+	height: auto !important;
+	min-height: 0 !important;
+	max-height: none !important;
+	overflow: visible !important;
+	box-sizing: border-box !important;
+}
+
+html body.r4-style-slider .b-newest_slider::before,
+html body.r4-style-slider .b-newest_slider::after,
+html body.r4-style-slider .b-newest_slider__wrapper::before,
+html body.r4-style-slider .b-newest_slider__wrapper::after,
+html body.r4-style-slider .b-newest_slider__inner::before,
+html body.r4-style-slider .b-newest_slider__inner::after,
+html body.r4-style-slider #newest-slider-holder::before,
+html body.r4-style-slider #newest-slider-holder::after {
+	content: none !important;
+	display: none !important;
+}
+
+html body.r4-style-slider .b-newest_slider .cntrl:not(.r4-slider-arrow-btn) {
+	display: none !important;
+}
+
 html body.r4-style-slider .r4-slider-header-row {
 	display: flex !important;
 	align-items: center !important;
-	justify-content: space-between !important;
+	justify-content: flex-start !important;
 	gap: 12px !important;
 	width: 100% !important;
+	max-width: 100% !important;
+	margin-left: 0 !important;
+	margin-right: 0 !important;
+	padding-left: 0 !important;
+	padding-right: 0 !important;
 	box-sizing: border-box !important;
 }
 
@@ -515,11 +549,22 @@ html body.r4-style-slider .r4-slider-header-row::after {
 	display: none !important;
 }
 
+html body.r4-style-slider .r4-slider-header-main {
+	flex: 1 1 auto !important;
+	min-width: 0 !important;
+}
+
+html body.r4-style-slider [data-r4-show-filter="1"] {
+	cursor: pointer !important;
+}
+
 html body.r4-style-slider .r4-slider-header-controls {
 	display: inline-flex !important;
 	align-items: center !important;
 	gap: 6px !important;
 	margin-left: auto !important;
+	margin-right: 0 !important;
+	padding-right: 0 !important;
 	flex: 0 0 auto !important;
 }
 
@@ -601,6 +646,7 @@ html body.r4-style-slider #newest-slider-content {
 	flex-wrap: nowrap !important;
 	gap: 6px !important;
 	width: 100% !important;
+	min-width: 0 !important;
 	max-width: 100% !important;
 	height: auto !important;
 	min-height: 0 !important;
@@ -612,8 +658,16 @@ html body.r4-style-slider #newest-slider-content {
 	scroll-behavior: smooth !important;
 	scrollbar-width: none !important;
 	box-sizing: border-box !important;
-	left: auto !important;
+	left: 0 !important;
+	right: 0 !important;
 	transform: none !important;
+	transition: opacity 0.15s ease !important;
+}
+
+html body.r4-style-slider .b-newest_slider__list[data-r4-show-loading="1"],
+html body.r4-style-slider #newest-slider-content[data-r4-show-loading="1"] {
+	opacity: 0.55 !important;
+	pointer-events: none !important;
 }
 
 html body.r4-style-slider .b-newest_slider__list::-webkit-scrollbar,

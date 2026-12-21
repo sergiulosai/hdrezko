@@ -965,6 +965,7 @@ html body.r4-style-slider .b-sidelist .r4-card-decorated .r4-card-rating-pill {
 	display: inline-flex !important;
 	align-items: center !important;
 	justify-content: center !important;
+	background-color: #9a9a9a !important;
 	color: #060f13 !important;
 	font-size: 9.5px !important;
 	font-weight: 700 !important;
@@ -979,6 +980,28 @@ html body.r4-style-slider .b-newest_slider .r4-card-decorated .r4-card-rating-pi
 html body.r4-style-slider .b-sidelist .r4-card-decorated .r4-card-rating-pill:empty {
 	visibility: hidden !important;
 }
+
+/* r4-slider-rec-rating-pill-levels:start */
+html body.r4-style-slider .b-newest_slider .r4-card-decorated .r4-card-rating-pill.level-neutral,
+html body.r4-style-slider .b-sidelist .r4-card-decorated .r4-card-rating-pill.level-neutral {
+	background-color: #9a9a9a !important;
+}
+
+html body.r4-style-slider .b-newest_slider .r4-card-decorated .r4-card-rating-pill.level-low,
+html body.r4-style-slider .b-sidelist .r4-card-decorated .r4-card-rating-pill.level-low {
+	background-color: #e23e36 !important;
+}
+
+html body.r4-style-slider .b-newest_slider .r4-card-decorated .r4-card-rating-pill.level-medium,
+html body.r4-style-slider .b-sidelist .r4-card-decorated .r4-card-rating-pill.level-medium {
+	background-color: #f19b1f !important;
+}
+
+html body.r4-style-slider .b-newest_slider .r4-card-decorated .r4-card-rating-pill.level-high,
+html body.r4-style-slider .b-sidelist .r4-card-decorated .r4-card-rating-pill.level-high {
+	background-color: #01bf3b !important;
+}
+/* r4-slider-rec-rating-pill-levels:end */
 
 html body.r4-style-slider .b-newest_slider .r4-card-decorated .r4-card-flag,
 html body.r4-style-slider .b-sidelist .r4-card-decorated .r4-card-flag {

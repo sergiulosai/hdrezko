@@ -1049,6 +1049,19 @@ html body.r4-style-slider .b-sidelist .r4-card-decorated .r4-card-trailer::befor
 }
 /* r4-style-slider-rezko:end */
 
+/* r4-style-slider-normal-cards-rezko:start */
+/* В обычном слайдере при стиле карточек "Резко" не обрезать верхнюю/нижнюю панели и название карточек */
+html body.r4-style-cards:not(.r4-style-slider):not(.r4-style-slider-hidden) .b-newest_slider,
+html body.r4-style-cards:not(.r4-style-slider):not(.r4-style-slider-hidden) .b-newest_slider__wrapper,
+html body.r4-style-cards:not(.r4-style-slider):not(.r4-style-slider-hidden) .b-newest_slider__inner,
+html body.r4-style-cards:not(.r4-style-slider):not(.r4-style-slider-hidden) #newest-slider-holder,
+html body.r4-style-cards:not(.r4-style-slider):not(.r4-style-slider-hidden) .b-newest_slider__list,
+html body.r4-style-cards:not(.r4-style-slider):not(.r4-style-slider-hidden) #newest-slider-content {
+	height: auto !important;
+	max-height: none !important;
+}
+/* r4-style-slider-normal-cards-rezko:end */
+
         /* !css */
 
         

@@ -810,8 +810,8 @@ html body.r4-style-slider #newest-slider-content > .b-content__inline_item[data-
 
 /* r4-slider-native-cards-layout:start */
 /* При "Слайдер новинок" = "Резко" и "Стиль карточек" = "Обычно" карточки остаются в исходном стиле сайта */
-html body.r4-style-slider:not(.r4-style-cards) .b-newest_slider__list > .b-content__inline_item,
-html body.r4-style-slider:not(.r4-style-cards) #newest-slider-content > .b-content__inline_item {
+html body.r4-style-slider:not(.r4-style-cards):not(.r4-style-cards-clean) .b-newest_slider__list > .b-content__inline_item,
+html body.r4-style-slider:not(.r4-style-cards):not(.r4-style-cards-clean) #newest-slider-content > .b-content__inline_item {
 	flex: 0 0 auto !important;
 	float: none !important;
 	margin: 0 !important;
@@ -1181,6 +1181,100 @@ html body.r4-style-cards:not(.r4-style-slider):not(.r4-style-slider-hidden) #new
 	max-height: none !important;
 }
 /* r4-style-slider-normal-cards-rezko:end */
+
+/* r4-style-cards-clean-panels:start */
+/* Чистый стиль карточек для слайдера новинок и блока "Смотреть ещё" */
+html body.r4-style-slider.r4-style-cards-clean .b-newest_slider__list > .b-content__inline_item,
+html body.r4-style-slider.r4-style-cards-clean #newest-slider-content > .b-content__inline_item {
+	flex: 0 0 100px !important;
+	width: 100px !important;
+	min-width: 100px !important;
+	max-width: 100px !important;
+	height: auto !important;
+	min-height: 0 !important;
+	max-height: none !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	float: none !important;
+	overflow: visible !important;
+	box-sizing: border-box !important;
+}
+
+html body.r4-style-slider.r4-style-cards-clean .b-sidelist__holder .b-sidelist,
+html body.r4-style-slider.r4-style-cards-clean .b-sidelist {
+	display: grid !important;
+	grid-template-columns: repeat(auto-fill, 100px) !important;
+	gap: 6px !important;
+	justify-content: flex-start !important;
+	width: 100% !important;
+	height: auto !important;
+	overflow: visible !important;
+}
+
+html body.r4-style-slider.r4-style-cards-clean .b-sidelist__holder .b-sidelist > .b-content__inline_item,
+html body.r4-style-slider.r4-style-cards-clean .b-sidelist > .b-content__inline_item {
+	width: 100px !important;
+	min-width: 100px !important;
+	max-width: 100px !important;
+	height: auto !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	float: none !important;
+	overflow: visible !important;
+	box-sizing: border-box !important;
+}
+
+html body.r4-style-slider.r4-style-cards-clean :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-cover {
+	width: 100px !important;
+	height: 150px !important;
+	overflow: hidden !important;
+	position: relative !important;
+}
+
+html body.r4-style-slider.r4-style-cards-clean :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-cover img {
+	width: 100% !important;
+	height: 100% !important;
+	object-fit: cover !important;
+	display: block !important;
+}
+
+html body.r4-style-cards-clean :is(.b-newest_slider, .b-sidelist) .b-content__inline_item {
+	background: transparent !important;
+	border: 0 !important;
+	box-shadow: none !important;
+	-webkit-box-shadow: none !important;
+	outline: none !important;
+	border-radius: 0 !important;
+	font-size: 10px !important;
+	line-height: 12px !important;
+}
+
+html body.r4-style-cards-clean:not(.r4-card-titles-hidden) :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-link {
+	display: block !important;
+	margin-top: 4px !important;
+	padding-top: 0 !important;
+	text-align: center !important;
+	background: transparent !important;
+	border: 0 !important;
+	box-shadow: none !important;
+}
+
+html body.r4-style-cards-clean:not(.r4-card-titles-hidden) :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-link > a {
+	font-size: 11px !important;
+	font-weight: normal !important;
+	line-height: 13px !important;
+}
+
+html body.r4-style-cards-clean:not(.r4-style-slider):not(.r4-style-slider-hidden) .b-newest_slider,
+html body.r4-style-cards-clean:not(.r4-style-slider):not(.r4-style-slider-hidden) .b-newest_slider__wrapper,
+html body.r4-style-cards-clean:not(.r4-style-slider):not(.r4-style-slider-hidden) .b-newest_slider__inner,
+html body.r4-style-cards-clean:not(.r4-style-slider):not(.r4-style-slider-hidden) #newest-slider-holder,
+html body.r4-style-cards-clean:not(.r4-style-slider):not(.r4-style-slider-hidden) .b-newest_slider__list,
+html body.r4-style-cards-clean:not(.r4-style-slider):not(.r4-style-slider-hidden) #newest-slider-content {
+	height: auto !important;
+	max-height: none !important;
+}
+/* r4-style-cards-clean-panels:end */
 
         /* !css */
 

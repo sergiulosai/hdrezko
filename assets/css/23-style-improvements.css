@@ -550,7 +550,7 @@ html body.r4-style-slider .b-newest_slider .r4-slider-header-row {
 	max-height: 36px !important;
 	margin: 0 0 6px 0 !important;
 	padding: 0 6px 0 8px !important;
-	background: #222e33 !important;
+	background: rgba(34, 45, 51, .72) !important;
 	border: none !important;
 	box-shadow: none !important;
 	border-radius: 0 !important;

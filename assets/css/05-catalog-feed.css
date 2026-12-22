@@ -359,9 +359,14 @@
     gap: 6px 14px;
     padding-bottom: 8px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    overflow: visible;
 }
 
 .r4-feed-site-nav > .r4-feed-site-nav-node {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 6px 12px !important;
     float: none !important;
     margin: 0 !important;
     padding: 0 !important;
@@ -371,6 +376,22 @@
     width: auto !important;
     min-height: 0 !important;
     height: auto !important;
+    overflow: visible !important;
+}
+
+.r4-feed-site-nav > .r4-feed-site-nav-node:only-child {
+    width: 100% !important;
+    justify-content: space-between !important;
+}
+
+.r4-feed-site-nav .r4-feed-site-nav-node div,
+.r4-feed-site-nav .r4-feed-site-nav-node form {
+    float: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
 }
 
 .r4-feed-site-nav ul {
@@ -378,6 +399,7 @@
     flex-wrap: wrap !important;
     align-items: center !important;
     gap: 4px !important;
+    float: none !important;
     margin: 0 !important;
     padding: 0 !important;
     list-style: none !important;
@@ -404,7 +426,8 @@
 }
 
 .r4-feed-site-nav a,
-.r4-feed-site-nav .b-content__main_filters_link {
+.r4-feed-site-nav .b-content__main_filters_link,
+.r4-feed-site-nav button {
     display: inline-flex !important;
     align-items: center !important;
     height: 24px !important;
@@ -420,20 +443,28 @@
     line-height: 24px !important;
     text-decoration: none !important;
     white-space: nowrap !important;
+    cursor: pointer !important;
     transition: background-color 0.15s ease, color 0.15s ease !important;
 }
 
 .r4-feed-site-nav a:hover,
-.r4-feed-site-nav .b-content__main_filters_link:hover {
+.r4-feed-site-nav .b-content__main_filters_link:hover,
+.r4-feed-site-nav button:hover {
     background: rgba(255, 255, 255, 0.07) !important;
     color: #dce6eb !important;
 }
 
 .r4-feed-site-nav li.active > a,
+.r4-feed-site-nav li.active > span,
 .r4-feed-site-nav a.active,
+.r4-feed-site-nav a.is-active,
+.r4-feed-site-nav a.current,
+.r4-feed-site-nav a[aria-current="page"],
 .r4-feed-site-nav .b-content__main_filters_link.active,
 .r4-feed-site-nav .b-content__main_filters_item.active > a,
-.r4-feed-site-nav span.active {
+.r4-feed-site-nav span.active,
+.r4-feed-site-nav b.active,
+.r4-feed-site-nav strong.active {
     display: inline-flex !important;
     align-items: center !important;
     height: 24px !important;

@@ -842,6 +842,7 @@ html body.r4-style-slider.r4-style-cards .b-sidelist {
 	justify-content: flex-start !important;
 	width: 100% !important;
 	height: auto !important;
+	padding-bottom: 20px !important;
 	overflow: visible !important;
 }
 
@@ -1208,6 +1209,7 @@ html body.r4-style-slider.r4-style-cards-clean .b-sidelist {
 	justify-content: flex-start !important;
 	width: 100% !important;
 	height: auto !important;
+	padding-bottom: 20px !important;
 	overflow: visible !important;
 }
 

@@ -48,8 +48,8 @@
             gap: 8px;
             margin: 0 0 14px 0;
             padding: 10px 12px;
-            background: #060f13;
-            border: 1px solid #1e2d35;
+            background: rgba(34, 45, 51, .72);
+            border: none;
             color: #ddd;
             font-size: 12px;
             line-height: 1.4;

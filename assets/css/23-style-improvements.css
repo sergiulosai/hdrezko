@@ -1081,21 +1081,21 @@ html body.r4-style-slider.r4-style-cards .b-sidelist .r4-card-decorated .r4-card
 	border-color: transparent transparent transparent currentColor !important;
 }
 /* r4-slider-rec-lock-small:start */
-/* Фиксация дизайна карточек "Маленькие" (r4-cards-small) для слайдера новинок и блока "Смотреть ещё" при "Слайдер новинок" = "Резко" и "Стиль карточек" = "Резко" */
-html body.r4-style-slider.r4-style-cards :is(.b-newest_slider, .b-sidelist) .b-content__inline_item {
+/* Фиксация дизайна карточек "Маленькие" (r4-cards-small) для слайдера новинок и блока "Смотреть ещё" при "Стиль карточек" = "Резко" (независимо от "Слайдер новинок") */
+html body.r4-style-cards :is(.b-newest_slider, .b-sidelist) .b-content__inline_item {
 	font-size: 10px !important;
 	line-height: 12px !important;
 }
 
-html body.r4-style-slider.r4-style-cards :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-cover a::after {
+html body.r4-style-cards :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-cover a::after {
 	box-shadow: none !important;
 	-webkit-box-shadow: none !important;
 	border-radius: 0 !important;
 	-webkit-border-radius: 0 !important;
 }
 
-html body.r4-style-slider.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-card-top,
-html body.r4-style-slider.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-card-bottom {
+html body.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-card-top,
+html body.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-card-bottom {
 	height: 26px !important;
 	line-height: 26px !important;
 	padding: 0 4px !important;
@@ -1103,66 +1103,66 @@ html body.r4-style-slider.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-
 	font-size: 10px !important;
 }
 
-html body.r4-style-slider.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-card-cat-icon {
+html body.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-card-cat-icon {
 	width: 21px !important;
 	height: 16px !important;
 }
 
-html body.r4-style-slider.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-card-flag {
+html body.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-card-flag {
 	width: 21px !important;
 	height: 14px !important;
 }
 
-html body.r4-style-slider.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-card-btn {
+html body.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-card-btn {
 	width: 16px !important;
 	height: 16px !important;
 	font-size: 10px !important;
 }
 
-html body.r4-style-slider.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-card-trailer:before {
+html body.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-card-trailer:before {
 	margin-left: 2px !important;
 	border-width: 3.5px 0 3.5px 6px !important;
 }
 
-html body.r4-style-slider.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-card-genre {
+html body.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-card-genre {
 	display: none !important;
 }
 
-html body.r4-style-slider.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-card-rating-pill {
+html body.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-card-rating-pill {
 	width: 21px !important;
 	height: 14px !important;
 	font-size: 9.5px !important;
 }
 
-html body.r4-style-slider.r4-style-cards :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-link > .r4-card-ratings {
+html body.r4-style-cards :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-link > .r4-card-ratings {
 	gap: 4px !important;
 	margin: 3px 0 2px !important;
 }
 
-html body.r4-style-slider.r4-style-cards :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-link > .r4-card-ratings .r4-rating-icon {
+html body.r4-style-cards :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-link > .r4-card-ratings .r4-rating-icon {
 	height: 10px !important;
 }
 
-html body.r4-style-slider.r4-style-cards :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-link > .r4-card-ratings .r4-rating-text,
-html body.r4-style-slider.r4-style-cards :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-link > .r4-card-ratings .r4-rating-sep,
-html body.r4-style-slider.r4-style-cards :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-link > .r4-card-ratings .r4-rating-votes {
+html body.r4-style-cards :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-link > .r4-card-ratings .r4-rating-text,
+html body.r4-style-cards :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-link > .r4-card-ratings .r4-rating-sep,
+html body.r4-style-cards :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-link > .r4-card-ratings .r4-rating-votes {
 	display: none !important;
 }
 
-html body.r4-style-slider.r4-style-cards.r4-rating-imdb.r4-rating-kp.r4-rating-rezka.r4-rating-rezko :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-link > .r4-card-ratings {
+html body.r4-style-cards.r4-rating-imdb.r4-rating-kp.r4-rating-rezka.r4-rating-rezko :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-link > .r4-card-ratings {
 	gap: 3px !important;
 }
 
-html body.r4-style-slider.r4-style-cards.r4-rating-imdb.r4-rating-kp.r4-rating-rezka.r4-rating-rezko :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-link > .r4-card-ratings .r4-rating-icon {
+html body.r4-style-cards.r4-rating-imdb.r4-rating-kp.r4-rating-rezka.r4-rating-rezko :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-link > .r4-card-ratings .r4-rating-icon {
 	height: 7.5px !important;
 }
 
-html body.r4-style-slider.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-hode-countries-couner-item .r4-hode-countries-couner {
+html body.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-hode-countries-couner-item .r4-hode-countries-couner {
 	min-width: 70px !important;
 	border-width: 5px !important;
 }
 
-html body.r4-style-slider.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-hode-countries-couner-item .r4-hode-countries-couner > div > span {
+html body.r4-style-cards :is(.b-newest_slider, .b-sidelist) .r4-hode-countries-couner-item .r4-hode-countries-couner > div > span {
 	font-size: 30px !important;
 	margin: 10px !important;
 }

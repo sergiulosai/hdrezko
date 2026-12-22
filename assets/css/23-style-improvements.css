@@ -1257,12 +1257,20 @@ html body.r4-style-cards-clean:not(.r4-card-titles-hidden) :is(.b-newest_slider,
 	background: transparent !important;
 	border: 0 !important;
 	box-shadow: none !important;
+	max-width: 100% !important;
+	overflow: hidden !important;
 }
 
 html body.r4-style-cards-clean:not(.r4-card-titles-hidden) :is(.b-newest_slider, .b-sidelist) .b-content__inline_item-link > a {
+	display: block !important;
+	max-width: 100% !important;
+	white-space: nowrap !important;
+	overflow: hidden !important;
+	text-overflow: ellipsis !important;
+	-webkit-line-clamp: unset !important;
+	-webkit-box-orient: unset !important;
 	font-size: 11px !important;
-	font-weight: normal !important;
-	line-height: 13px !important;
+	line-height: 14px !important;
 }
 
 html body.r4-style-cards-clean:not(.r4-style-slider):not(.r4-style-slider-hidden) .b-newest_slider,

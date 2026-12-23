@@ -375,10 +375,19 @@ html body:not(.r4-sticky-header) .b-tophead_wrapper .b-tophead__logo.r4-header-l
 }
 .r4-header-logo-modern-svg {
     display: block !important;
-    width: 144px !important;
+    width: auto !important;
     height: 32px !important;
     overflow: visible !important;
     flex: 0 0 auto !important;
+}
+.r4-header-logo-modern-svg text {
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-size: 28px !important;
+    font-weight: 800 !important;
+    font-style: normal !important;
+    letter-spacing: .02em !important;
+    text-transform: none !important;
+    user-select: none !important;
 }
 .r4-header-logo-modern-svg .r4-header-logo-modern-hd {
     color: #ddd !important;
@@ -397,6 +406,7 @@ html body:not(.r4-sticky-header) .b-tophead_wrapper .b-tophead__logo.r4-header-l
     transition: color .15s ease !important;
 }
 .r4-header-logo-modern-svg .r4-header-logo-modern-triangle {
+    transform-box: view-box !important;
     transform-origin: 6.834px 11px !important;
     transform: translateY(0) rotate(0deg) !important;
     transition: transform .32s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
@@ -437,6 +447,14 @@ body.b-hd_kids .r4-header-logo-custom--modern:hover .r4-header-logo-modern-rezk-
 body.b-premium_user__body .b-tophead__logo:hover .r4-header-logo-modern-rezk-shine-rect,
 body.b-premium_user__body .r4-header-logo-custom--modern:hover .r4-header-logo-modern-rezk-shine-rect {
     animation: r4-logo-svg-rezk-shine .36s linear .10s 1 !important;
+}
+body.b-hd_prem .b-tophead__logo:hover .r4-header-logo-modern-a-shine-rect,
+body.b-hd_prem .r4-header-logo-custom--modern:hover .r4-header-logo-modern-a-shine-rect,
+body.b-hd_kids .b-tophead__logo:hover .r4-header-logo-modern-a-shine-rect,
+body.b-hd_kids .r4-header-logo-custom--modern:hover .r4-header-logo-modern-a-shine-rect,
+body.b-premium_user__body .b-tophead__logo:hover .r4-header-logo-modern-a-shine-rect,
+body.b-premium_user__body .r4-header-logo-custom--modern:hover .r4-header-logo-modern-a-shine-rect {
+    animation: r4-logo-triangle-shine .24s linear .34s 1 !important;
 }
 @keyframes r4-logo-svg-hd-shine {
     0% { opacity: 0; transform: translateX(0); }

@@ -2067,12 +2067,20 @@
 }
 .r4-panel-title-svg {
     display: block !important;
-    width: 146px !important;
+    width: auto !important;
     max-width: 100% !important;
-    height: auto !important;
-    aspect-ratio: 146 / 32 !important;
+    height: 32px !important;
     overflow: visible !important;
-    flex: 0 1 146px !important;
+    flex: 0 1 auto !important;
+}
+.r4-panel-title-svg text {
+    font-family: system-ui, -apple-system, 'Segoe UI', Arial, sans-serif !important;
+    font-size: 28px !important;
+    font-weight: 800 !important;
+    font-style: normal !important;
+    letter-spacing: .02em !important;
+    text-transform: none !important;
+    user-select: none !important;
 }
 .r4-panel-title-svg .r4-panel-title-hd {
     color: #ddd !important;
@@ -2094,6 +2102,7 @@
     transition: color .15s ease !important;
 }
 .r4-panel-title-o-inner {
+    transform-box: view-box !important;
     transform-origin: 14px 14px !important;
     transform: scale(1) !important;
     transition: transform .32s cubic-bezier(0.34, 1.56, 0.64, 1) !important;

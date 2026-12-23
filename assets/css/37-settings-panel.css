@@ -2104,8 +2104,7 @@
 .r4-panel-title-o-inner {
     transform-box: view-box !important;
     transform-origin: 14px 14px !important;
-    transform: scale(1) !important;
-    transition: transform .32s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+    transform: rotate(0deg);
     will-change: transform !important;
 }
 .r4-panel-title-hd-shine-rect,
@@ -2126,7 +2125,7 @@
 }
 .r4-panel-title--svg:hover .r4-panel-title-o-inner,
 .r4-panel-title-svg:hover .r4-panel-title-o-inner {
-    transform: scale(1.08) !important;
+    animation: r4-panel-logo-o-spin 1s linear infinite !important;
 }
 body.b-hd_prem .r4-panel-title--svg:hover .r4-panel-title-hd-shine-rect,
 body.b-hd_kids .r4-panel-title--svg:hover .r4-panel-title-hd-shine-rect,
@@ -2142,6 +2141,10 @@ body.b-hd_prem .r4-panel-title--svg:hover .r4-panel-title-o-shine-rect,
 body.b-hd_kids .r4-panel-title--svg:hover .r4-panel-title-o-shine-rect,
 body.b-premium_user__body .r4-panel-title--svg:hover .r4-panel-title-o-shine-rect {
     animation: r4-panel-logo-o-shine .24s linear .34s 1 !important;
+}
+@keyframes r4-panel-logo-o-spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
 }
 @keyframes r4-panel-logo-hd-shine {
     0% { opacity: 0; transform: translateX(0); }
@@ -2163,6 +2166,7 @@ body.b-premium_user__body .r4-panel-title--svg:hover .r4-panel-title-o-shine-rec
 }
 @media (prefers-reduced-motion: reduce) {
     .r4-panel-title-o-inner {
+        animation: none !important;
         transition: none !important;
     }
     .r4-panel-title-hd-shine-rect,

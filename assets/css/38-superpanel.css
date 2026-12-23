@@ -517,5 +517,23 @@
             }
         }
 
-        /* !css */
+        /* r4-sp-category-invalid-ux:start */
+.r4-superpanel .r4-setting-submenu > ul.r4-category-content-disabled {
+    pointer-events: auto !important;
+}
+.r4-superpanel .r4-setting-submenu > ul.r4-category-content-disabled > li *,
+.r4-superpanel .r4-setting-submenu > ul.r4-category-content-disabled > * * {
+    pointer-events: none !important;
+}
+.r4-superpanel > ul > li > .r4-setting-submenu.r4-category-invalid:hover:not(:has(> ul:hover)) > .r4-setting-text-block .r4-setting-label,
+.r4-superpanel > ul > li > .r4-setting-submenu.r4-category-invalid.open > .r4-setting-text-block .r4-setting-label,
+.r4-superpanel > ul > li > .r4-setting-submenu.r4-category-invalid:has(> ul:not(.hidden)) > .r4-setting-text-block .r4-setting-label,
+.r4-superpanel > ul > li > .r4-setting-submenu.r4-category-invalid:hover:not(:has(> ul:hover)) > .r4-setting-submenu-arrow,
+.r4-superpanel > ul > li > .r4-setting-submenu.r4-category-invalid.open > .r4-setting-submenu-arrow,
+.r4-superpanel > ul > li > .r4-setting-submenu.r4-category-invalid:has(> ul:not(.hidden)) > .r4-setting-submenu-arrow {
+    color: #ddd !important;
+    opacity: 1 !important;
+}
+/* r4-sp-category-invalid-ux:end */
+/* !css */
         

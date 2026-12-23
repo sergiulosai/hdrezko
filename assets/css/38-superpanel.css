@@ -634,3 +634,17 @@ body.r4-superpanel-enabled .r4-superpanel-trigger {
     }
 }
 /* r4-sp-logo-dock:end */
+
+/* r4-sp-logo-font-lock:start */
+html body[class] .r4-superpanel > ul .r4-superpanel-logo-slot .r4-header-logo-custom--modern,
+html body[class] .r4-superpanel-logo-flight .r4-header-logo-custom--modern,
+html body[class] .r4-superpanel > ul .r4-superpanel-logo-slot .r4-header-logo-modern-svg text,
+html body[class] .r4-superpanel-logo-flight .r4-header-logo-modern-svg text {
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-size: 28px !important;
+    font-weight: 800 !important;
+    font-style: normal !important;
+    letter-spacing: .02em !important;
+    text-transform: none !important;
+}
+/* r4-sp-logo-font-lock:end */

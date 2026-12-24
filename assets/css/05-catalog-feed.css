@@ -991,5 +991,17 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
 }
 /* r4-sp-extra-filters:end */
 /* r4-feed-bar-rezko-theme:end */
+/* r4-cs-slider-disabled:start */
+.r4-enhanced-cs-slider.is-disabled {
+    opacity: 0.45;
+    cursor: default !important;
+}
+.r4-enhanced-cs-slider.is-disabled .r4-cs-slider-wrap,
+.r4-enhanced-cs-slider.is-disabled .r4-cs-range,
+.r4-enhanced-cs-slider.is-disabled .r4-cs-tick-btn {
+    pointer-events: none;
+    cursor: default !important;
+}
+/* r4-cs-slider-disabled:end */
         /* !css */
         

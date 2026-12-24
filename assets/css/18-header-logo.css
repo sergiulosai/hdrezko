@@ -380,20 +380,32 @@ html body:not(.r4-sticky-header) .b-tophead_wrapper .b-tophead__logo.r4-header-l
     overflow: visible !important;
     flex: 0 0 auto !important;
 }
-.r4-header-logo-modern-svg text {
-    font-family: Arial, Helvetica, sans-serif !important;
+.r4-header-logo-modern-svg text,
+.r4-header-logo-modern-svg tspan {
+    font-family: system-ui, -apple-system, 'Segoe UI', Arial, sans-serif !important;
     font-size: 28px !important;
     font-weight: 800 !important;
     font-style: normal !important;
+    font-stretch: normal !important;
+    font-kerning: normal !important;
+    font-variant: normal !important;
+    font-variant-ligatures: none !important;
     letter-spacing: .02em !important;
+    word-spacing: 0 !important;
     text-transform: none !important;
+    text-rendering: geometricPrecision !important;
     user-select: none !important;
 }
 .r4-header-logo-modern-svg .r4-header-logo-modern-hd {
+    fill: #ddd !important;
     color: #ddd !important;
-    transition: color .15s ease !important;
+    transition: fill .15s ease, color .15s ease !important;
 }
-.r4-header-logo-modern-svg .r4-header-logo-modern-rezk,
+.r4-header-logo-modern-svg .r4-header-logo-modern-rezk {
+    fill: #3c9ab5 !important;
+    color: #3c9ab5 !important;
+    transition: fill .15s ease, color .15s ease !important;
+}
 .r4-header-logo-modern-svg .r4-header-logo-modern-a {
     display: inline !important;
     position: static !important;
@@ -420,11 +432,15 @@ html body:not(.r4-sticky-header) .b-tophead_wrapper .b-tophead__logo.r4-header-l
 }
 .b-tophead__logo:hover .r4-header-logo-modern-svg .r4-header-logo-modern-hd,
 .r4-header-logo-custom--modern:hover .r4-header-logo-modern-svg .r4-header-logo-modern-hd {
+    fill: #ddd !important;
     color: #ddd !important;
 }
 .b-tophead__logo:hover .r4-header-logo-modern-svg .r4-header-logo-modern-rezk,
+.r4-header-logo-custom--modern:hover .r4-header-logo-modern-svg .r4-header-logo-modern-rezk {
+    fill: #4ec3e3 !important;
+    color: #4ec3e3 !important;
+}
 .b-tophead__logo:hover .r4-header-logo-modern-svg .r4-header-logo-modern-a,
-.r4-header-logo-custom--modern:hover .r4-header-logo-modern-svg .r4-header-logo-modern-rezk,
 .r4-header-logo-custom--modern:hover .r4-header-logo-modern-svg .r4-header-logo-modern-a {
     color: #4ec3e3 !important;
 }

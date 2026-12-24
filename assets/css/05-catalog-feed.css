@@ -434,6 +434,7 @@
 .r4-feed-site-nav .b-content__filters_types,
 .r4-feed-site-nav .b-content__main_filters_types {
     display: inline-flex !important;
+    flex-direction: row !important;
     flex-wrap: wrap !important;
     align-items: center !important;
     gap: 4px 8px !important;
@@ -443,6 +444,11 @@
     border: none !important;
     box-shadow: none !important;
     padding: 0 !important;
+}
+.r4-feed-site-nav .b-content__filters_types > *,
+.r4-feed-site-nav .b-content__main_filters_types > * {
+    float: none !important;
+    margin: 0 !important;
 }
 
 .r4-feed-site-nav .r4-feed-site-nav-node div,

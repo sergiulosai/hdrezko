@@ -1309,6 +1309,7 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
     margin-top: 6px;
 }
 .r4-sp-search-group,
+.r4-sp-kind-group,
 .r4-sp-section-group,
 .r4-sp-genres-group,
 .r4-sp-seriality-group,
@@ -1560,6 +1561,7 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
     white-space: nowrap !important;
 }
 
+.r4-sp-kind-group .r4-radio-group,
 .r4-sp-seriality-group .r4-radio-group {
     display: flex;
     flex-wrap: wrap;

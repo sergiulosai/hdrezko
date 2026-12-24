@@ -1664,6 +1664,10 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
 .r4-card-tip-btn {
     display: none;
 }
+html body:not(.r4-grid-format-list) .r4-card-tip-btn,
+html body .b-content__inline_items:not(.r4-grid-format-target) .r4-card-tip-btn {
+    display: none !important;
+}
 .r4-cs-slider-wrap.is-list-locked .r4-cs-range:disabled {
     opacity: 0.55;
     cursor: default !important;
@@ -2415,7 +2419,7 @@ html body.r4-grid-format-list .b-content__inline_items.r4-grid-format-target > .
     grid-template-columns: subgrid;
     align-items: center;
     column-gap: 10px;
-    padding: 2px 4px;
+    padding: 2px 0;
     border-radius: 3px;
     text-decoration: none !important;
     background: transparent !important;
@@ -2515,6 +2519,9 @@ html body.r4-series-updates-hidden .b-seriesupdate__wrapper,
 html body.r4-series-updates-hidden .b-seriesupdate__block,
 html body.r4-series-updates-hidden .r4-seriesupdate-detached-host,
 html body.r4-series-updates-hidden .b-content__inline_sidebar.r4-seriesupdate-sidebar-empty {
+    display: none !important;
+}
+html body.r4-bookmarks-list-hidden .b-favorites_content__sidebar {
     display: none !important;
 }
 /* r4-sp-series-and-detached-updates:end */

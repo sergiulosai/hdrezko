@@ -2073,22 +2073,31 @@
     overflow: visible !important;
     flex: 0 1 auto !important;
 }
-.r4-panel-title-svg text {
+.r4-panel-title-svg text,
+.r4-panel-title-svg tspan {
     font-family: system-ui, -apple-system, 'Segoe UI', Arial, sans-serif !important;
     font-size: 28px !important;
     font-weight: 800 !important;
     font-style: normal !important;
+    font-stretch: normal !important;
+    font-kerning: normal !important;
+    font-variant: normal !important;
+    font-variant-ligatures: none !important;
     letter-spacing: .02em !important;
+    word-spacing: 0 !important;
     text-transform: none !important;
+    text-rendering: geometricPrecision !important;
     user-select: none !important;
 }
 .r4-panel-title-svg .r4-panel-title-hd {
+    fill: #ddd !important;
     color: #ddd !important;
-    transition: color .15s ease !important;
+    transition: fill .15s ease, color .15s ease !important;
 }
 .r4-panel-title-svg .r4-panel-title-rezko {
+    fill: #3c9ab5 !important;
     color: #3c9ab5 !important;
-    transition: color .15s ease !important;
+    transition: fill .15s ease, color .15s ease !important;
 }
 .r4-panel-title-svg .r4-panel-title-o {
     position: static !important;
@@ -2115,11 +2124,15 @@
 }
 .r4-panel-title--svg:hover .r4-panel-title-svg .r4-panel-title-hd,
 .r4-panel-title-svg:hover .r4-panel-title-hd {
+    fill: #ddd !important;
     color: #ddd !important;
 }
 .r4-panel-title--svg:hover .r4-panel-title-svg .r4-panel-title-rezko,
+.r4-panel-title-svg:hover .r4-panel-title-rezko {
+    fill: #4ec3e3 !important;
+    color: #4ec3e3 !important;
+}
 .r4-panel-title--svg:hover .r4-panel-title-svg .r4-panel-title-o,
-.r4-panel-title-svg:hover .r4-panel-title-rezko,
 .r4-panel-title-svg:hover .r4-panel-title-o {
     color: #4ec3e3 !important;
 }

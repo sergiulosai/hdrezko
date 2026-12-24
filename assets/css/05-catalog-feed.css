@@ -1288,7 +1288,7 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
 .r4-sp-counters-group {
     display: flex;
     flex-direction: column;
-    gap: 2px;
+    gap: 4px;
     margin: 2px 0 8px;
     padding-bottom: 6px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
@@ -1296,9 +1296,30 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
     line-height: 1.35;
     color: #888;
 }
+.r4-sp-catalog-row {
+    display: block;
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.r4-sp-catalog-row strong {
+    color: #ddd;
+    font-weight: 500;
+}
+.r4-sp-counters-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    gap: 4px 10px;
+    min-width: 0;
+}
 .r4-sp-counter-row {
     display: block;
     white-space: nowrap;
+    min-width: 0;
 }
 .r4-sp-counter-row strong {
     color: #7ccce0;

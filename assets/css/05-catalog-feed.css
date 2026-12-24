@@ -859,6 +859,15 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
     align-items: center;
     justify-content: space-between;
     gap: 8px;
+    min-width: 0;
+}
+.r4-sp-dur-head-right {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    min-width: 0;
+    margin-left: auto;
 }
 .r4-sp-dur-value {
     font-size: 12px;
@@ -866,6 +875,7 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
     color: #c5d1d8;
     font-variant-numeric: tabular-nums;
     white-space: nowrap;
+    flex: 0 0 auto;
 }
 .r4-sp-dur-slider {
     position: relative;
@@ -964,9 +974,14 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
     display: none;
     font-size: 11px;
     color: #8a9ba3;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-width: 0;
 }
 .r4-sp-dur-loading.is-visible {
-    display: block;
+    display: inline-block;
 }
 .r4-sp-dur-presets {
     display: flex;

@@ -809,7 +809,7 @@
 .r4-feed-status-actions {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
 }
 
 .r4-feed-counter-badge strong {
@@ -1003,5 +1003,68 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
     cursor: default !important;
 }
 /* r4-cs-slider-disabled:end */
+/* r4-sp-filters-header-actions:start */
+.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    min-height: 28px;
+}
+.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > .r4-setting-text-block {
+    float: none;
+    flex: 1 1 auto;
+    min-width: 0;
+    padding-top: 0;
+}
+.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > .r4-sp-cat-actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    margin-left: auto;
+    margin-right: 8px;
+    flex: 0 0 auto;
+    position: relative;
+    z-index: 2;
+}
+.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > .r4-sp-cat-actions .r4-sp-cat-action-btn {
+    width: 22px;
+    min-width: 22px;
+    height: 22px;
+    flex: 0 0 22px;
+    padding: 0;
+    background: rgba(255, 255, 255, 0.06);
+    border: none;
+    color: #c5d1d8;
+    cursor: pointer;
+}
+.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > .r4-sp-cat-actions .r4-sp-cat-action-btn:hover:not(:disabled) {
+    background: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+}
+.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > .r4-sp-cat-actions .r4-sp-cat-action-btn.is-danger {
+    color: #e29b9b;
+}
+.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > .r4-sp-cat-actions .r4-sp-cat-action-btn.is-danger:hover:not(:disabled) {
+    background: rgba(186, 72, 72, 0.38);
+    color: #ffffff;
+}
+.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > .r4-sp-cat-actions .r4-sp-cat-action-btn:disabled {
+    opacity: 0.35;
+    cursor: default !important;
+}
+.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > .r4-setting-submenu-arrow {
+    position: static !important;
+    float: none !important;
+    margin: 0 !important;
+    flex: 0 0 15px;
+}
+.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > ul {
+    flex: 0 0 calc(100% + 28px);
+    width: calc(100% + 28px);
+    max-width: none;
+    margin: 6px -14px 0 !important;
+    box-sizing: border-box;
+}
+/* r4-sp-filters-header-actions:end */
         /* !css */
         

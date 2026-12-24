@@ -208,8 +208,15 @@
             display: block;
         }
 
-        .b-content__inline_item.r4-feed-hidden {
+        body:not(.r4-filter-method-dim) .b-content__inline_item.r4-feed-hidden {
             display: none !important;
+        }
+        body.r4-filter-method-dim .b-content__inline_item.r4-feed-hidden {
+            opacity: 0.2 !important;
+            transition: opacity 0.15s ease;
+        }
+        body.r4-filter-method-dim .b-content__inline_item.r4-feed-hidden:hover {
+            opacity: 0.65 !important;
         }
 
         .r4-feed-divider {
@@ -361,6 +368,10 @@
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     overflow: visible;
 }
+.r4-feed-bar-nav-only .r4-feed-site-nav {
+    padding-bottom: 0;
+    border-bottom: none;
+}
 
 .r4-feed-site-nav > .r4-feed-site-nav-node {
     display: flex !important;
@@ -422,7 +433,16 @@
 
 .r4-feed-site-nav .b-content__filters_types,
 .r4-feed-site-nav .b-content__main_filters_types {
-    display: none !important;
+    display: inline-flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 4px 8px !important;
+    margin-left: auto !important;
+    float: none !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
 }
 
 .r4-feed-site-nav .r4-feed-site-nav-node div,
@@ -1256,6 +1276,32 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
     max-width: 280px;
 }
 
+.r4-sp-counters-group {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin: 2px 0 8px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 12px;
+    line-height: 1.35;
+    color: #8a979d;
+}
+.r4-sp-counter-row {
+    display: block;
+    white-space: nowrap;
+}
+.r4-sp-counter-row strong {
+    color: #7ccce0;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+}
+.r4-sp-country-presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    margin-top: 6px;
+}
 .r4-sp-search-group,
 .r4-sp-section-group,
 .r4-sp-genres-group,

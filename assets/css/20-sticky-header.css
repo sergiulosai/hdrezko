@@ -784,6 +784,15 @@
             margin-left: 12px !important;
         }
 
+        html body .b-topnav__item.r4-nav-all-item > a,
+        html body .b-topnav__item.r4-nav-all-item > .b-topnav__item-link,
+        html body #top-nav .b-topnav__item.r4-nav-all-item > a,
+        html body #top-nav .b-topnav__item.r4-nav-all-item > .b-topnav__item-link,
+        html body.r4-sticky-header #top-nav .b-topnav__item.r4-nav-all-item > a,
+        html body.r4-sticky-header #top-nav .b-topnav__item.r4-nav-all-item > .b-topnav__item-link {
+            font-weight: 400 !important;
+        }
+
         html body.r4-sticky-header.r4-sticky-header #top-nav .b-topnav,
         html body.r4-sticky-header.r4-sticky-header #top-nav > .b-wrapper,
         html body.r4-sticky-header.r4-sticky-header .b-topnav_wrapper .b-topnav,

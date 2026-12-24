@@ -1004,6 +1004,71 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
 }
 /* r4-cs-slider-disabled:end */
 /* r4-sp-filters-header-actions:start */
+.r4-feed-icon-actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 0;
+    flex: 0 0 auto;
+}
+.r4-feed-icon-action,
+.r4-superpanel > ul button.r4-feed-icon-action {
+    position: static !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 28px !important;
+    min-width: 28px !important;
+    height: 28px !important;
+    flex: 0 0 28px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: none !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    outline: none !important;
+    color: #aaa !important;
+    line-height: 1 !important;
+    cursor: pointer;
+    transition: color .15s linear, transform .3s ease, opacity .15s linear !important;
+}
+.r4-feed-icon-action svg {
+    display: block;
+    pointer-events: none;
+    overflow: visible;
+}
+.r4-feed-icon-action:hover:not(:disabled),
+.r4-superpanel > ul button.r4-feed-icon-action:hover:not(:disabled) {
+    background: none !important;
+    background-color: transparent !important;
+    color: #ddd !important;
+}
+.r4-feed-icon-action.is-reset:hover:not(:disabled),
+.r4-superpanel > ul button.r4-feed-icon-action.is-reset:hover:not(:disabled) {
+    color: #ddd !important;
+    transform: rotate(-90deg);
+}
+.r4-feed-icon-action.is-backfill.is-danger,
+.r4-superpanel > ul button.r4-feed-icon-action.is-backfill.is-danger {
+    color: #e29b9b !important;
+}
+.r4-feed-icon-action.is-backfill.is-danger:hover:not(:disabled),
+.r4-superpanel > ul button.r4-feed-icon-action.is-backfill.is-danger:hover:not(:disabled) {
+    background: none !important;
+    color: #f4c2c2 !important;
+}
+.r4-feed-icon-action:disabled,
+.r4-superpanel > ul button.r4-feed-icon-action:disabled {
+    opacity: 0.35 !important;
+    color: #aaa !important;
+    background: none !important;
+    transform: none !important;
+    cursor: default !important;
+}
+.r4-feed-status-actions .r4-feed-icon-actions {
+    margin-left: 2px;
+}
 .r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] {
     display: flex;
     flex-wrap: wrap;
@@ -1019,38 +1084,12 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
 .r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > .r4-sp-cat-actions {
     display: inline-flex;
     align-items: center;
-    gap: 4px;
+    gap: 0;
     margin-left: auto;
-    margin-right: 8px;
+    margin-right: 4px;
     flex: 0 0 auto;
     position: relative;
     z-index: 2;
-}
-.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > .r4-sp-cat-actions .r4-sp-cat-action-btn {
-    width: 22px;
-    min-width: 22px;
-    height: 22px;
-    flex: 0 0 22px;
-    padding: 0;
-    background: rgba(255, 255, 255, 0.06);
-    border: none;
-    color: #c5d1d8;
-    cursor: pointer;
-}
-.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > .r4-sp-cat-actions .r4-sp-cat-action-btn:hover:not(:disabled) {
-    background: rgba(255, 255, 255, 0.14);
-    color: #ffffff;
-}
-.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > .r4-sp-cat-actions .r4-sp-cat-action-btn.is-danger {
-    color: #e29b9b;
-}
-.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > .r4-sp-cat-actions .r4-sp-cat-action-btn.is-danger:hover:not(:disabled) {
-    background: rgba(186, 72, 72, 0.38);
-    color: #ffffff;
-}
-.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > .r4-sp-cat-actions .r4-sp-cat-action-btn:disabled {
-    opacity: 0.35;
-    cursor: default !important;
 }
 .r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > .r4-setting-submenu-arrow {
     position: static !important;

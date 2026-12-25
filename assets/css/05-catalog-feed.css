@@ -2472,7 +2472,7 @@ html body.r4-grid-format-list .b-content__inline_items.r4-grid-format-target > .
 .r4-superpanel .r4-sp-series-translator {
     min-width: 0;
     max-width: 125px;
-    color: #888 !important;
+    color: #666 !important;
     font-size: 12px !important;
     font-weight: 400 !important;
     line-height: 1.35 !important;
@@ -2643,9 +2643,11 @@ html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.
     box-sizing: border-box !important;
 }
 html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-icon-btn:hover {
-    background: rgba(255, 255, 255, 0.08) !important;
-    background-color: rgba(255, 255, 255, 0.08) !important;
+    background: transparent !important;
+    background-color: transparent !important;
     border: 0 !important;
+    box-shadow: none !important;
+    outline: none !important;
     color: var(--r4-bm-color, #888888) !important;
 }
 html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-add-icon-btn,
@@ -3018,7 +3020,7 @@ html body :is(.r4-settings, .r4-superpanel) :is(
     .r4-sp-bm-item:not(.is-editing):not(.is-confirm-del)
 ) {
     text-decoration: none !important;
-    transition: color 0.14s ease, text-shadow 0.14s ease !important;
+    transition: color 0.14s ease !important;
 }
 html body :is(.r4-settings, .r4-superpanel) :is(
     .r4-custom-radio-item,
@@ -3063,8 +3065,8 @@ html body :is(.r4-settings, .r4-superpanel) :is(
     .r4-subtitles-tools-item,
     .r4-subtitles-deactivate-item
 ):not(.is-disabled):not(:has(> input:disabled)):hover {
-    color: #e6edf0 !important;
-    text-shadow: 0 0 6px rgba(220, 238, 245, 0.28) !important;
+    color: #aaa !important;
+    text-shadow: none !important;
 }
 html body :is(.r4-settings, .r4-superpanel) :is(
     .r4-custom-radio-item,
@@ -3077,14 +3079,36 @@ html body :is(.r4-settings, .r4-superpanel) :is(
     .r4-subtitles-tools-item,
     .r4-subtitles-deactivate-item
 ):not(.is-disabled):not(:has(> input:disabled)):hover > :is(span, a):not(.r4-sp-section-icon):not(.r4-checkbox-group-icon):not(.r4-tooltip):not(.tooltiptext):not(.r4-sp-bm-count):not(.r4-sp-bm-drag-icon):not(.r4-sp-bm-actions):not(.r4-sp-bm-color-anchor) {
-    color: #e6edf0 !important;
+    color: #aaa !important;
     text-decoration: none !important;
-    text-shadow: 0 0 6px rgba(220, 238, 245, 0.28) !important;
+    text-shadow: none !important;
+}
+html body :is(.r4-settings, .r4-superpanel) .r4-enhanced-check > .r4-check:not(.is-disabled):not(:has(> input:disabled)):hover,
+html body :is(.r4-settings, .r4-superpanel) .r4-enhanced-check > .r4-check:not(.is-disabled):not(:has(> input:disabled)):hover > span:not(.r4-tooltip):not(.tooltiptext),
+html body .r4-superpanel :is(
+    .r4-custom-radio-item,
+    .r4-custom-checkbox-item,
+    .r4-sp-section-item,
+    .r4-sp-genre-item,
+    .r4-sp-sort-invert,
+    .r4-translate-target-item
+):not(.is-disabled):is(.is-selected, :has(> input:checked)):hover,
+html body .r4-superpanel :is(
+    .r4-custom-radio-item,
+    .r4-custom-checkbox-item,
+    .r4-sp-section-item,
+    .r4-sp-genre-item,
+    .r4-sp-sort-invert,
+    .r4-translate-target-item
+):not(.is-disabled):is(.is-selected, :has(> input:checked)):hover > :is(span, a):not(.r4-sp-section-icon):not(.r4-checkbox-group-icon):not(.r4-tooltip):not(.tooltiptext) {
+    color: #f0f0f0 !important;
+    text-decoration: none !important;
+    text-shadow: none !important;
 }
 html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-item:not(.is-editing):not(.is-confirm-del):hover > .r4-sp-bm-link {
-    color: #e6edf0 !important;
+    color: #aaa !important;
     text-decoration: none !important;
-    text-shadow: 0 0 6px rgba(220, 238, 245, 0.28) !important;
+    text-shadow: none !important;
 }
 html body :is(.r4-settings, .r4-superpanel) :is(
     .r4-custom-radio-item,

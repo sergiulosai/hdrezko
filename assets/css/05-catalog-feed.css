@@ -3441,5 +3441,101 @@ html body :is(.r4-settings, .r4-superpanel) :is(
     text-shadow: none !important;
 }
 /* r4-unified-choice-hover:end */
+/* r4-tag-view:start */
+.r4-tag-view-banner {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 10px 0;
+    padding: 7px 10px;
+    background: #f3f6f8;
+    border: 1px solid #c9d4da;
+    border-left: 3px solid var(--r4-bm-color, #2e859e);
+    color: #2b3a42;
+    font-size: 13px;
+    line-height: 1.25;
+    box-sizing: border-box;
+}
+html body.b-theme__template__night .r4-tag-view-banner {
+    background: #10191e;
+    border-color: #263841;
+    border-left-color: var(--r4-bm-color, #2e859e);
+    color: #e4edf1;
+}
+.r4-tag-view-banner-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--r4-bm-color, #2e859e);
+    flex-shrink: 0;
+}
+.r4-tag-view-banner-title {
+    font-weight: 600;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.r4-tag-view-banner-count {
+    font-size: 12px;
+    color: #6b7c85;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+html body.b-theme__template__night .r4-tag-view-banner-count {
+    color: #8a979d;
+}
+.r4-tag-view-banner-tip {
+    font-size: 12px;
+    color: #6b7c85;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+html body.b-theme__template__night .r4-tag-view-banner-tip {
+    color: #7e9098;
+}
+.r4-tag-view-banner-clear {
+    margin-left: auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #6b7c85;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: color 0.14s ease;
+}
+.r4-tag-view-banner-clear:hover {
+    color: #df565a;
+}
+html body.b-theme__template__night .r4-tag-view-banner-clear {
+    color: #8a979d;
+}
+html body.b-theme__template__night .r4-tag-view-banner-clear:hover {
+    color: #ff8e91;
+}
+html body.r4-tag-view-active .r4-feed-divider,
+html body.r4-tag-view-active .r4-feed-footer {
+    display: none !important;
+}
+.r4-tag-card-no-poster {
+    display: block;
+    width: 166px;
+    height: 250px;
+    background: #1a262d;
+}
+html body .r4-superpanel > ul #r4-sp-tags-box .r4-sp-bm-item.is-tag-active > .r4-sp-bm-link {
+    color: #f0f0f0 !important;
+    font-weight: 600;
+}
+/* r4-tag-view:end */
         /* !css */
         

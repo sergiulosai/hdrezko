@@ -2525,7 +2525,7 @@ html body.r4-bookmarks-list-hidden .b-favorites_content__sidebar {
     display: none !important;
 }
 /* r4-sp-bookmarks:start */
-html body .r4-superpanel > ul #r4-sp-bookmarks-box {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) {
     display: block !important;
     width: 100% !important;
     border: 0 !important;
@@ -2535,36 +2535,52 @@ html body .r4-superpanel > ul #r4-sp-bookmarks-box {
     overflow: visible !important;
     box-sizing: border-box !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-body {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-body {
     display: flex !important;
     flex-direction: column !important;
-    gap: 4px !important;
+    gap: 6px !important;
     width: 100% !important;
     overflow: visible !important;
     box-sizing: border-box !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-empty {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-empty {
+    grid-column: 1 / -1 !important;
     font-size: 12px !important;
     line-height: 1.4 !important;
     color: #888 !important;
-    padding: 4px 0 !important;
+    padding: 2px 0 !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-add-row {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-add-row {
     position: relative !important;
     display: flex !important;
     flex-direction: row !important;
     flex-wrap: nowrap !important;
     align-items: center !important;
-    gap: 6px !important;
+    gap: 4px !important;
     width: 100% !important;
     min-width: 0 !important;
-    padding: 0 0 6px !important;
-    margin: 0 0 2px !important;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
     overflow: visible !important;
     box-sizing: border-box !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-icon-btn {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-color-anchor {
+    position: relative !important;
+    flex: 0 0 14px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 14px !important;
+    min-width: 14px !important;
+    max-width: 14px !important;
+    height: 28px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    box-sizing: border-box !important;
+}
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-icon-btn {
     position: relative !important;
     flex: 0 0 20px !important;
     display: inline-flex !important;
@@ -2597,13 +2613,29 @@ html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-icon-btn {
     transition: background-color 0.14s ease, color 0.14s ease, opacity 0.14s ease !important;
     box-sizing: border-box !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-icon-btn:hover {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-icon-btn:hover {
     background: rgba(255, 255, 255, 0.08) !important;
     background-color: rgba(255, 255, 255, 0.08) !important;
     border: 0 !important;
     color: var(--r4-bm-color, #888888) !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-icon-btn > svg {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-add-icon-btn,
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-edit-color-btn {
+    flex: 0 0 14px !important;
+    width: 14px !important;
+    min-width: 14px !important;
+    max-width: 14px !important;
+    height: 20px !important;
+    min-height: 20px !important;
+    max-height: 20px !important;
+    border-radius: 2px !important;
+    color: var(--r4-bm-color, #888888) !important;
+}
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-add-icon-btn:hover,
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-edit-color-btn:hover {
+    color: var(--r4-bm-color, #888888) !important;
+}
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-icon-btn > svg {
     display: block !important;
     width: 13px !important;
     height: 13px !important;
@@ -2613,82 +2645,89 @@ html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-icon-btn > sv
     pointer-events: none !important;
     overflow: visible !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-add-icon-btn,
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-edit-color-btn,
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-add-icon-btn:hover,
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-edit-color-btn:hover {
-    color: var(--r4-bm-color, #888888) !important;
-}
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-add-icon-btn > svg,
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-edit-color-btn > svg,
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-drag-icon > svg {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-add-icon-btn > svg,
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-edit-color-btn > svg,
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-drag-icon > svg {
     fill: currentColor !important;
     stroke: none !important;
     color: var(--r4-bm-color, #888888) !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box input[type="text"].r4-sp-bm-input {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) input[type="text"].r4-sp-bm-input {
     display: block !important;
     flex: 1 1 0% !important;
     width: 0 !important;
     min-width: 0 !important;
     max-width: none !important;
-    height: 24px !important;
-    min-height: 24px !important;
+    height: auto !important;
+    min-height: 0 !important;
     margin: 0 !important;
-    padding: 0 8px !important;
-    background: rgba(255, 255, 255, 0.06) !important;
-    border: 1px solid transparent !important;
+    padding: 5px 6px !important;
+    background: #1a262c !important;
+    color: #ddd !important;
+    border: 1px solid #444 !important;
     border-radius: 0 !important;
     box-shadow: none !important;
-    color: #c5d1d8 !important;
     font: inherit !important;
     font-size: 12px !important;
     font-weight: 400 !important;
-    line-height: 22px !important;
+    line-height: 1.4 !important;
     outline: none !important;
     box-sizing: border-box !important;
-    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box input[type="text"].r4-sp-bm-input::placeholder {
-    color: #7c8d95 !important;
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) input[type="text"].r4-sp-bm-input::placeholder {
+    color: #888 !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box input[type="text"].r4-sp-bm-input:hover {
-    background: rgba(255, 255, 255, 0.09) !important;
-    color: #e6edf0 !important;
-}
-html body .r4-superpanel > ul #r4-sp-bookmarks-box input[type="text"].r4-sp-bm-input:focus {
-    background: rgba(255, 255, 255, 0.11) !important;
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) input[type="text"].r4-sp-bm-input:focus {
     border-color: #2e859e !important;
-    color: #e6edf0 !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box input[type="text"].r4-sp-bm-edit-name {
-    color: var(--r4-bm-color, #e6edf0) !important;
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-edit-fields {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+    flex: 1 1 0% !important;
+    min-width: 0 !important;
+    width: 0 !important;
+    box-sizing: border-box !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box input[type="text"].r4-sp-bm-edit-tooltip {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-edit-fields input[type="text"].r4-sp-bm-input {
     flex: none !important;
     width: 100% !important;
     max-width: 100% !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-color-popover {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) input[type="text"].r4-sp-bm-edit-name {
+    color: var(--r4-bm-color, #ddd) !important;
+}
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-edit-actions {
+    flex: 0 0 auto !important;
+    display: inline-flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 2px !important;
+    height: 28px !important;
+    box-sizing: border-box !important;
+}
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-color-popover {
     position: absolute !important;
-    left: 0 !important;
-    top: calc(100% + 2px) !important;
+    left: calc(100% + 4px) !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
     z-index: 60 !important;
     display: flex !important;
     flex-direction: row !important;
-    flex-wrap: wrap !important;
+    flex-wrap: nowrap !important;
     align-items: center !important;
     gap: 6px !important;
     width: max-content !important;
-    max-width: 224px !important;
-    padding: 6px 8px !important;
-    border: 1px solid #2b3f4a !important;
-    border-radius: 3px !important;
+    max-width: 320px !important;
+    padding: 5px 8px !important;
+    border: 1px solid #444 !important;
+    border-radius: 0 !important;
     background: #0d1a21 !important;
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.55) !important;
     box-sizing: border-box !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-color-swatch {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-color-swatch {
     position: static !important;
     display: block !important;
     flex: 0 0 16px !important;
@@ -2715,22 +2754,23 @@ html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-color-swatch 
     transition: transform 0.12s ease, border-color 0.12s ease !important;
     box-sizing: border-box !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-color-swatch:hover,
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-color-swatch.is-active {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-color-swatch:hover,
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-color-swatch.is-active {
     background: var(--r4-bm-swatch, #888888) !important;
     background-color: var(--r4-bm-swatch, #888888) !important;
     border-color: #ffffff !important;
     transform: scale(1.18) !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-list {
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 1px !important;
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-list {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    column-gap: 10px !important;
+    row-gap: 1px !important;
     width: 100% !important;
     overflow: visible !important;
     box-sizing: border-box !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-item {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-item {
     position: relative !important;
     display: flex !important;
     flex-direction: row !important;
@@ -2750,22 +2790,23 @@ html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-item {
     box-sizing: border-box !important;
     transition: background-color 0.14s ease !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-item:hover {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-item:hover {
     background: rgba(255, 255, 255, 0.05) !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-item.is-confirm-del {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-item.is-confirm-del {
     background: rgba(223, 86, 90, 0.14) !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-item.is-dragging {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-item.is-dragging {
     opacity: 0.4 !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-item.is-drop-before {
-    box-shadow: inset 0 2px 0 #7ccce0 !important;
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-item.is-drop-before {
+    box-shadow: inset 2px 0 0 #7ccce0 !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-item.is-drop-after {
-    box-shadow: inset 0 -2px 0 #7ccce0 !important;
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-item.is-drop-after {
+    box-shadow: inset -2px 0 0 #7ccce0 !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-item.is-editing {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-item.is-editing {
+    grid-column: 1 / -1 !important;
     flex-direction: column !important;
     flex-wrap: nowrap !important;
     align-items: stretch !important;
@@ -2773,24 +2814,24 @@ html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-item.is-editing {
     padding: 4px 0 !important;
     background: transparent !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-edit-row {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-edit-row {
     position: relative !important;
     display: flex !important;
     flex-direction: row !important;
     flex-wrap: nowrap !important;
-    align-items: center !important;
+    align-items: flex-start !important;
     gap: 4px !important;
     width: 100% !important;
     min-width: 0 !important;
     overflow: visible !important;
     box-sizing: border-box !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box input[type="checkbox"].r4-sp-bm-check {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) input[type="checkbox"].r4-sp-bm-check {
     margin: 0 !important;
     flex: 0 0 auto !important;
     cursor: pointer !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-drag-icon {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-drag-icon {
     flex: 0 0 13px !important;
     display: inline-flex !important;
     align-items: center !important;
@@ -2805,7 +2846,7 @@ html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-drag-icon {
     touch-action: none !important;
     overflow: visible !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-drag-icon > svg {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-drag-icon > svg {
     display: block !important;
     width: 13px !important;
     height: 13px !important;
@@ -2818,8 +2859,8 @@ html body.r4-sp-bm-reordering * {
     cursor: grabbing !important;
     user-select: none !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box a.r4-sp-bm-link,
-html body .r4-superpanel > ul #r4-sp-bookmarks-box a.r4-sp-bm-link:visited {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-link,
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) a.r4-sp-bm-link:visited {
     display: block !important;
     float: none !important;
     flex: 1 1 auto !important;
@@ -2839,55 +2880,64 @@ html body .r4-superpanel > ul #r4-sp-bookmarks-box a.r4-sp-bm-link:visited {
     background: transparent !important;
     cursor: pointer !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box a.r4-sp-bm-link:hover {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-link:hover {
     color: var(--r4-bm-color, #888888) !important;
-    text-decoration: underline !important;
+    text-decoration: none !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-actions {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-actions {
     flex: 0 0 auto !important;
-    display: inline-flex !important;
+    display: none !important;
     flex-direction: row !important;
     flex-wrap: nowrap !important;
     align-items: center !important;
-    gap: 2px !important;
+    gap: 1px !important;
     margin-left: auto !important;
-    opacity: 0 !important;
-    pointer-events: none !important;
-    transition: opacity 0.14s ease !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-item:hover .r4-sp-bm-actions,
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-item:focus-within .r4-sp-bm-actions,
-html body .r4-superpanel > ul #r4-sp-bookmarks-box .r4-sp-bm-item.is-confirm-del .r4-sp-bm-actions {
-    opacity: 1 !important;
-    pointer-events: auto !important;
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-item:hover .r4-sp-bm-actions,
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-item:focus-within .r4-sp-bm-actions,
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-item.is-confirm-del .r4-sp-bm-actions {
+    display: inline-flex !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-action-btn > svg {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-action-btn {
+    flex: 0 0 18px !important;
+    width: 18px !important;
+    min-width: 18px !important;
+    max-width: 18px !important;
+    height: 18px !important;
+    min-height: 18px !important;
+    max-height: 18px !important;
+}
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-action-btn > svg {
+    width: 12px !important;
+    height: 12px !important;
+    min-width: 12px !important;
+    min-height: 12px !important;
     fill: none !important;
     stroke: currentColor !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-action-btn.is-edit {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-action-btn.is-edit {
     color: #9bb0b9 !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-action-btn.is-edit:hover {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-action-btn.is-edit:hover {
     color: #7ccce0 !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-action-btn.is-del {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-action-btn.is-del {
     color: #9bb0b9 !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-action-btn.is-del:hover,
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-action-btn.is-del.is-armed {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-action-btn.is-del:hover,
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-action-btn.is-del.is-armed {
     color: #df565a !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-action-btn.is-save {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-action-btn.is-save {
     color: #2f963d !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-action-btn.is-save:hover {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-action-btn.is-save:hover {
     color: #42b853 !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-action-btn.is-cancel {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-action-btn.is-cancel {
     color: #9bb0b9 !important;
 }
-html body .r4-superpanel > ul #r4-sp-bookmarks-box button.r4-sp-bm-action-btn.is-cancel:hover {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-action-btn.is-cancel:hover {
     color: #e6edf0 !important;
 }
 /* r4-sp-bookmarks:end */

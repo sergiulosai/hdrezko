@@ -2543,8 +2543,63 @@ html body.r4-series-updates-hidden .r4-seriesupdate-detached-host,
 html body.r4-series-updates-hidden .b-content__inline_sidebar.r4-seriesupdate-sidebar-empty {
     display: none !important;
 }
-html body.r4-bookmarks-list-hidden .b-favorites_content__sidebar {
+html body.r4-bookmarks-list-hidden .b-favorites_content__sidebar,
+html body.r4-bookmarks-list-hidden .b-content__inline_item .hd-label-row,
+html body.r4-bookmarks-list-hidden.b-theme__template__night .b-content__inline_item .hd-label-row input[type="checkbox"] + label,
+html body.r4-bookmarks-list-hidden .b-content__inline_item .hd-label-row input[type="checkbox"] + label,
+html body.r4-bookmarks-list-hidden .b-content__inline_item .hd-label-row label[for^="label-favorite-"] {
     display: none !important;
+}
+html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) {
+    padding-left: 30px !important;
+}
+html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item:has(.hd-label-row) {
+    position: relative !important;
+    overflow: visible !important;
+}
+html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item > .b-content__inline_item-cover:has(.hd-label-row) {
+    position: relative !important;
+    overflow: visible !important;
+}
+html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item .hd-label-row {
+    position: absolute !important;
+    left: -24px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 18px !important;
+    height: 18px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    z-index: 3 !important;
+    background: transparent !important;
+    border: 0 !important;
+    box-sizing: border-box !important;
+}
+html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item .hd-label-row input[type="checkbox"] + label,
+html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item .hd-label-row label[for^="label-favorite-"] {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    float: none !important;
+    display: inline-block !important;
+    margin: 0 !important;
+    cursor: pointer !important;
+}
+@media (max-width: 900px) {
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(> .b-content__inline_item > .hd-label-row) {
+        padding-left: 0 !important;
+    }
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item:has(> .hd-label-row) {
+        padding-left: 28px !important;
+    }
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item > .hd-label-row {
+        left: 6px !important;
+    }
 }
 /* r4-sp-bookmarks:start */
 html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) {

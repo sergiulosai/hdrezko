@@ -2549,12 +2549,119 @@ html body.r4-series-updates-hidden .r4-seriesupdate-detached-host,
 html body.r4-series-updates-hidden .b-content__inline_sidebar.r4-seriesupdate-sidebar-empty {
     display: none !important;
 }
+.r4-list-header > .r4-lh-fav {
+    display: none !important;
+}
 html body.r4-bookmarks-list-hidden .b-favorites_content__sidebar,
+html body.r4-bookmarks-list-hidden .r4-fav-select-all-wrap,
+html body.r4-bookmarks-list-hidden .r4-list-header > .r4-lh-fav,
 html body.r4-bookmarks-list-hidden .b-content__inline_item .hd-label-row,
 html body.r4-bookmarks-list-hidden.b-theme__template__night .b-content__inline_item .hd-label-row input[type="checkbox"] + label,
 html body.r4-bookmarks-list-hidden .b-content__inline_item .hd-label-row input[type="checkbox"] + label,
 html body.r4-bookmarks-list-hidden .b-content__inline_item .hd-label-row label[for^="label-favorite-"] {
     display: none !important;
+}
+html body:not(.r4-grid-format-list):not(.r4-bookmarks-list-hidden) .b-content__inline_item:has(> .hd-label-row),
+html body.r4-grid-format-cards:not(.r4-bookmarks-list-hidden) .b-content__inline_item:has(> .hd-label-row),
+html body:not(.r4-grid-format-list):not(.r4-bookmarks-list-hidden) .b-content__inline_item > .b-content__inline_item-cover:has(> .hd-label-row),
+html body.r4-grid-format-cards:not(.r4-bookmarks-list-hidden) .b-content__inline_item > .b-content__inline_item-cover:has(> .hd-label-row) {
+    position: relative !important;
+}
+html body:not(.r4-grid-format-list):not(.r4-bookmarks-list-hidden) .b-content__inline_item .hd-label-row,
+html body:not(.r4-grid-format-list):not(.r4-bookmarks-list-hidden).b-theme__template__night .b-content__inline_item .hd-label-row,
+html body.r4-grid-format-cards:not(.r4-bookmarks-list-hidden) .b-content__inline_item .hd-label-row,
+html body.r4-grid-format-cards:not(.r4-bookmarks-list-hidden).b-theme__template__night .b-content__inline_item .hd-label-row {
+    position: absolute !important;
+    top: 5px !important;
+    left: 5px !important;
+    right: auto !important;
+    bottom: auto !important;
+    z-index: 25 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: auto !important;
+    height: auto !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    line-height: 0 !important;
+    pointer-events: auto !important;
+}
+html body:not(.r4-bookmarks-list-hidden) .b-content__inline_item .hd-label-row::before,
+html body:not(.r4-bookmarks-list-hidden) .b-content__inline_item .hd-label-row::after {
+    content: none !important;
+    display: none !important;
+    background: transparent !important;
+}
+.r4-fav-select-all-wrap {
+    display: flex;
+    align-items: center;
+    margin: 0 0 8px 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+button.r4-fav-select-all-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 26px;
+    margin: 0;
+    padding: 0 10px;
+    border: 1px solid #c9d4da;
+    border-radius: 3px;
+    background: #f3f6f8;
+    color: #2b3a42;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+button.r4-fav-select-all-btn:hover:not(:disabled) {
+    background: #2e859e;
+    border-color: #2e859e;
+    color: #ffffff;
+}
+button.r4-fav-select-all-btn.is-all-selected {
+    border-color: #2e859e;
+    color: #2e859e;
+}
+button.r4-fav-select-all-btn.is-all-selected:hover:not(:disabled) {
+    background: #2e859e;
+    color: #ffffff;
+}
+button.r4-fav-select-all-btn:disabled {
+    opacity: 0.45;
+    cursor: default !important;
+}
+html body.b-theme__template__night button.r4-fav-select-all-btn {
+    background: #1a262d;
+    border-color: #444;
+    color: #ddd;
+}
+html body.b-theme__template__night button.r4-fav-select-all-btn:hover:not(:disabled) {
+    background: #2e859e;
+    border-color: #2e859e;
+    color: #ffffff;
+}
+html body.b-theme__template__night button.r4-fav-select-all-btn.is-all-selected {
+    border-color: #2e859e;
+    color: #7ccce0;
+}
+html body.b-theme__template__night button.r4-fav-select-all-btn.is-all-selected:hover:not(:disabled) {
+    background: #2e859e;
+    color: #ffffff;
 }
 html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item .hd-label-row {
     display: flex !important;
@@ -2582,7 +2689,9 @@ html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_
     width: 18px !important;
 }
 html body:not(.r4-bookmarks-list-hidden) .b-content__inline_item .hd-label-row input[type="checkbox"],
-html body.b-theme__template__night:not(.r4-bookmarks-list-hidden) .b-content__inline_item .hd-label-row input[type="checkbox"] {
+html body.b-theme__template__night:not(.r4-bookmarks-list-hidden) .b-content__inline_item .hd-label-row input[type="checkbox"],
+html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .r4-list-header > .r4-lh-fav input[type="checkbox"].r4-fav-select-all-chk,
+html body.r4-grid-format-list.b-theme__template__night:not(.r4-bookmarks-list-hidden) .r4-list-header > .r4-lh-fav input[type="checkbox"].r4-fav-select-all-chk {
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
@@ -2608,6 +2717,7 @@ html body.b-theme__template__night:not(.r4-bookmarks-list-hidden) .b-content__in
     -webkit-appearance: none !important;
     background-color: #1a262d !important;
     background-image: none !important;
+    background-clip: padding-box !important;
     border: 1px solid #444 !important;
     border-radius: 3px !important;
     box-shadow: none !important;
@@ -2621,12 +2731,18 @@ html body.b-theme__template__night:not(.r4-bookmarks-list-hidden) .b-content__in
 html body:not(.r4-bookmarks-list-hidden) .b-content__inline_item .hd-label-row input[type="checkbox"]:checked,
 html body.b-theme__template__night:not(.r4-bookmarks-list-hidden) .b-content__inline_item .hd-label-row input[type="checkbox"]:checked,
 html body:not(.r4-bookmarks-list-hidden) .b-content__inline_item .hd-label-row input[type="checkbox"]:indeterminate,
-html body.b-theme__template__night:not(.r4-bookmarks-list-hidden) .b-content__inline_item .hd-label-row input[type="checkbox"]:indeterminate {
+html body.b-theme__template__night:not(.r4-bookmarks-list-hidden) .b-content__inline_item .hd-label-row input[type="checkbox"]:indeterminate,
+html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .r4-list-header > .r4-lh-fav input[type="checkbox"].r4-fav-select-all-chk:checked,
+html body.r4-grid-format-list.b-theme__template__night:not(.r4-bookmarks-list-hidden) .r4-list-header > .r4-lh-fav input[type="checkbox"].r4-fav-select-all-chk:checked,
+html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .r4-list-header > .r4-lh-fav input[type="checkbox"].r4-fav-select-all-chk:indeterminate,
+html body.r4-grid-format-list.b-theme__template__night:not(.r4-bookmarks-list-hidden) .r4-list-header > .r4-lh-fav input[type="checkbox"].r4-fav-select-all-chk:indeterminate {
     background-color: #2e859e !important;
     border: 1px solid #444 !important;
 }
 html body:not(.r4-bookmarks-list-hidden) .b-content__inline_item .hd-label-row input[type="checkbox"]:checked::after,
-html body.b-theme__template__night:not(.r4-bookmarks-list-hidden) .b-content__inline_item .hd-label-row input[type="checkbox"]:checked::after {
+html body.b-theme__template__night:not(.r4-bookmarks-list-hidden) .b-content__inline_item .hd-label-row input[type="checkbox"]:checked::after,
+html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .r4-list-header > .r4-lh-fav input[type="checkbox"].r4-fav-select-all-chk:checked::after,
+html body.r4-grid-format-list.b-theme__template__night:not(.r4-bookmarks-list-hidden) .r4-list-header > .r4-lh-fav input[type="checkbox"].r4-fav-select-all-chk:checked::after {
     content: "" !important;
     display: block !important;
     width: 3.5px !important;
@@ -2639,7 +2755,9 @@ html body.b-theme__template__night:not(.r4-bookmarks-list-hidden) .b-content__in
     box-sizing: content-box !important;
 }
 html body:not(.r4-bookmarks-list-hidden) .b-content__inline_item .hd-label-row input[type="checkbox"]:indeterminate::after,
-html body.b-theme__template__night:not(.r4-bookmarks-list-hidden) .b-content__inline_item .hd-label-row input[type="checkbox"]:indeterminate::after {
+html body.b-theme__template__night:not(.r4-bookmarks-list-hidden) .b-content__inline_item .hd-label-row input[type="checkbox"]:indeterminate::after,
+html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .r4-list-header > .r4-lh-fav input[type="checkbox"].r4-fav-select-all-chk:indeterminate::after,
+html body.r4-grid-format-list.b-theme__template__night:not(.r4-bookmarks-list-hidden) .r4-list-header > .r4-lh-fav input[type="checkbox"].r4-fav-select-all-chk:indeterminate::after {
     content: "" !important;
     display: block !important;
     width: 7px !important;
@@ -2673,13 +2791,20 @@ html body.b-theme__template__night:not(.r4-bookmarks-list-hidden) .b-content__in
             auto [tip-end] !important;
         padding: 0 !important;
     }
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .r4-list-header > .r4-lh-fav,
     html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .b-content__inline_item > .hd-label-row {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
         grid-column: 1 !important;
         grid-row: 1 !important;
         position: static !important;
         transform: none !important;
         justify-self: center !important;
         align-self: center !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
     }
     html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .r4-list-header > .r4-lh-cover,
     html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .b-content__inline_item > .b-content__inline_item-cover {

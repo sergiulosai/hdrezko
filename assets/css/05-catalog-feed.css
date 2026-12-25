@@ -41,6 +41,16 @@
             background: #2e859e !important;
             color: #fff !important;
         }
+        .r4-feed-setting-meta .r4-feed-mini-btn.is-armed {
+            border-color: #df565a !important;
+            color: #ff8e91 !important;
+            background: rgba(223, 86, 90, 0.16) !important;
+        }
+        .r4-feed-setting-meta .r4-feed-mini-btn.is-armed:hover {
+            background: #df565a !important;
+            border-color: #df565a !important;
+            color: #fff !important;
+        }
 
         .r4-feed-bar {
             display: none;
@@ -1162,12 +1172,17 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
 .r4-superpanel > ul button.r4-feed-icon-action.is-clear:hover:not(:disabled) {
     color: #e26b6b !important;
 }
+.r4-feed-icon-action.is-clear.is-armed:not(:disabled),
+.r4-superpanel > ul button.r4-feed-icon-action.is-clear.is-armed:not(:disabled) {
+    color: #df565a !important;
+}
 .r4-feed-icon-action.is-clear .r4-trash-lid {
     transform-box: view-box;
     transform-origin: 4px 6px;
     transition: transform .22s cubic-bezier(.22, .61, .36, 1);
 }
-.r4-feed-icon-action.is-clear:hover:not(:disabled) .r4-trash-lid {
+.r4-feed-icon-action.is-clear:hover:not(:disabled) .r4-trash-lid,
+.r4-feed-icon-action.is-clear.is-armed:not(:disabled) .r4-trash-lid {
     transform: translateY(-1.6px) rotate(-22deg);
 }
 .r4-feed-icon-action:disabled,
@@ -2882,7 +2897,7 @@ html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) a.r4-sp
     max-width: none !important;
     margin: 0 !important;
     padding: 0 !important;
-    color: var(--r4-bm-color, #888888) !important;
+    color: #888 !important;
     font-size: 12px !important;
     font-weight: 400 !important;
     line-height: 1.25 !important;
@@ -2894,7 +2909,7 @@ html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) a.r4-sp
     cursor: pointer !important;
 }
 html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-link:hover {
-    color: var(--r4-bm-color, #888888) !important;
+    color: #888 !important;
     text-decoration: none !important;
 }
 html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-count {
@@ -2902,7 +2917,7 @@ html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-
     min-width: 18px !important;
     margin-left: auto !important;
     padding: 0 2px !important;
-    color: #7c8d95 !important;
+    color: #666 !important;
     font-size: 11px !important;
     font-weight: 400 !important;
     line-height: 18px !important;
@@ -2911,7 +2926,7 @@ html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-
     pointer-events: none !important;
 }
 html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-item:hover .r4-sp-bm-count,
-html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-item:focus-within .r4-sp-bm-count {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-item:has(.r4-sp-bm-action-btn:focus-visible) .r4-sp-bm-count {
     display: none !important;
 }
 html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-actions {
@@ -2924,7 +2939,7 @@ html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-
     margin-left: auto !important;
 }
 html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-item:hover .r4-sp-bm-actions,
-html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-item:focus-within .r4-sp-bm-actions {
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-item:has(.r4-sp-bm-action-btn:focus-visible) .r4-sp-bm-actions {
     display: inline-flex !important;
 }
 html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-action-btn {
@@ -2948,7 +2963,7 @@ html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.
     color: #9bb0b9 !important;
 }
 html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-action-btn.is-edit:hover {
-    color: #7ccce0 !important;
+    color: #4dc0e0 !important;
 }
 html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-action-btn.is-del {
     color: #9bb0b9 !important;

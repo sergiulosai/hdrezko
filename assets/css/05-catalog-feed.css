@@ -2550,27 +2550,13 @@ html body.r4-bookmarks-list-hidden .b-content__inline_item .hd-label-row input[t
 html body.r4-bookmarks-list-hidden .b-content__inline_item .hd-label-row label[for^="label-favorite-"] {
     display: none !important;
 }
-html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) {
-    padding-left: 30px !important;
-}
-html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item:has(.hd-label-row) {
-    position: relative !important;
-    overflow: visible !important;
-}
-html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item > .b-content__inline_item-cover:has(.hd-label-row) {
-    position: relative !important;
-    overflow: visible !important;
-}
 html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item .hd-label-row {
-    position: absolute !important;
-    left: -24px !important;
-    top: 50% !important;
-    transform: translateY(-50%) !important;
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
-    width: 18px !important;
-    height: 18px !important;
+    width: 100% !important;
+    height: auto !important;
+    min-width: 0 !important;
     margin: 0 !important;
     padding: 0 !important;
     z-index: 3 !important;
@@ -2578,27 +2564,141 @@ html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_
     border: 0 !important;
     box-sizing: border-box !important;
 }
-html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item .hd-label-row input[type="checkbox"] + label,
-html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item .hd-label-row label[for^="label-favorite-"] {
+html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item > .b-content__inline_item-cover:has(.hd-label-row) {
     position: relative !important;
+    overflow: visible !important;
+}
+html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item > .b-content__inline_item-cover > .hd-label-row {
+    position: absolute !important;
+    left: -27px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    width: 18px !important;
+}
+html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item .hd-label-row input[type="checkbox"] {
+    display: block !important;
+    position: static !important;
     top: auto !important;
     left: auto !important;
     right: auto !important;
     bottom: auto !important;
-    float: none !important;
-    display: inline-block !important;
+    width: 13px !important;
+    height: 13px !important;
+    min-width: 13px !important;
+    min-height: 13px !important;
     margin: 0 !important;
+    padding: 0 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    clip: auto !important;
+    clip-path: none !important;
+    overflow: visible !important;
+    appearance: auto !important;
+    -webkit-appearance: checkbox !important;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    pointer-events: auto !important;
     cursor: pointer !important;
 }
+html body.r4-grid-format-list.b-theme__template__night:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item .hd-label-row input[type="checkbox"] {
+    color-scheme: dark !important;
+}
+html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item .hd-label-row input[type="checkbox"] + label,
+html body.r4-grid-format-list.b-theme__template__night:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item .hd-label-row input[type="checkbox"] + label,
+html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item .hd-label-row label[for^="label-favorite-"] {
+    display: none !important;
+}
+@media (min-width: 901px) {
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) {
+        grid-template-columns:
+            [fav-start] 22px [fav-end cover-start]
+            auto [cover-end link-start]
+            minmax(130px, 1.6fr) [link-end orig-start]
+            minmax(110px, 1.2fr) [orig-end section-start]
+            auto [section-end seriality-start]
+            auto [seriality-end country-start]
+            auto [country-end year-start]
+            auto [year-end genre-start]
+            auto [genre-end rating-start]
+            auto [rating-end trailer-start]
+            auto [trailer-end tip-start]
+            auto [tip-end] !important;
+        padding: 0 8px !important;
+    }
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .b-content__inline_item > .hd-label-row {
+        grid-column: 1 !important;
+        grid-row: 1 !important;
+        position: static !important;
+        transform: none !important;
+        justify-self: center !important;
+        align-self: center !important;
+    }
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .r4-list-header > .r4-lh-cover,
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .b-content__inline_item > .b-content__inline_item-cover {
+        grid-column: 2 !important;
+    }
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .r4-list-header > .r4-lh-link,
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .b-content__inline_item.r4-card-decorated > .b-content__inline_item-link {
+        grid-column: 3 !important;
+    }
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .b-content__inline_item:not(.r4-card-decorated) > .b-content__inline_item-link {
+        grid-column: 3 / -1 !important;
+    }
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .r4-list-header > .r4-lh-orig,
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .b-content__inline_item.r4-card-decorated > .r4-list-orig {
+        grid-column: 4 !important;
+    }
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .r4-list-header > .r4-lh-section,
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .b-content__inline_item.r4-card-decorated > .r4-card-top > .r4-list-section {
+        grid-column: 5 !important;
+    }
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .r4-list-header > .r4-lh-seriality,
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .b-content__inline_item.r4-card-decorated > .r4-list-seriality {
+        grid-column: 6 !important;
+    }
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .r4-list-header > .r4-lh-country,
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .b-content__inline_item.r4-card-decorated > .r4-card-bottom > .r4-list-country {
+        grid-column: 7 !important;
+    }
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .r4-list-header > .r4-lh-year,
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .b-content__inline_item.r4-card-decorated > .r4-card-bottom > .r4-card-meta > .r4-card-year {
+        grid-column: 8 !important;
+    }
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .r4-list-header > .r4-lh-genre,
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .b-content__inline_item.r4-card-decorated > .r4-card-bottom > .r4-card-meta > .r4-card-genre {
+        grid-column: 9 !important;
+    }
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .r4-list-header > .r4-lh-rating,
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .b-content__inline_item.r4-card-decorated > .r4-card-top > .r4-card-rating-pill {
+        grid-column: 10 !important;
+    }
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .r4-list-header > .r4-lh-trailer,
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .b-content__inline_item.r4-card-decorated > .r4-card-bottom > .r4-card-trailer {
+        grid-column: 11 !important;
+    }
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .r4-list-header > .r4-lh-tip,
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(.b-content__inline_item .hd-label-row) > .b-content__inline_item.r4-card-decorated > .r4-card-bottom > .r4-card-tip-btn {
+        grid-column: 12 !important;
+    }
+}
 @media (max-width: 900px) {
-    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target:has(> .b-content__inline_item > .hd-label-row) {
-        padding-left: 0 !important;
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item.r4-card-decorated:has(> .hd-label-row) {
+        grid-template-columns: 22px 24px minmax(0, 1.4fr) auto auto 24px 24px !important;
+        grid-template-areas:
+            "fav cover link section rating trailer tip"
+            "fav cover orig seriality country year tip" !important;
+        padding: 4px 8px !important;
     }
-    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item:has(> .hd-label-row) {
-        padding-left: 28px !important;
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item.r4-card-decorated > .hd-label-row {
+        grid-area: fav !important;
+        position: static !important;
+        transform: none !important;
+        justify-self: center !important;
+        align-self: center !important;
     }
-    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item > .hd-label-row {
-        left: 6px !important;
+    html body.r4-grid-format-list:not(.r4-bookmarks-list-hidden) .b-content__inline_items.r4-grid-format-target > .b-content__inline_item.r4-card-decorated:has(> .b-content__inline_item-cover > .hd-label-row) {
+        padding-left: 30px !important;
     }
 }
 /* r4-sp-bookmarks:start */
@@ -2808,9 +2908,22 @@ html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-
     background: linear-gradient(to right, rgba(26, 38, 44, 0), #1a262c 24%, #1a262c) !important;
     box-sizing: border-box !important;
 }
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-add-row:has(.r4-sp-bm-color-popover) input[type="text"].r4-sp-bm-add-input,
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-edit-row:has(.r4-sp-bm-color-popover) input[type="text"].r4-sp-bm-edit-name {
+    color: transparent !important;
+    caret-color: transparent !important;
+}
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-add-row:has(.r4-sp-bm-color-popover) input[type="text"].r4-sp-bm-add-input::placeholder,
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-edit-row:has(.r4-sp-bm-color-popover) input[type="text"].r4-sp-bm-edit-name::placeholder {
+    color: transparent !important;
+}
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-edit-row:has(.r4-sp-bm-color-popover) .r4-sp-bm-edit-actions {
+    opacity: 0 !important;
+    pointer-events: none !important;
+}
 html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-color-popover {
     position: absolute !important;
-    left: calc(100% + 4px) !important;
+    left: calc(100% + 5px) !important;
     top: 50% !important;
     transform: translateY(-50%) !important;
     z-index: 60 !important;
@@ -2820,25 +2933,29 @@ html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-
     align-items: center !important;
     gap: 6px !important;
     width: max-content !important;
-    max-width: 320px !important;
-    padding: 5px 8px !important;
-    border: 1px solid #444 !important;
+    max-width: none !important;
+    padding: 0 !important;
+    border: 0 !important;
     border-radius: 0 !important;
-    background: #0d1a21 !important;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.55) !important;
+    background: transparent !important;
+    box-shadow: none !important;
     box-sizing: border-box !important;
+}
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-edit-row .r4-sp-bm-color-popover {
+    left: calc(100% + 4px) !important;
+    gap: 4px !important;
 }
 html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-color-swatch {
     position: static !important;
     display: block !important;
-    flex: 0 0 16px !important;
+    flex: 0 0 14px !important;
     align-self: center !important;
-    width: 16px !important;
-    min-width: 16px !important;
-    max-width: 16px !important;
-    height: 16px !important;
-    min-height: 16px !important;
-    max-height: 16px !important;
+    width: 14px !important;
+    min-width: 14px !important;
+    max-width: 14px !important;
+    height: 14px !important;
+    min-height: 14px !important;
+    max-height: 14px !important;
     margin: 0 !important;
     padding: 0 !important;
     border: 1px solid rgba(255, 255, 255, 0.28) !important;
@@ -2854,6 +2971,15 @@ html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.
     cursor: pointer !important;
     transition: transform 0.12s ease, border-color 0.12s ease !important;
     box-sizing: border-box !important;
+}
+html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) .r4-sp-bm-edit-row button.r4-sp-bm-color-swatch {
+    flex: 0 0 12px !important;
+    width: 12px !important;
+    min-width: 12px !important;
+    max-width: 12px !important;
+    height: 12px !important;
+    min-height: 12px !important;
+    max-height: 12px !important;
 }
 html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-color-swatch:hover,
 html body .r4-superpanel > ul :is(#r4-sp-bookmarks-box, #r4-sp-tags-box) button.r4-sp-bm-color-swatch.is-active {

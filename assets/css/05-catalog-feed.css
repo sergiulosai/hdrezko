@@ -3688,17 +3688,19 @@ html body.r4-sticky-header .r4-tag-view-banner {
     white-space: nowrap;
 }
 .r4-tag-view-banner-count {
+    margin-left: auto;
     display: inline-flex;
     align-items: center;
     height: 24px;
-    padding: 0 10px;
-    background: rgba(255, 255, 255, 0.06);
+    padding: 0;
+    background: none;
     border: none;
     border-radius: 0;
     box-shadow: none;
     color: #c5d1d8;
     font-size: 12px;
     font-weight: 400;
+    font-variant-numeric: tabular-nums;
     line-height: 24px;
     white-space: nowrap;
     flex-shrink: 0;
@@ -3714,7 +3716,6 @@ html body.r4-sticky-header .r4-tag-view-banner {
     white-space: nowrap;
 }
 .r4-tag-view-banner-clear {
-    margin-left: auto;
     display: inline-flex;
     align-items: center;
     justify-content: center;

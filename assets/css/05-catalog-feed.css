@@ -372,11 +372,12 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-start;
     gap: 6px 14px;
     padding-bottom: 8px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     overflow: visible;
+    text-align: left;
 }
 .r4-feed-bar-nav-only .r4-feed-site-nav {
     padding-bottom: 0;
@@ -387,6 +388,7 @@
     display: flex !important;
     flex-wrap: wrap !important;
     align-items: center !important;
+    justify-content: flex-start !important;
     gap: 6px 12px !important;
     float: none !important;
     margin: 0 !important;
@@ -398,11 +400,12 @@
     min-height: 0 !important;
     height: auto !important;
     overflow: visible !important;
+    text-align: left !important;
 }
 
 .r4-feed-site-nav > .r4-feed-site-nav-node:only-child {
     width: 100% !important;
-    justify-content: space-between !important;
+    justify-content: flex-start !important;
 }
 
 .r4-feed-site-nav > ul.b-content__main_filters.r4-feed-site-nav-node,
@@ -1033,6 +1036,7 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
     max-height: 40px !important;
     padding: 8px !important;
     gap: 0 !important;
+    align-items: stretch !important;
     justify-content: center !important;
     box-sizing: border-box !important;
 }
@@ -1041,7 +1045,7 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
     display: flex !important;
     flex-wrap: nowrap !important;
     align-items: center !important;
-    justify-content: space-between !important;
+    justify-content: flex-start !important;
     gap: 0 10px !important;
     width: 100% !important;
     height: 24px !important;
@@ -1053,6 +1057,7 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
     overflow-x: auto !important;
     overflow-y: hidden !important;
     scrollbar-width: none !important;
+    text-align: left !important;
     box-sizing: border-box !important;
 }
 
@@ -1066,6 +1071,7 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
     display: flex !important;
     flex-wrap: nowrap !important;
     align-items: center !important;
+    justify-content: flex-start !important;
     gap: 0 8px !important;
     flex: 0 0 auto !important;
     height: 24px !important;
@@ -1074,13 +1080,14 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
     margin: 0 !important;
     padding: 0 !important;
     overflow: visible !important;
+    text-align: left !important;
     box-sizing: border-box !important;
 }
 
 .r4-feed-bar-nav-only .r4-feed-site-nav > .r4-feed-site-nav-node:only-child {
     flex: 1 1 auto !important;
     width: 100% !important;
-    justify-content: space-between !important;
+    justify-content: flex-start !important;
 }
 
 .r4-feed-bar-nav-only .r4-feed-site-nav > ul.b-content__main_filters.r4-feed-site-nav-node,
@@ -1089,6 +1096,7 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
     display: flex !important;
     flex-wrap: nowrap !important;
     align-items: center !important;
+    justify-content: flex-start !important;
     gap: 0 2px !important;
     width: auto !important;
     height: 24px !important;
@@ -1096,11 +1104,13 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
     max-height: 24px !important;
     margin: 0 !important;
     padding: 0 !important;
+    text-align: left !important;
     box-sizing: border-box !important;
 }
 
 .r4-feed-bar-nav-only .r4-feed-site-nav > ul.b-content__main_filters.r4-feed-site-nav-node:only-child {
     width: 100% !important;
+    justify-content: flex-start !important;
 }
 
 .r4-feed-bar-nav-only .r4-feed-site-nav > .r4-feed-site-nav-node.b-content__filters_types,
@@ -1343,37 +1353,37 @@ body.r4-feed-bar-active .r4-feed-bar.is-visible.r4-feed-bar-has-prev {
 .r4-feed-status-actions .r4-feed-icon-actions {
     margin-left: 2px;
 }
-.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] {
+.r4-superpanel .r4-setting-submenu:is([data-r4-category="Фильтры"], [data-r4-category="Закладки"], [data-r4-category="Теги"]) {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     min-height: 28px;
     overflow: visible;
 }
-.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > .r4-setting-text-block {
+.r4-superpanel .r4-setting-submenu:is([data-r4-category="Фильтры"], [data-r4-category="Закладки"], [data-r4-category="Теги"]) > .r4-setting-text-block {
     float: none;
     flex: 1 1 auto;
     min-width: 0;
     padding-top: 0;
 }
-.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > .r4-sp-cat-actions {
+.r4-superpanel .r4-setting-submenu:is([data-r4-category="Фильтры"], [data-r4-category="Закладки"], [data-r4-category="Теги"]) > .r4-sp-cat-actions {
     display: inline-flex;
     align-items: center;
     gap: 0;
     margin-left: auto;
-    margin-right: 4px;
+    margin-right: 8.5px;
     flex: 0 0 auto;
     position: relative;
     z-index: 2;
     overflow: visible;
 }
-.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > .r4-setting-submenu-arrow {
+.r4-superpanel .r4-setting-submenu:is([data-r4-category="Фильтры"], [data-r4-category="Закладки"], [data-r4-category="Теги"]) > .r4-setting-submenu-arrow {
     position: static !important;
     float: none !important;
     margin: 0 !important;
     flex: 0 0 15px;
 }
-.r4-superpanel .r4-setting-submenu[data-r4-category="Фильтры"] > ul {
+.r4-superpanel .r4-setting-submenu:is([data-r4-category="Фильтры"], [data-r4-category="Закладки"], [data-r4-category="Теги"]) > ul {
     flex: 0 0 calc(100% + 28px);
     width: calc(100% + 28px);
     max-width: none;
@@ -1895,6 +1905,16 @@ html body.r4-grid-format-list .b-content__inline_items.r4-grid-format-target > .
 }
 html body.r4-sticky-header.r4-grid-format-list .b-content__inline_items.r4-grid-format-target > .r4-list-header {
     top: calc(var(--r4-sticky-offset, 88px) + 10px) !important;
+}
+html body.r4-grid-format-list.r4-filter-banner-active .b-content__inline_items.r4-grid-format-target > .r4-list-header {
+    top: calc(10px + var(--r4-filter-banner-h, 40px) + 6px) !important;
+}
+html body.r4-sticky-header.r4-grid-format-list.r4-filter-banner-active .b-content__inline_items.r4-grid-format-target > .r4-list-header {
+    top: calc(var(--r4-sticky-offset, 88px) + 10px + var(--r4-filter-banner-h, 40px) + 6px) !important;
+}
+html body.r4-grid-format-list.r4-filter-banner-active .b-content__inline_items.r4-grid-format-target > .r4-list-header::before {
+    top: -6px;
+    height: 6px;
 }
 html body.r4-grid-format-list .b-content__inline_items.r4-grid-format-target > .r4-list-header > span {
     min-width: 0 !important;
@@ -3586,30 +3606,51 @@ html body :is(.r4-settings, .r4-superpanel) :is(
 /* r4-unified-choice-hover:end */
 /* r4-tag-view:start */
 .r4-tag-view-banner {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-    min-height: 36px;
-    margin: 0 0 6px 0;
-    padding: 6px 6px 6px 8px;
-    background: rgba(34, 45, 51, .72);
-    border: none;
-    border-radius: 0;
-    box-shadow: none;
-    color: #c5d1d8;
-    font-size: 12px;
-    font-weight: 400;
-    line-height: 24px;
-    box-sizing: border-box;
+    --r4-list-gap-bg: #efefef;
+    position: sticky !important;
+    top: 10px !important;
+    z-index: 41 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    min-height: 40px !important;
+    margin: 0 0 6px 0 !important;
+    padding: 8px !important;
+    background: rgba(34, 45, 51, .72) !important;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    color: #c5d1d8 !important;
+    font-size: 12px !important;
+    font-weight: 400 !important;
+    line-height: 24px !important;
+    box-sizing: border-box !important;
 }
-.r4-tag-view-banner::before,
+html body.b-theme__template__night .r4-tag-view-banner {
+    --r4-list-gap-bg: #141414;
+}
+html body.r4-sticky-header .r4-tag-view-banner {
+    top: calc(var(--r4-sticky-offset, 88px) + 10px) !important;
+}
+.r4-tag-view-banner::before {
+    content: "" !important;
+    display: block !important;
+    position: absolute !important;
+    left: 0 !important;
+    right: 0 !important;
+    top: -12px !important;
+    height: 12px !important;
+    background: var(--r4-list-gap-bg) !important;
+    pointer-events: none !important;
+}
 .r4-tag-view-banner::after {
-    content: none;
-    display: none;
+    content: none !important;
+    display: none !important;
 }
 .r4-tag-view-banner-row {
     display: flex;
@@ -3617,6 +3658,8 @@ html body :is(.r4-settings, .r4-superpanel) :is(
     gap: 8px;
     height: 24px;
     min-height: 24px;
+    margin: 0 !important;
+    padding: 0 !important;
     line-height: 24px;
     min-width: 0;
 }
